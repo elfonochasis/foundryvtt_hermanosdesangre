@@ -35,6 +35,9 @@ jobs:
       - name: Comprobaciones
         working-directory: tools
         run: npm run comprobar
+      - name: Pruebas del código real
+        working-directory: tools
+        run: npm run prueba
 
   publicar:
     needs: comprobar

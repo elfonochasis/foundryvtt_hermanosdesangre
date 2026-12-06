@@ -1,0 +1,355 @@
+/* ==========================================================================
+   Hoja oficial del manual (juego base, tema expediente)
+   Papel blanco, banda roja con el título, celdas de etiqueta rojas,
+   casillas blancas con filete negro, corazones de píxel en el Monitor
+   y siluetas desvaídas al fondo, como en la hoja de personaje del libro.
+   ========================================================================== */
+
+.hds-manual {
+  --hm-rojo: #c61f26;
+  --hm-rojo-osc: #9e161c;
+  --hm-tinta: #1c1c1c;
+  --hm-papel: #ffffff;
+  --hm-gris: #8a8580;
+  --hm-grunge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='70'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 0 0 0 7.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --hm-corazon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'%3E%3Cpath fill='%23c61f26' d='M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z'/%3E%3Cpath fill='%23ff8f8f' d='M1 1h1v1H1z'/%3E%3C/svg%3E");
+  --hm-corazon-vacio: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'%3E%3Cpath fill='%23d9d4cf' d='M1 0h2v1H1zM4 0h2v1H4zM0 1h7v2H0zM1 3h5v1H1zM2 4h3v1H2zM3 5h1v1H3z'/%3E%3C/svg%3E");
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--hm-papel);
+  color: var(--hm-tinta);
+  font-family: "IBM Plex Sans Condensed", "Barlow Condensed", sans-serif;
+  container-type: inline-size;
+  container-name: hds;
+}
+.hds.tema-expediente .window-content:has(.hds-manual) { background: #fff; }
+
+/* ---------- Cabecera: banda roja + información personal + retrato ---------- */
+.hm-cabecera {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 150px;
+  grid-template-rows: auto 1fr;
+  column-gap: 14px;
+  padding: 0 14px 10px 0;
+  flex: 0 0 auto;
+}
+.hm-banda {
+  grid-column: 1 / 2;
+  background: var(--hm-rojo);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);
+  padding: 6px 48px 6px 16px;
+  width: min(100%, 470px);
+}
+.hm-marca {
+  margin: 0;
+  border: 0;
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 1.1;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  -webkit-mask: var(--hm-grunge);
+  mask: var(--hm-grunge);
+}
+.hm-marca span { font-size: 1.45em; vertical-align: -.06em; }
+.hm-info { grid-column: 1; padding-left: 16px; }
+.hm-retrato {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  margin: 10px 0 0;
+  border: 1.5px solid var(--hm-tinta);
+  position: relative;
+  cursor: pointer;
+  height: 150px;
+  background: #fff;
+}
+.hm-retrato img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0; display: block; }
+.hm-retrato figcaption { position: absolute; right: 4px; bottom: 2px; font: 600 8.5px "Oswald", sans-serif; color: var(--hm-rojo); text-transform: uppercase; letter-spacing: .06em; }
+
+/* Títulos de sección: rojo con tinta gastada */
+.hm-seccion {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 0 6px;
+  border: 0;
+  font-family: "Oswald", "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--hm-rojo);
+  text-transform: uppercase;
+  letter-spacing: .01em;
+}
+.hm-seccion { -webkit-mask: var(--hm-grunge); mask: var(--hm-grunge); }
+.hm-accion {
+  font: 500 11px "Oswald", sans-serif;
+  color: var(--hm-tinta);
+  border: 1px solid var(--hm-tinta);
+  padding: 1px 8px;
+  letter-spacing: .04em;
+}
+.hm-accion:hover, .hm-accion.on { background: var(--hm-rojo); border-color: var(--hm-rojo); color: #fff; }
+
+/* Filas etiqueta | valor */
+.hm-filas { display: flex; flex-direction: column; gap: 3px; }
+.hm-filas > label.hm-fila { grid-template-columns: 108px minmax(0, 1fr); }
+.hm-fila { display: grid; grid-template-columns: 108px minmax(0, 1fr) auto; align-items: stretch; min-height: 24px; }
+.hm-fila-doble { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.hm-fila-doble label { display: grid; grid-template-columns: 108px minmax(0, 1fr); }
+.hm-fila-doble label + label { grid-template-columns: 80px minmax(0, 1fr); }
+.hm-et {
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  background: var(--hm-rojo);
+  color: #fff;
+  font: 500 11px/1 "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  white-space: nowrap;
+  overflow: hidden;
+  min-height: 24px;
+}
+a.hm-et:hover { background: var(--hm-tinta); }
+.hds-manual .hm-v.hm-v {
+  border: 1px solid var(--hm-tinta);
+  border-left: 0;
+  background: #fff;
+  color: var(--hm-tinta);
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-size: 13px;
+  min-height: 24px;
+  height: 100%;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  border-radius: 0;
+}
+.hds input.hm-v:focus, .hds select.hm-v:focus { box-shadow: inset 0 0 0 1px var(--hm-rojo); }
+.hds-manual .hm-num.hm-num { justify-content: center; text-align: center; font: 600 16px "Oswald", sans-serif; padding: 0; -moz-appearance: textfield; }
+.hds input.hm-num::-webkit-inner-spin-button, .hds input.hm-num::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+.hds-manual input.hds-nombre.hm-v.hm-v { font: 600 15px "Oswald", sans-serif; text-transform: none; letter-spacing: .01em; border: 1px solid var(--hm-tinta); border-left: 0; min-height: 24px; height: 100%; padding: 0 8px; }
+.hm-dado { display: flex; align-items: center; padding: 0 6px; color: var(--hm-gris); }
+.hm-dado:hover { color: var(--hm-rojo); }
+
+/* ---------- Cuerpo y navegación ---------- */
+.hds-manual .hds-cuerpo { grid-template-columns: 136px minmax(0, 1fr); border-top: 3px solid var(--hm-rojo); }
+.hds-manual .hds-nav { background: #1c1c1c; border-right: 0; }
+.hds-manual .hds-nav-item { font: 500 13px "Oswald", sans-serif; letter-spacing: .05em; clip-path: none; }
+.hds-manual .hds-nav-item.active { background: var(--hm-rojo); }
+.hds-manual .hds-paneles { position: relative; background: #fff; }
+.hds-manual .hds-paneles::before {
+  content: "";
+  position: absolute;
+  right: -30px;
+  bottom: -20px;
+  width: 360px;
+  height: 300px;
+  background: rgba(150, 140, 135, .1);
+  -webkit-mask: url("../../icons/marca/silueta-jeep.svg") center / contain no-repeat;
+  mask: url("../../icons/marca/silueta-jeep.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+.hds-manual .hds-paneles::after {
+  content: "";
+  position: absolute;
+  right: 220px;
+  bottom: 120px;
+  width: 260px;
+  height: 200px;
+  background: rgba(198, 31, 38, .06);
+  -webkit-mask: url("../../icons/marca/silueta-helicoptero.svg") center / contain no-repeat;
+  mask: url("../../icons/marca/silueta-helicoptero.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+.hds-manual .hds-tab { position: relative; z-index: 1; padding: 4px 14px 16px; }
+
+/* ---------- Capacidades + panel derecho ---------- */
+.hm-rejilla { display: grid; grid-template-columns: 172px minmax(0, 1fr); gap: 12px; align-items: start; }
+.hm-caps { display: flex; flex-direction: column; gap: 3px; }
+.hm-cap { display: grid; grid-template-columns: minmax(0, 1fr) 46px; position: relative; }
+.hm-cap .hm-et { cursor: pointer; }
+.hm-cap.de-entrenamiento .hm-et::after { content: ""; width: 5px; height: 5px; margin-left: auto; background: #fff; transform: rotate(45deg); }
+.hm-caps.en-avance .hm-cap { grid-template-columns: minmax(0, 1fr) 46px 22px; }
+.hm-mejorar { display: flex; align-items: center; justify-content: center; background: #1c1c1c; color: #fff !important; font-size: 12px; }
+.hm-mejorar:hover { background: var(--hm-rojo); }
+.hm-derecha { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.hm-fila-triple { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.hm-fila-triple > div { display: grid; grid-template-columns: minmax(0, 1fr) 52px; }
+.hm-drama { justify-content: space-between !important; gap: 2px; padding: 0 4px !important; }
+.hm-drama b { font: 600 16px "Oswald", sans-serif; }
+.hm-drama a { color: var(--hm-gris); font-size: 9px; }
+.hm-drama a:hover { color: var(--hm-rojo); }
+.hm-fila-reaccion { grid-template-columns: minmax(0, 1fr) 152px; gap: 6px; }
+.hm-fila-reaccion label { display: grid; grid-template-columns: 108px minmax(0, 1fr) auto; }
+.hm-fila-reaccion > a { display: grid; grid-template-columns: minmax(0, 1fr) 52px; }
+
+.hm-bloques { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 6px; margin-top: 4px; }
+.hm-caja { border: 1px solid var(--hm-tinta); background: rgba(255, 255, 255, .85); margin-bottom: 8px; }
+.hm-bloques .hm-caja, .hm-derecha .hm-caja { margin-bottom: 0; }
+.hm-cab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin: 0;
+  border: 0;
+  padding: 3px 8px;
+  background: var(--hm-rojo);
+  color: #fff;
+  font: 500 11px/1.4 "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.hm-cab small { font: 600 10px "Oswald", sans-serif; background: #fff; color: var(--hm-rojo); padding: 0 6px; }
+.hm-cab small.e-sano, .hm-cab small.e-tranquilo { color: var(--hm-tinta); }
+.hm-cab-accion { font-size: 10px; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Monitor de estado con corazones */
+.hm-monitor-cuerpo {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0 4px;
+  align-items: end;
+  padding: 18px 8px 8px;
+}
+.hm-sano {
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: calc(50% - 6px);
+  height: calc(100% - 9px);
+  border: 1px solid var(--hm-rojo);
+  font: 600 8px "Oswald", sans-serif;
+  color: var(--hm-rojo);
+  text-transform: uppercase;
+  text-align: center;
+  padding-top: 1px;
+  pointer-events: none;
+}
+.hm-col { display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; z-index: 1; }
+.hm-corazones { display: flex; flex-direction: column; gap: 2px; align-items: center; justify-content: flex-end; min-height: 74px; }
+.hm-corazones i { width: 16px; height: 14px; background: var(--hm-corazon) center / contain no-repeat; image-rendering: pixelated; }
+.hm-corazones i.perdido { background-image: var(--hm-corazon-vacio); }
+.hm-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font: 600 8.5px "Oswald", sans-serif;
+  color: var(--hm-rojo);
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  min-height: 74px;
+  white-space: nowrap;
+  text-align: left;
+}
+.hds .hm-casilla {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: 1.5px solid var(--hm-tinta);
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  flex: 0 0 auto;
+}
+.hds .hm-casilla.marcada::before, .hds .hm-casilla.marcada::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  top: 50%;
+  height: 2.5px;
+  margin-top: -1px;
+  background: var(--hm-rojo);
+  transform: rotate(45deg);
+}
+.hds .hm-casilla.marcada::after { transform: rotate(-45deg); }
+.hds .hm-casilla:hover { outline: 2px solid var(--hm-rojo); outline-offset: 1px; }
+
+/* Blindaje e idiomas */
+.hm-sub { display: grid; grid-template-columns: 1fr 52px; font: 600 9px "Oswald", sans-serif; text-transform: uppercase; border-bottom: 1px solid var(--hm-tinta); }
+.hm-sub span { padding: 2px 6px; }
+.hm-sub span + span { border-left: 1px solid var(--hm-tinta); text-align: center; }
+.hm-sub-fila, .hm-sub-total { display: grid; grid-template-columns: 1fr 52px; border-bottom: 1px solid #d5d0cb; font-size: 12px; }
+.hm-sub-fila > *:first-child { padding: 2px 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hm-sub-fila b, .hm-sub-total b { text-align: center; border-left: 1px solid var(--hm-tinta); font: 600 14px "Oswald", sans-serif; }
+.hm-sub-fila.guardado { color: var(--hm-gris); text-decoration: line-through; }
+.hm-sub-total { border-bottom: 1px solid var(--hm-tinta); background: #f4f2ef; }
+.hm-sub-total span { padding: 2px 6px; font: 600 9px "Oswald", sans-serif; text-transform: uppercase; }
+.hds textarea.hm-idiomas { border: 0; min-height: 48px; font-size: 12px; background: transparent; padding: 4px 6px; }
+
+/* Efectos y heridas */
+.hm-efectos-cuerpo { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 6px; min-height: 40px; }
+.hm-efectos-cuerpo .hds-estados { margin: 0; }
+.hm-efectos-cuerpo .hds-pie { flex-basis: 100%; margin: 2px 0 0; }
+.hm-marca-efecto { padding: 1px 6px; border: 1px solid var(--hm-rojo); color: var(--hm-rojo); font: 500 11px "Oswald", sans-serif; text-transform: uppercase; }
+.hm-estres-cuerpo { padding: 2px 8px 8px; }
+
+/* Especialización */
+.hm-especializacion-cuerpo { padding: 6px 8px; min-height: 70px; }
+.hm-ent { display: flex; align-items: baseline; gap: 8px; margin: 0 0 4px; font-size: 13px; }
+.hm-ent b { font: 600 15px "Oswald", sans-serif; text-transform: uppercase; color: var(--hm-rojo); }
+.hm-ent span { font-size: 11px; color: var(--hm-gris); text-transform: uppercase; }
+.hm-habs li { padding: 3px 0; border-top: 1px dotted #c9c3bd; font-size: 12.5px; display: flex; gap: 4px; align-items: baseline; }
+.hm-habs li b { font: 500 13px "Oswald", sans-serif; text-transform: uppercase; }
+.hm-habs .hds-controles, .hm-ent .hds-controles { margin-left: auto; }
+
+/* ---------- Tablas (equipo de combate, contactos) ---------- */
+.hm-barra { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 8px; }
+.hm-barra a { font: 500 11px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 3px 9px; border: 1px solid var(--hm-tinta); background: #fff; }
+.hm-barra a:hover, .hm-barra a.on { background: var(--hm-rojo); border-color: var(--hm-rojo); color: #fff; }
+.hm-tabla { width: 100%; border-collapse: separate; border-spacing: 2px; margin: 0; background: transparent; border: 0; }
+.hm-tabla th { background: var(--hm-rojo); color: #fff; font: 500 11px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 4px 6px; text-align: center; border: 0; }
+.hm-tabla th.arma, .hm-tabla td.arma { text-align: left; }
+.hm-tabla td { border: 1px solid var(--hm-tinta); background: #fff; padding: 3px 6px; text-align: center; font-size: 12.5px; height: 26px; vertical-align: middle; }
+.hm-tabla td.arma a { display: flex; align-items: center; gap: 6px; font: 500 13px "Oswald", sans-serif; text-transform: uppercase; }
+.hm-tabla td.arma img { width: 20px; height: 20px; border: 0; }
+.hm-tabla td small { display: block; font-size: 10.5px; color: var(--hm-gris); }
+.hm-tabla td.efecto { text-align: left; font-size: 11.5px; }
+.hm-tabla td.ctrl, .hm-tabla th.ctrl { width: 62px; border: 0; background: transparent; }
+.hm-tabla tr.guardada td { color: var(--hm-gris); }
+.hm-tabla tr.relleno td.ctrl { border: 0; }
+.hm-tabla tr.en-escena td { background: #fdeceb; }
+.hm-tabla tr:nth-child(even) { background: transparent; }
+.hm-cap-mun { font: 600 12px "Oswald", sans-serif; }
+.hm-cap-mun.vacia { color: var(--hm-rojo); }
+
+/* Inventario a dos columnas */
+.hm-inventario { display: grid; grid-template-columns: 1fr 1fr; }
+.hm-inventario li { display: flex; align-items: center; gap: 6px; min-height: 27px; padding: 2px 8px; border-bottom: 1px solid var(--hm-tinta); font-size: 13px; }
+.hm-inventario li:nth-child(odd) { border-right: 1px solid var(--hm-tinta); }
+.hm-inventario img { width: 18px; height: 18px; border: 0; }
+.hm-inventario small { color: var(--hm-gris); }
+.hm-inventario .hds-controles { margin-left: auto; }
+.hm-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.hm-checks { padding: 4px 8px; }
+.hds-manual .hm-caja prose-mirror { border: 0; background: transparent; min-height: 80px; }
+.hds-manual .hm-pagina > .hm-fila-doble { margin: 8px 0; }
+
+/* Ventanas estrechas */
+@container hds (max-width: 640px) {
+  .hm-rejilla { grid-template-columns: minmax(0, 1fr); }
+  .hm-caps { max-width: 260px; }
+}
+@container hds (max-width: 760px) {
+  .hm-bloques, .hm-dos { grid-template-columns: minmax(0, 1fr); }
+  .hm-cabecera { grid-template-columns: minmax(0, 1fr) 110px; }
+  .hm-retrato { height: 120px; }
+  .hm-fila-triple { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Monitor de estrés dentro de la hoja del manual: casillas pequeñas */
+.hds-manual .hds-casilla { aspect-ratio: auto; height: 22px; min-height: 22px; border: 1.5px solid var(--hm-tinta); background: #fff; }
+.hds-manual .hds-tacha { inset: -2px; background: linear-gradient(45deg, transparent 45%, var(--hm-rojo) 45% 56%, transparent 56%), linear-gradient(-45deg, transparent 45%, var(--hm-rojo) 45% 56%, transparent 56%); }
+.hds-manual .hds-casilla.c-crisis { background: #1c1c1c; }
+.hds-manual .hds-monitor-etiquetas { font: 600 9.5px "Oswald", sans-serif; color: var(--hm-rojo); }
+.hds-manual .hds-monitor-etiquetas span { border-bottom-color: var(--hm-rojo); }

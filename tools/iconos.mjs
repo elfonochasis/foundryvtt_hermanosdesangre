@@ -120,6 +120,11 @@ escribir("marca/pausa-expediente.svg", blanco("crossed-pistols", "#f4efe4"));
 escribir("marca/pausa-kowloon.svg", blanco(["double-dragon", "dragon-head"], "#ff2f86"));
 escribir("marca/pausa-irezumi.svg", blanco(["wave-crest", "big-wave"], "#f2ebdc"));
 
+// Siluetas de fondo de la hoja del manual
+escribir("marca/silueta-jeep.svg", blanco("jeep"));
+escribir("marca/silueta-helicoptero.svg", blanco("helicopter"));
+escribir("marca/silueta-tirador.svg", blanco(["sniper-rifle", "winchester-rifle"]));
+
 // Créditos
 const lineas = [...usados.entries()].sort().map(([n, a]) => `- ${n} — ${a}`).join("\n");
 fs.writeFileSync(path.join(RAIZ, "icons", "CREDITOS.md"), `# Iconos\n\nIconos de [game-icons.net](https://game-icons.net) bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recoloreados y enmarcados para este sistema.\n\n${lineas}\n`);

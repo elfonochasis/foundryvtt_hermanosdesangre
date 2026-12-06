@@ -94,17 +94,21 @@
 .hds-nota p, .hds-chk p, .hds-bienvenida p, .hds-trauma p, .hds-episodio p { padding: 6px 8px; }
 .hds-bienvenida header, .hds-trauma header, .hds-episodio header, .hds-crisis header { padding: 6px 8px; }
 
-/* ---------- EXPEDIENTE: sellos de goma sobre papel ---------- */
-.hds-card.tema-expediente { background: #f2eee5 var(--papel-ruido); border: 1px solid #1a1918; box-shadow: 2px 2px 0 rgba(0, 0, 0, .25); }
-.hds-card.tema-expediente .hds-card-cabecera, .hds-card.tema-expediente > header { background: #161514; color: #ece6d8; border-bottom: 3px solid #b3171f; }
-.hds-card.tema-expediente h3 { font-family: "Black Ops One", sans-serif; text-transform: uppercase; letter-spacing: .02em; }
-.hds-card.tema-expediente .hds-sello-res { font-family: "Black Ops One", sans-serif; border: 3px double currentColor; transform: rotate(-6deg); opacity: .9; mix-blend-mode: multiply; }
-.hds-card.tema-expediente .r-exito .hds-sello-res { color: #1f5130; }
-.hds-card.tema-expediente .r-fallo .hds-sello-res { color: #b3171f; }
-.hds-card.tema-expediente .r-parcial .hds-sello-res { color: #9a6a0a; }
-.hds-card.tema-expediente .r-critico .hds-sello-res { color: #f2eee5; background: #b3171f; border-color: #b3171f; mix-blend-mode: normal; }
-.hds-card.tema-expediente .hds-total b { font-family: "Special Elite", monospace; }
-.hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { font-family: "Black Ops One", sans-serif; }
+/* ---------- EXPEDIENTE: la hoja del manual (papel blanco, barra roja) ---------- */
+.hds-card.tema-expediente { background: #fff; border: 1px solid #1c1c1c; }
+.hds-card.tema-expediente .hds-card-cabecera, .hds-card.tema-expediente > header { background: #c61f26; color: #fff; border-bottom: 0; }
+.hds-card.tema-expediente .hds-card-cap { font: 500 10px "Oswald", sans-serif; letter-spacing: .05em; opacity: .9; }
+.hds-card.tema-expediente h3 { font: 700 17px/1.1 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .01em; color: #fff; }
+.hds-card.tema-expediente .hds-card-img { background: #fff; padding: 2px; }
+.hds-card.tema-expediente .hds-sello-res { font: 700 15px "Oswald", sans-serif; border: 2px solid currentColor; transform: rotate(-4deg); letter-spacing: .04em; }
+.hds-card.tema-expediente .r-exito .hds-sello-res { color: #1c1c1c; }
+.hds-card.tema-expediente .r-fallo .hds-sello-res { color: #c61f26; }
+.hds-card.tema-expediente .r-parcial .hds-sello-res { color: #a86a06; }
+.hds-card.tema-expediente .r-critico .hds-sello-res { color: #fff; background: #c61f26; border-color: #c61f26; }
+.hds-card.tema-expediente .hds-total b, .hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { font: 700 30px "Oswald", sans-serif; }
+.hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { color: #c61f26; }
+.hds-card.tema-expediente button { font: 500 12px "Oswald", sans-serif; background: #fff; }
+.hds-card.tema-expediente .hds-desglose summary { font-family: "Oswald", sans-serif; }
 
 /* ---------- KOWLOON: rótulos de neón ---------- */
 .hds-card.tema-kowloon { background: radial-gradient(100% 80% at 100% 0, rgba(255, 47, 134, .18), transparent 60%), #0d0e13; border: 1px solid #2a2d40; border-radius: 4px; color: #ebe7f2; box-shadow: 0 0 0 1px rgba(255, 47, 134, .25), 0 0 14px rgba(255, 47, 134, .18); }

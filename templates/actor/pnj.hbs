@@ -32,6 +32,7 @@
     {{> hds-nav}}
     <div class="hds-paneles">
       <section class="hds-tab {{tab.ficha}}" data-group="primary" data-tab="ficha">
+        <div class="hds-barra-acciones hds-barra-pnj"><a class="hds-boton" data-action="importar" data-tooltip="Pega el bloque del manual o de una aventura"><i class="fa-solid fa-paste"></i> Importar bloque</a><a class="hds-boton" data-action="iniciativa"><i class="fa-solid fa-bolt"></i> Iniciativa</a></div>
         <div class="hds-categorias" role="radiogroup" aria-label="Categoría">
           {{#each categorias}}
           <a class="hds-categoria {{#if sel}}sel{{/if}}" data-action="categoria" data-cat="{{k}}" data-tooltip="{{desc}}">{{label}}</a>

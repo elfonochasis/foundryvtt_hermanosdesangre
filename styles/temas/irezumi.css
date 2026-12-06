@@ -108,7 +108,7 @@
     radial-gradient(circle at 78% 22%, #b3261e 0 9%, transparent 10%);
   filter: blur(.3px);
 }
-.tema-irezumi .hds-monitor-etiquetas { font-family: var(--f-titulo); letter-spacing: .06em; text-transform: none; font-size: 11px; color: var(--hds-tinta); }
+.tema-irezumi .hds-monitor-etiquetas { font-family: var(--f-titulo); letter-spacing: .06em; text-transform: none; font-size: 10.5px; letter-spacing: 0; color: var(--hds-tinta); }
 .tema-irezumi .hds-casilla.c-muerto { background: #1d1915; }
 .tema-irezumi .hds-casilla.c-muerto .hds-tacha { background: linear-gradient(35deg, transparent 42%, #efe7d6 43% 52%, transparent 58%); }
 

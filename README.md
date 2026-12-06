@@ -4,7 +4,7 @@
 
 Sistema para jugar a **Hermanos de Sangre** (The Hills Press), el juego de rol de operaciones especiales, y a sus hacks **Hard Boiled** (cine de acción de Hong Kong), **Blood of the Yakuza** y **A la deriva** (estrés y trauma) en [Foundry Virtual Tabletop](https://foundryvtt.com).
 
-Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: la **hoja de servicio** del juego base (papel de oficio, rojo de portada, estarcido y cinta de rotular), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
+Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: la **hoja de personaje del manual** para el juego base (franja roja de portada, celdas rotuladas en rojo, Monitor de estado con corazones pixelados y la segunda página de Equipo de combate e inventario), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
 
 - **Foundry:** v13 · **Idioma:** español · **ID:** `hermanos-de-sangre`
 
@@ -39,11 +39,17 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 ## Qué incluye
 
 ### Hojas con navegación vertical
+- **Juego base fiel a la hoja oficial** (pp. 146-147 del manual): Información personal con retrato, Capacidades en celdas rojas, KAG / Puntos de Drama / Avance, Motivación y Reacción, Virtudes y Defectos con tirada, Monitor de estado con corazones y rótulos verticales, Blindaje (Protección/Blindaje), Idiomas, Efectos y heridas y Especialización. En Combate y Logística, las tablas *Equipo de combate* (Arma · Daño · Cap. · Modo · Alcance · Efecto) e *Inventario* a dos columnas con filas en blanco, como en papel.
 - **Personaje:** Ficha (12 Capacidades con tirada al clic, Monitor de Estado de 8 casillas, rasgos con tirada 2d6, KAG, Avance, Impulso), Combate (armas con munición, apuntar, iniciativa, blindaje, estados), Habilidades (entrenamiento y Habilidades Especiales), Logística, Contactos, Psique (con A la deriva) e Historia.
 - **PNJ:** figurante, secundario o principal. Nivel + especialidades (vacío = usa el Nivel) o Capacidades completas con rango (importante, élite, superior). Notas confidenciales solo para el DJ.
 - **Vehículo:** VEL/EST/TRI/PAS/BLI con valores efectivos por daño, monitor de Estructura + 4 y estados, tripulación por arrastre, maniobras, incidentes, taller y armamento integrado.
 - **Objetos:** arma, blindaje, equipo, Habilidad Especial (con automatización configurable), entrenamiento, contacto, patología y patógeno.
 - La navegación se pliega a iconos en ventanas estrechas. Arrastra Capacidades u objetos a la barra de macros.
+
+<p align="center">
+  <img src="docs/capturas/combate-expediente.webp" alt="Equipo de combate del juego base, como en la hoja del manual" width="440">
+  <img src="docs/capturas/equipo-expediente.webp" alt="Inventario a dos columnas del juego base" width="440">
+</p>
 
 <p align="center">
   <img src="docs/capturas/combate-kowloon.webp" alt="Pestaña Combate en Hard Boiled" width="440">
@@ -75,6 +81,7 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 <p align="center"><img src="docs/capturas/vehiculo-expediente.webp" alt="Hoja de vehículo y seguimiento de persecución" width="900"></p>
 
 ### QoL para jugadores y DJ
+- **Importar bloque de PNJ:** pega el bloque de estadísticas de un manual o PDF (Capacidades, Nivel, Reacción, Blindaje, armas…) y la hoja se rellena sola; botón de Iniciativa en la misma barra.
 - **Reclutamiento:** asistente paso a paso (Básico 8 · Avanzado 6 · Vida civil 10) con límites, entrenamientos de la ambientación, Habilidad gratuita, segunda Habilidad de pago, idiomas y rasgos.
 - **Modo Avance:** mejora Capacidades con los costes del manual y compra Habilidades al soltarlas.
 - **Conozco a un tipo…:** crea contactos generalista, concentrado o especialista tirando las cinco tablas; KAG automático según el número de PJ y contador por sesión.
@@ -84,7 +91,13 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 
 <p align="center">
   <img src="docs/capturas/reclutamiento.webp" alt="Asistente de reclutamiento" width="440">
-  <img src="docs/capturas/pnj-irezumi.webp" alt="PNJ principales en dos ambientaciones" width="440">
+  <img src="docs/capturas/contactos-irezumi.webp" alt="Conozco a un tipo… en Blood of the Yakuza" width="440">
+</p>
+
+<p align="center"><img src="docs/capturas/pnj.webp" alt="PNJ principales con Importar bloque en Blood of the Yakuza y Hard Boiled" width="900"></p>
+<p align="center">
+  <img src="docs/capturas/pnj-expediente.webp" alt="PNJ del juego base" width="440">
+  <img src="docs/capturas/objetos.webp" alt="Hojas de objeto" width="440">
 </p>
 
 ### A la deriva
@@ -109,6 +122,7 @@ Las descripciones son resúmenes propios para consultar en mesa: **no sustituyen
 cd tools && npm install
 npm run datos       # regenera src/packs y la lista de compendios de system.json
 npm run comprobar   # sintaxis, plantillas, manifiesto, compendios y rutas
+npm run prueba      # ejecuta el código real del sistema en un Foundry simulado (~900 comprobaciones)
 npm run packs       # compila src/packs → packs (LevelDB)
 npm run capturas    # renderiza las plantillas reales y hace las capturas de docs/
 node iconos.mjs /ruta/a/game-icons   # regenera los iconos

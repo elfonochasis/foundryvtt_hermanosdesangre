@@ -1,0 +1,267 @@
+{{!-- Hoja de personaje del juego base: reproduce la hoja oficial del manual (págs. 146-147). --}}
+<div class="hds-drop hds-manual">
+  <header class="hm-cabecera">
+    <div class="hm-banda"><h1 class="hm-marca"><span>H</span>ermanos de <span>S</span>angre</h1></div>
+    <div class="hm-info">
+      <h2 class="hm-seccion">Información personal</h2>
+      <div class="hm-filas">
+        <label class="hm-fila"><span class="hm-et">Personaje</span><input class="hds-nombre hm-v" type="text" name="name" value="{{actor.name}}" {{#unless editable}}disabled{{/unless}}></label>
+        <label class="hm-fila"><span class="hm-et">Jugador</span><input class="hm-v" type="text" name="system.bio.jugador" value="{{system.bio.jugador}}"></label>
+        <div class="hm-fila hm-fila-doble">
+          <label><span class="hm-et">Edad</span><input class="hm-v" type="text" name="system.bio.edad" value="{{system.bio.edad}}"></label>
+          <label><span class="hm-et">Sexo</span><input class="hm-v" type="text" name="system.bio.sexo" value="{{system.bio.sexo}}"></label>
+        </div>
+        <label class="hm-fila"><span class="hm-et">Alias</span><input class="hm-v" type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="—"></label>
+      </div>
+    </div>
+    <figure class="hm-retrato" data-action="imagen" data-tooltip="Cambiar retrato">
+      <img src="{{actor.img}}" alt="{{actor.name}}">
+      <figcaption>Retrato</figcaption>
+    </figure>
+  </header>
+
+  {{#if sinCrear}}
+  <aside class="hds-aviso-crear"><p>Personaje sin alistar.</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Reclutamiento</button></aside>
+  {{/if}}
+
+  <div class="hds-cuerpo">
+    {{> hds-nav}}
+    <div class="hds-paneles">
+
+      {{!-- ===================== FICHA (hoja 1) ===================== --}}
+      <section class="hds-tab hm-pagina {{tab.ficha}}" data-group="primary" data-tab="ficha">
+        <h2 class="hm-seccion">Capacidades
+          <a class="hm-accion {{#if modoAvance}}on{{/if}}" data-action="modoAvance" data-tooltip="Modo Avance: gasta puntos para mejorar Capacidades">Mejorar</a>
+        </h2>
+        <div class="hm-rejilla">
+          <ol class="hm-caps {{#if modoAvance}}en-avance{{/if}}">
+            {{#each capacidades}}
+            <li class="hm-cap {{#if entrenamiento}}de-entrenamiento{{/if}}" data-tooltip="{{estimacion}}{{#if entrenamiento}} · de tu entrenamiento{{/if}}">
+              <a class="hm-et" data-action="tirar" data-cap="{{k}}" data-drag-cap="{{k}}">{{label}}</a>
+              <input class="hm-v hm-num" type="number" name="system.capacidades.{{k}}.value" value="{{valor}}" min="0" max="5" aria-label="{{label}}" {{#unless @root.editable}}disabled{{/unless}}>
+              {{#if @root.modoAvance}}<a class="hm-mejorar" data-action="mejorar" data-cap="{{k}}" data-tooltip="+1 por {{#if (hdsGt valor 3)}}2{{else}}1{{/if}} de Avance"><i class="fa-solid fa-plus"></i></a>{{/if}}
+            </li>
+            {{/each}}
+          </ol>
+
+          <div class="hm-derecha">
+            <div class="hm-fila hm-fila-triple">
+              <div data-tooltip="Contactos (Conozco a un tipo…) disponibles en la sesión"><span class="hm-et">KAG</span><output class="hm-v hm-num">{{kagTxt}}</output></div>
+              <div><span class="hm-et">Puntos de Drama</span>
+                <span class="hm-v hm-drama"><a data-action="contador" data-ruta="system.drama.value" data-delta="-1" data-min="0" data-max="3" aria-label="Quitar"><i class="fa-solid fa-minus"></i></a><b>{{system.drama.value}}</b><a data-action="contador" data-ruta="system.drama.value" data-delta="1" data-min="0" data-max="3" aria-label="Sumar"><i class="fa-solid fa-plus"></i></a></span></div>
+              <div><span class="hm-et">Puntos de Avance</span><input class="hm-v hm-num" type="number" name="system.avance.value" value="{{system.avance.value}}" min="0"></div>
+            </div>
+            <div class="hm-fila hm-fila-reaccion">
+              <label><span class="hm-et">Motivación</span><input class="hm-v" type="text" name="system.personalidad.motivacion" value="{{system.personalidad.motivacion}}"><a class="hm-dado" data-action="rasgo" data-rasgo="motivacion" data-tooltip="Tirar 2d6"><i class="fa-solid fa-dice"></i></a></label>
+              <a data-action="iniciativa" data-tooltip="Detectar + Disparar + Luchar. Clic: tirar iniciativa"><span class="hm-et">Reacción</span><output class="hm-v hm-num">{{system.reaccion}}</output></a>
+            </div>
+            <label class="hm-fila"><span class="hm-et">Virtudes</span><input class="hm-v" type="text" name="system.personalidad.virtud" value="{{system.personalidad.virtud}}"><a class="hm-dado" data-action="rasgo" data-rasgo="virtud" data-tooltip="Tirar 2d6"><i class="fa-solid fa-dice"></i></a></label>
+            <label class="hm-fila"><span class="hm-et">Defectos</span><input class="hm-v" type="text" name="system.personalidad.defecto" value="{{system.personalidad.defecto}}"><a class="hm-dado" data-action="rasgo" data-rasgo="defecto" data-tooltip="Tirar 2d6"><i class="fa-solid fa-dice"></i></a></label>
+
+            <div class="hm-bloques">
+              <div class="hm-caja hm-monitor">
+                <h3 class="hm-cab">Monitor de estado <small class="e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</small></h3>
+                <div class="hm-monitor-cuerpo">
+                  <span class="hm-sano">Sano</span>
+                  {{#each monitorManual}}
+                  <div class="hm-col {{#if sano}}sano{{/if}}">
+                    {{#if sano}}<span class="hm-corazones">{{#each corazones}}<i class="{{#if ../marcada}}perdido{{/if}}"></i>{{/each}}</span>
+                    {{else}}<span class="hm-vertical">{{vertical}}</span>{{/if}}
+                    <button type="button" class="hm-casilla {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="salud" data-tooltip="{{label}}" aria-label="{{label}}" {{#unless @root.editable}}disabled{{/unless}}></button>
+                  </div>
+                  {{/each}}
+                </div>
+              </div>
+              <div class="hm-caja hm-blindaje">
+                <h3 class="hm-cab">Blindaje</h3>
+                <div class="hm-sub"><span>Protección</span><span>Blindaje</span></div>
+                {{#each blindajes}}
+                <div class="hm-sub-fila {{#unless system.equipado}}guardado{{/unless}}" data-item-id="{{id}}">
+                  <a data-action="equipar" data-tooltip="{{#if system.equipado}}Quitárselo{{else}}Ponérselo{{/if}}">{{name}}</a><b>{{system.valor}}</b>
+                </div>
+                {{else}}<div class="hm-sub-fila vacia"><span>—</span><b>{{#if system.blindaje}}{{system.blindaje}}{{/if}}</b></div>{{/each}}
+                <div class="hm-sub-total"><span>Total</span><b>{{system.blindaje}}</b></div>
+                <h3 class="hm-cab">Idiomas</h3>
+                <textarea class="hm-idiomas" name="system.idiomas" rows="3">{{system.idiomas}}</textarea>
+              </div>
+            </div>
+
+            <div class="hm-caja hm-efectos">
+              <h3 class="hm-cab">Efectos y heridas</h3>
+              <div class="hm-efectos-cuerpo">
+                {{> hds-estados}}
+                {{#if system.impulso}}<span class="hm-marca-efecto">Impulso de moral −{{system.impulso}}</span>{{/if}}
+                {{#if system.apuntar}}<span class="hm-marca-efecto">Apuntando {{system.apuntar}}</span>{{/if}}
+                {{#if system.furia}}<span class="hm-marca-efecto">Furia +2</span>{{/if}}
+                {{#unless hayEfectos}}<span class="hds-vacio">Sin efectos.</span>{{/unless}}
+                {{#if recuperacion.salud}}<p class="hds-pie" data-tooltip="Sin reposo: {{recuperacion.salud.reposo}} · {{recuperacion.salud.medico}}">Curación: {{recuperacion.salud.normal}} de reposo. <a data-action="descanso">Recuperar</a></p>{{/if}}
+              </div>
+            </div>
+
+            {{#if estres}}
+            <div class="hm-caja hm-estres">
+              <h3 class="hm-cab">Monitor de estrés <small class="e-{{system.estres.estado.id}}">{{system.estres.estado.label}}</small></h3>
+              <div class="hm-estres-cuerpo">{{> hds-monitor casillas=monitorEstres ruta="estres" titulo="Monitor de estrés"}}</div>
+            </div>
+            {{/if}}
+          </div>
+        </div>
+
+        <h2 class="hm-seccion">Especialización</h2>
+        <div class="hm-caja hm-especializacion">
+          <h3 class="hm-cab">Entrenamiento avanzado / Habilidades especiales
+            {{#if entrenamiento}}<a class="hm-cab-accion" data-action="elegirHabilidad">Elegir habilidad</a>{{/if}}</h3>
+          <div class="hm-especializacion-cuerpo">
+            {{#if entrenamiento}}
+            <p class="hm-ent" data-item-id="{{entrenamiento.id}}"><a data-action="mostrar"><b>{{entrenamiento.name}}</b></a> <span>{{entrenamiento.caps}}</span>
+              {{#if editable}}<span class="hds-controles"><a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></span>{{/if}}</p>
+            {{else}}
+            <p class="hds-soltar-aqui">Arrastra un Entrenamiento avanzado o usa <a data-action="reclutar">Reclutamiento</a>.</p>
+            {{/if}}
+            <ul class="hm-habs">
+              {{#each habilidades}}
+              <li data-item-id="{{id}}" data-drag-item="{{id}}"><a data-action="mostrar"><b>{{name}}</b></a>{{#if auto}} <i class="fa-solid fa-gears hds-auto" data-tooltip="Automatizada"></i>{{/if}} — {{resumen}}
+                {{#if @root.editable}}<span class="hds-controles"><a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></span>{{/if}}</li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {{!-- ===================== EQUIPO DE COMBATE (hoja 2) ===================== --}}
+      <section class="hds-tab hm-pagina {{tab.combate}}" data-group="primary" data-tab="combate">
+        <h2 class="hm-seccion">Equipo de combate
+          {{#if editable}}<a class="hm-accion" data-action="crear" data-type="arma" data-nombre="Nueva arma"><i class="fa-solid fa-plus"></i> Arma</a>{{/if}}</h2>
+        <div class="hm-barra">
+          <a data-action="iniciativa"><i class="fa-solid fa-bolt"></i> Iniciativa 1d6 + {{system.reaccion}}</a>
+          <a class="{{#if system.apuntar}}on{{/if}}" data-action="apuntar" data-tooltip="Cada asalto: −1 al disparo (mín. 10). Mayús: dejar de apuntar"><i class="fa-solid fa-crosshairs"></i> Apuntar {{system.apuntar}}/{{apuntarMax}}</a>
+          <a data-action="auxilios"><i class="fa-solid fa-kit-medical"></i> Primeros auxilios</a>
+          <a data-action="quedate"><i class="fa-solid fa-heart-pulse"></i> ¡Quédate conmigo!</a>
+        </div>
+        <table class="hm-tabla">
+          <thead><tr><th class="arma">Arma</th><th>Daño</th><th>Cap.</th><th>Modo</th><th>Alcance</th><th class="efecto">Efecto</th><th class="ctrl"></th></tr></thead>
+          <tbody>
+            {{#each armas}}
+            <tr class="{{#unless s.equipada}}guardada{{/unless}}" data-item-id="{{id}}" data-drag-item="{{id}}">
+              <td class="arma"><a data-action="usar" data-tooltip="{{#if explosivo}}Detonar{{else}}Atacar (Mayús: sin diálogo){{/if}}"><img src="{{img}}" alt="">{{name}}</a></td>
+              <td>{{dano}}</td>
+              <td>{{#if municion}}<a class="hm-cap-mun {{#if municion.vacia}}vacia{{/if}}" data-action="recargar" data-tooltip="Recargar">{{municion.valor}}/{{municion.max}}{{municion.tipo}}</a>{{else}}{{#if cantidad}}×{{cantidad}}{{else}}—{{/if}}{{/if}}</td>
+              <td>{{modos}}</td>
+              <td>{{ae}}</td>
+              <td class="efecto">{{efectos}}{{#if teatral}} <a class="hds-boton-mini {{#if cargado}}on{{/if}}" data-action="cargaTeatral">CHK</a>{{/if}}</td>
+              <td class="ctrl">{{#if @root.editable}}<span class="hds-controles"><a data-action="equipar" data-tooltip="{{#if s.equipada}}Guardar{{else}}Empuñar{{/if}}"><i class="fa-solid {{#if s.equipada}}fa-hand-fist{{else}}fa-box-archive{{/if}}"></i></a><a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></span>{{/if}}</td>
+            </tr>
+            {{/each}}
+            {{#each rellenoArmas}}<tr class="relleno"><td class="arma">&nbsp;</td><td></td><td></td><td></td><td></td><td class="efecto"></td><td class="ctrl"></td></tr>{{/each}}
+          </tbody>
+        </table>
+        <p class="hds-pie">Arrastra armas desde el compendio. Hemorragia: 1 punto cada 5 asaltos · Fuego: cada 2 · Aturdido: 1d6 asaltos.</p>
+      </section>
+
+      {{!-- ===================== EQUIPO GENERAL ===================== --}}
+      <section class="hds-tab hm-pagina {{tab.equipo}}" data-group="primary" data-tab="equipo">
+        <h2 class="hm-seccion">Equipo general
+          {{#if editable}}<a class="hm-accion" data-action="crear" data-type="equipo" data-nombre="Nuevo equipo"><i class="fa-solid fa-plus"></i> Equipo</a>{{/if}}</h2>
+        <div class="hm-caja">
+          <h3 class="hm-cab">Inventario</h3>
+          <ol class="hm-inventario">
+            {{#each inventario}}
+            <li data-item-id="{{id}}" data-drag-item="{{id}}">
+              <img src="{{img}}" alt=""><a data-action="mostrar">{{name}}</a>{{#if (hdsGt system.cantidad 1)}} <small>×{{system.cantidad}}</small>{{/if}}
+              {{#if @root.editable}}<span class="hds-controles">{{#if (hdsEq type "patogeno")}}<a data-action="usar" data-tooltip="Exposición"><i class="fa-solid fa-biohazard"></i></a>{{/if}}{{#if (hdsEq type "equipo")}}<a data-action="contador" data-item-id="{{id}}" data-ruta="system.cantidad" data-delta="-1"><i class="fa-solid fa-minus"></i></a><a data-action="contador" data-item-id="{{id}}" data-ruta="system.cantidad" data-delta="1"><i class="fa-solid fa-plus"></i></a>{{/if}}<a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></span>{{/if}}
+            </li>
+            {{/each}}
+            {{#each rellenoInv}}<li class="relleno">&nbsp;</li>{{/each}}
+          </ol>
+        </div>
+      </section>
+
+      {{!-- ===================== CONTACTOS ===================== --}}
+      <section class="hds-tab hm-pagina {{tab.contactos}}" data-group="primary" data-tab="contactos">
+        <h2 class="hm-seccion">{{textos.contactos}} <a class="hm-accion" data-action="contacto"><i class="fa-solid fa-address-book"></i> Nuevo contacto</a></h2>
+        <div class="hds-kag-barra">
+          <span>KAG en esta sesión</span>
+          <span class="hds-kag-pips">{{#each kagPips}}<i class="{{#if usado}}usado{{/if}}"></i>{{/each}}</span>
+          <b>{{kagTxt}}</b>
+          <label class="hds-kag-manual" data-tooltip="Vacío: automático según el número de PJ">Base manual <input type="number" name="system.kag.manual" value="{{hdsVal source.kag.manual}}" min="0" placeholder="auto"></label>
+          <a data-action="contador" data-ruta="system.kag.usados" data-delta="-1" data-tooltip="Liberar un KAG"><i class="fa-solid fa-rotate-left"></i></a>
+        </div>
+        <table class="hm-tabla hm-tabla-contactos">
+          <thead><tr><th class="arma">Contacto</th><th>Nivel</th><th class="efecto">Relación</th><th class="efecto">Qué hará</th><th class="ctrl"></th></tr></thead>
+          <tbody>
+            {{#each contactos}}
+            <tr class="{{#if s.enEscena}}en-escena{{/if}}" data-item-id="{{id}}" data-drag-item="{{id}}">
+              <td class="arma"><a data-action="mostrar"><img src="{{img}}" alt="">{{name}}</a><small>{{s.oficio}}</small></td>
+              <td>{{s.nivel}}{{#if s.especialidades}}<small>{{s.especialidades}}</small>{{/if}}</td>
+              <td class="efecto">{{s.relacion}}<small>{{s.obligado}}</small></td>
+              <td class="efecto">{{s.quePuede}}</td>
+              <td class="ctrl"><span class="hds-controles"><a data-action="usarContacto" data-tooltip="{{#if s.enEscena}}Despedirse{{else}}Llamarle (gasta 1 KAG){{/if}}"><i class="fa-solid {{#if s.enEscena}}fa-phone-slash{{else}}fa-phone{{/if}}"></i></a>{{#if @root.editable}}<a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a>{{/if}}</span></td>
+            </tr>
+            {{else}}<tr class="relleno"><td colspan="5" class="hds-vacio">Siempre conoces a un tipo. Pulsa «Nuevo contacto».</td></tr>{{/each}}
+          </tbody>
+        </table>
+      </section>
+
+      {{!-- ===================== PSIQUE (A la deriva) ===================== --}}
+      {{#if estres}}
+      <section class="hds-tab hm-pagina {{tab.psique}}" data-group="primary" data-tab="psique">
+        <h2 class="hm-seccion">A la deriva</h2>
+        <div class="hm-caja">
+          <h3 class="hm-cab">Monitor de estrés <small class="e-{{system.estres.estado.id}}">{{system.estres.estado.label}}</small></h3>
+          <div class="hm-estres-cuerpo">
+            {{> hds-monitor casillas=monitorEstres ruta="estres" titulo="Monitor de estrés"}}
+            {{#if system.psique.crisis}}<p class="hds-crisis-activa">Crisis: {{system.psique.crisis}} <a data-action="arriba">¡Arriba, soldado!</a></p>{{/if}}
+            <div class="hm-barra">
+              <a data-action="estresManual"><i class="fa-solid fa-plus"></i> Sumar estrés</a>
+              <a data-action="trauma"><i class="fa-solid fa-brain"></i> Chequeo de Trauma</a>
+              <a data-action="tranquilizantes"><i class="fa-solid fa-pills"></i> Tranquilizantes (−2)</a>
+              <a data-action="arriba"><i class="fa-solid fa-hand"></i> ¡Arriba, soldado!</a>
+              <a data-action="descanso"><i class="fa-solid fa-bed"></i> Recuperarse</a>
+            </div>
+            {{#if recuperacion.estres}}<p class="hds-pie">Recuperación: {{recuperacion.estres}} relajado · {{recuperacion.estresTratado}} con tratamiento.</p>{{/if}}
+          </div>
+        </div>
+        <div class="hm-dos">
+          <div class="hm-caja">
+            <h3 class="hm-cab">Estrés postraumático</h3>
+            <ol class="hds-patologias">
+              {{#each patologias}}
+              <li class="hds-patologia g-{{s.grado}} {{#if s.episodio}}episodio{{/if}}" data-item-id="{{id}}">
+                <img src="{{img}}" alt="">
+                <div><a data-action="mostrar">{{name}}</a><small>{{grado.label}} · control {{grado.dif}} · −{{grado.pen}} en episodio</small>{{#if s.episodio}}<span class="hds-sello-mini">Episodio {{s.finEpisodio}}</span>{{/if}}</div>
+                <span class="hds-controles"><a data-action="episodio" data-tooltip="Control de episodio"><i class="fa-solid fa-dice-d6"></i></a><a data-action="finEpisodio"><i class="fa-solid fa-toggle-{{#if s.episodio}}on{{else}}off{{/if}}"></i></a>{{#if @root.editable}}<a data-action="borrar"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+              </li>
+              {{else}}<li class="hds-vacio">Sin patologías.</li>{{/each}}
+            </ol>
+          </div>
+          <div class="hm-caja">
+            <h3 class="hm-cab">Medicación y secuelas</h3>
+            <div class="hm-checks">
+              <label class="hds-check"><input type="checkbox" name="system.psique.sedado" {{hdsCheck system.psique.sedado}}> Bajo tranquilizantes <small>−1 atención y coordinación</small></label>
+              <label class="hds-check"><input type="checkbox" name="system.psique.medicado" {{hdsCheck system.psique.medicado}}> Fármacos <small>+4 al control, −1 social/mental</small></label>
+              <label class="hds-check"><input type="checkbox" name="system.psique.adicto" {{hdsCheck system.psique.adicto}}> Adicción</label>
+              <label class="hds-check"><input type="checkbox" name="system.psique.abstinencia" {{hdsCheck system.psique.abstinencia}}> Abstinencia <small>−2 a todo</small></label>
+            </div>
+          </div>
+        </div>
+      </section>
+      {{/if}}
+
+      {{!-- ===================== OTRA INFORMACIÓN ===================== --}}
+      <section class="hds-tab hm-pagina {{tab.historia}}" data-group="primary" data-tab="historia">
+        <h2 class="hm-seccion">Otra información</h2>
+        <div class="hm-caja"><h3 class="hm-cab">Descripción</h3>
+          <prose-mirror name="system.bio.descripcion" value="{{system.bio.descripcion}}" toggled data-document-uuid="{{actor.uuid}}">{{{bio.descripcion}}}</prose-mirror></div>
+        <div class="hm-caja"><h3 class="hm-cab">Trasfondo</h3>
+          <prose-mirror name="system.bio.trasfondo" value="{{system.bio.trasfondo}}" toggled data-document-uuid="{{actor.uuid}}">{{{bio.trasfondo}}}</prose-mirror></div>
+        <div class="hm-caja"><h3 class="hm-cab">Notas</h3>
+          <prose-mirror name="system.bio.notas" value="{{system.bio.notas}}" toggled data-document-uuid="{{actor.uuid}}">{{{bio.notas}}}</prose-mirror></div>
+        <div class="hm-fila hm-fila-doble">
+          <label><span class="hm-et">Unidad</span><input class="hm-v" type="text" name="system.bio.unidad" value="{{system.bio.unidad}}"></label>
+          <label><span class="hm-et">Ambientación</span><select class="hm-v" name="system.ambientacion">{{#each ambientaciones}}<option value="{{k}}" {{hdsSel k @root.source.ambientacion}}>{{label}}</option>{{/each}}</select></label>
+        </div>
+        <p class="hds-pie"><a data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Asistente de Reclutamiento</a> · <a data-action="descanso"><i class="fa-solid fa-bed"></i> Curación y recuperación</a></p>
+      </section>
+    </div>
+  </div>
+</div>

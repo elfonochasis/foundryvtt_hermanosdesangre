@@ -27,6 +27,7 @@
     "styles/fuentes.css",
     "styles/base.css",
     "styles/temas/expediente.css",
+    "styles/temas/manual.css",
     "styles/temas/kowloon.css",
     "styles/temas/irezumi.css",
     "styles/chat.css",
