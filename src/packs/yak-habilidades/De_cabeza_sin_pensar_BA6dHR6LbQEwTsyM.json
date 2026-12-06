@@ -1,0 +1,27 @@
+{
+  "_id": "BA6dHR6LbQEwTsyM",
+  "_key": "!items!BA6dHR6LbQEwTsyM",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-rayo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "De cabeza sin pensar",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Chimpira (チンピラ)",
+    "ambientacion": "yakuza",
+    "clave": "deCabeza",
+    "resumen": "Tu Reacción sube 3.",
+    "situacionales": [],
+    "descripcion": "<p>Tu Reacción sube 3.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

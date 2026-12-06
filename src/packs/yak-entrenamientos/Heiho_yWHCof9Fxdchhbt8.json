@@ -1,0 +1,36 @@
+{
+  "_id": "yWHCof9Fxdchhbt8",
+  "_key": "!items!yWHCof9Fxdchhbt8",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-heiho.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Heiho (へいほ)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "yakuza",
+    "capacidades": [
+      "disparar",
+      "esforzarse",
+      "luchar"
+    ],
+    "habilidades": [
+      "Pistolero",
+      "Matar en Silencio",
+      "Tirador Letal",
+      "El camino de la espada",
+      "Largo Alcance"
+    ],
+    "lema": "No eres un soldado: eres un arma.",
+    "descripcion": "<p>Especialista en violencia: ajustes de cuentas, palizas y asesinatos, en un mundo de honor y sangre.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Blood of the Yakuza</i></p>"
+  }
+}

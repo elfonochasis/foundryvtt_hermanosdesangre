@@ -1,0 +1,57 @@
+{
+  "_id": "TFJoJqq5OD5cTUTg",
+  "_key": "!items!TFJoJqq5OD5cTUTg",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-c4.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Explosivo plástico",
+  "type": "arma",
+  "system": {
+    "tipo": "explosivo",
+    "dano": 6,
+    "efectos": [
+      "destrozar",
+      "puntoVital"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 0,
+      "max": 0,
+      "tipo": "C"
+    },
+    "explosivo": true,
+    "porKg": true,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": "<p>6D por kilo. Necesita detonador; uno remoto llega a unos 2 km (o más con un móvil).</p>"
+  }
+}

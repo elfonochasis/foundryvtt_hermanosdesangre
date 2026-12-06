@@ -1,0 +1,36 @@
+{
+  "_id": "cFD3fZnksApqucNa",
+  "_key": "!items!cFD3fZnksApqucNa",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-k9.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Instructor K9",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "detectar",
+      "persuadir",
+      "tratar"
+    ],
+    "habilidades": [
+      "K9: Seguridad y Defensa",
+      "K9: Especialista en Detección",
+      "K9: Especialista en Rescate",
+      "K9: Ataque Coordinado",
+      "K9: Vínculo"
+    ],
+    "lema": "Nunca trabajas solo.",
+    "descripcion": "<p>Especialista que opera con perros entrenados de seguridad, detección o rescate (extra opcional del manual).</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

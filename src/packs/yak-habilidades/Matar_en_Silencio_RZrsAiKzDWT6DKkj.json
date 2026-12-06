@@ -1,0 +1,27 @@
+{
+  "_id": "RZrsAiKzDWT6DKkj",
+  "_key": "!items!RZrsAiKzDWT6DKkj",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-cuchillo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Matar en Silencio",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Heiho (へいほ)",
+    "ambientacion": "yakuza",
+    "clave": "matarEnSilencio",
+    "resumen": "Atacando con sigilo a un enemigo sorprendido, tus ataques (incluso desarmado) ganan Punto vital.",
+    "situacionales": [],
+    "descripcion": "<p>Atacando con sigilo a un enemigo sorprendido, tus ataques (incluso desarmado) ganan Punto vital.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

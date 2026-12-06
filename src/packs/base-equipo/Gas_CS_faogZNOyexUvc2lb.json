@@ -1,0 +1,25 @@
+{
+  "_id": "faogZNOyexUvc2lb",
+  "_key": "!items!faogZNOyexUvc2lb",
+  "img": "systems/hermanos-de-sangre/icons/items/patogeno.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Gas CS",
+  "type": "patogeno",
+  "system": {
+    "transmisor": "Contacto, respirado",
+    "virulencia": 3,
+    "efectoMecanico": "",
+    "descripcion": "<p>Irritación de ojos y dificultad para respirar al menos 3d6 minutos: Aturdido mientras dure.</p>"
+  }
+}

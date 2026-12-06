@@ -1,0 +1,19 @@
+{
+  "name": "hermanos-de-sangre-tools",
+  "private": true,
+  "type": "module",
+  "description": "Herramientas de mantenimiento del sistema Hermanos de Sangre para Foundry VTT",
+  "scripts": {
+    "datos": "node datos/generar.mjs",
+    "packs": "node build-packs.mjs",
+    "unpack": "node build-packs.mjs --unpack",
+    "comprobar": "node comprobar.mjs",
+    "capturas": "node capturas/render.mjs && python3 capturas/capturar.py"
+  },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.0"
+  },
+  "devDependencies": {
+    "handlebars": "^4.7.8"
+  }
+}

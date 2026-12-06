@@ -1,0 +1,24 @@
+{
+  "_id": "EZazXbkut80HRNQS",
+  "_key": "!items!EZazXbkut80HRNQS",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-pastillas.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Tranquilizantes",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "tranquilizantes",
+    "descripcion": "<p>A la deriva: una dosis elimina 2 de Estrés, con somnolencia (−1) y riesgo de adicción.</p>"
+  }
+}

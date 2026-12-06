@@ -1,0 +1,24 @@
+{
+  "_id": "GwufUNnMWIxvhnYw",
+  "_key": "!items!GwufUNnMWIxvhnYw",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-dron.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Dron profesional",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Media hora de autonomía, 3 km, cámara HD y GPS.</p>"
+  }
+}

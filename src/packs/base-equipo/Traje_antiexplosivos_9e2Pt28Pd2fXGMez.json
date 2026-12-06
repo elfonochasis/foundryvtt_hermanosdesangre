@@ -1,0 +1,24 @@
+{
+  "_id": "9e2Pt28Pd2fXGMez",
+  "_key": "!items!9e2Pt28Pd2fXGMez",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-traje.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Traje antiexplosivos",
+  "type": "blindaje",
+  "system": {
+    "valor": 3,
+    "equipado": true,
+    "descripcion": ""
+  }
+}

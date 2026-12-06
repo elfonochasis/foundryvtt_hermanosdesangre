@@ -1,0 +1,88 @@
+{
+  "_id": "fLYAibYT3K9xpAq8",
+  "_key": "!actors!fLYAibYT3K9xpAq8",
+  "img": "systems/hermanos-de-sangre/icons/actores/civil.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Ladrón de guante blanco",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/civil.svg"
+    }
+  },
+  "name": "Ladrón de guante blanco",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "secundario",
+    "nivel": 1,
+    "capacidades": {
+      "acechar": {
+        "value": 2
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": null
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": 2
+      },
+      "luchar": {
+        "value": null
+      },
+      "moverse": {
+        "value": 2
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": null
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Hacerse rico sin ser descubierto.",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Experto en trabajos delicados.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "q6M0bFjDIxjhjZcW",
+  "_key": "!items!q6M0bFjDIxjhjZcW",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-camuflaje.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Camuflaje",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Tirador",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Escondido para disparar, quien te busque tiene +2 a la Dificultad.",
+    "situacionales": [],
+    "descripcion": "<p>Escondido para disparar, quien te busque tiene +2 a la Dificultad.</p>"
+  }
+}

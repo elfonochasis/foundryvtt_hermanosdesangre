@@ -1,0 +1,36 @@
+{
+  "_id": "PCSj7mIbpgCcNTYK",
+  "_key": "!items!PCSj7mIbpgCcNTYK",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-gangster.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Gángster",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "disparar",
+      "esforzarse",
+      "operar"
+    ],
+    "habilidades": [
+      "Conductor experto",
+      "Siempre Alerta",
+      "Contactos en el Infierno",
+      "Falsificador",
+      "Pistolero"
+    ],
+    "lema": "La familia es lo primero.",
+    "descripcion": "<p>Soldado de una tríada o de otra organización criminal que cumple órdenes.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

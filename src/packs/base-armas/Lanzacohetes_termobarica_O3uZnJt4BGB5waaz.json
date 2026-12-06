@@ -1,0 +1,58 @@
+{
+  "_id": "O3uZnJt4BGB5waaz",
+  "_key": "!items!O3uZnJt4BGB5waaz",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-lanzacohetes.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Lanzacohetes (termobárica)",
+  "type": "arma",
+  "system": {
+    "tipo": "pesada",
+    "dano": 8,
+    "efectos": [
+      "destrozar",
+      "incendiar",
+      "puntoVital"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 1,
+      "max": 1,
+      "tipo": "I"
+    },
+    "explosivo": true,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

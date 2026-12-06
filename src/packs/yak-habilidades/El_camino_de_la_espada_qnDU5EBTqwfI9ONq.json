@@ -1,0 +1,27 @@
+{
+  "_id": "qnDU5EBTqwfI9ONq",
+  "_key": "!items!qnDU5EBTqwfI9ONq",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-katana.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "El camino de la espada",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Heiho (へいほ)",
+    "ambientacion": "yakuza",
+    "clave": "caminoEspada",
+    "resumen": "Con katana, wakizashi o tanto: +1 a la tirada y +1D de daño.",
+    "situacionales": [],
+    "descripcion": "<p>Con katana, wakizashi o tanto: +1 a la tirada y +1D de daño.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

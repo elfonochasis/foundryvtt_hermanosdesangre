@@ -1,0 +1,80 @@
+<div class="hds-marco hds-asistente">
+  <header class="hds-asistente-cabecera">
+    <p class="hds-sobretitulo"><span class="hds-cinta">{{ambLabel}}</span> <span>Reclutamiento</span></p>
+    <h2>{{actor.name}}</h2>
+  </header>
+  <div class="hds-cuerpo">
+    <nav class="hds-nav hds-pasos" aria-label="Pasos">
+      {{#each pasos}}
+      <a class="hds-nav-item {{#if activo}}active{{/if}} {{#if ok}}ok{{/if}}" data-action="paso" data-paso="{{id}}"><b>{{n}}</b><span>{{label}}</span>{{#if ok}}<i class="fa-solid fa-check"></i>{{/if}}</a>
+      {{/each}}
+    </nav>
+    <div class="hds-paneles">
+      <div class="hds-presupuesto">
+        {{#each fases}}<div class="{{#if exceso}}exceso{{/if}}"><span>{{label}}</span><b>{{gastado}}/{{puntos}}</b></div>{{/each}}
+        <div><span>Reacción</span><b>{{reaccion}}</b></div>
+      </div>
+
+      <section class="hds-paso {{#if (hdsEq e.paso "basico")}}active{{/if}}">
+        <p class="hds-ayuda">Reparte <b>8 puntos</b> entre Acechar, Detectar, Disparar, Esforzarse, Luchar y Moverse. Máximo 3 en una Capacidad. También puedes aprender idiomas.</p>
+        <table class="hds-tabla-reparto">
+          <thead><tr><th>Capacidad</th><th>Básico</th><th>Total</th></tr></thead>
+          <tbody>{{#each filas}}{{#if basica}}<tr><td>{{label}}</td><td><input type="number" name="basico.{{k}}" value="{{basico}}" min="0" max="3"></td><td class="{{#if excede}}excede{{/if}}">{{final}} <small>{{estimacion}}</small></td></tr>{{/if}}{{/each}}
+          <tr><td>Idiomas extra</td><td><input type="number" name="idiomas.basico" value="{{e.idiomas.basico}}" min="0"></td><td></td></tr></tbody>
+        </table>
+      </section>
+
+      <section class="hds-paso {{#if (hdsEq e.paso "avanzado")}}active{{/if}}">
+        <p class="hds-ayuda">Escoge un <b>Entrenamiento avanzado</b>, reparte <b>6 puntos</b> entre sus tres Capacidades y elige su Habilidad Especial gratuita.</p>
+        <div class="hds-entrenamientos">
+          {{#each ents}}
+          <a class="hds-ent-opcion {{#if sel}}sel{{/if}}" data-action="entrenamiento" data-id="{{id}}"><img src="{{img}}" alt=""><b>{{name}}</b><small>{{caps}}</small></a>
+          {{/each}}
+        </div>
+        {{#if ent}}
+        <table class="hds-tabla-reparto">
+          <thead><tr><th>Capacidad</th><th>Avanzado</th><th>Total</th></tr></thead>
+          <tbody>{{#each filas}}{{#if deEnt}}<tr><td>{{label}}</td><td><input type="number" name="avanzado.{{k}}" value="{{avanzado}}" min="0" max="5"></td><td class="{{#if excede}}excede{{/if}}">{{final}} <small>{{estimacion}}</small></td></tr>{{/if}}{{/each}}
+          <tr><td>Idiomas extra</td><td><input type="number" name="idiomas.avanzado" value="{{e.idiomas.avanzado}}" min="0"></td><td></td></tr></tbody>
+        </table>
+        <fieldset class="hds-habs-ent"><legend>Habilidad Especial gratuita</legend>
+          {{#each habsEnt}}
+          <label class="hds-opcion-hab {{#if sel}}sel{{/if}}"><input type="radio" name="habilidad" value="{{id}}" {{#if sel}}checked{{/if}}><img src="{{img}}" alt=""><span><b>{{name}}</b><small>{{resumen}}</small></span></label>
+          {{/each}}
+        </fieldset>
+        {{/if}}
+      </section>
+
+      <section class="hds-paso {{#if (hdsEq e.paso "civil")}}active{{/if}}">
+        <p class="hds-ayuda">Reparte <b>10 puntos</b> entre cualquier Capacidad (máximo 5). Puedes comprar una segunda Habilidad: 3 puntos si es de tu entrenamiento, 6 si es de otro.</p>
+        <table class="hds-tabla-reparto">
+          <thead><tr><th>Capacidad</th><th>Vida civil</th><th>Total</th></tr></thead>
+          <tbody>{{#each filas}}<tr><td>{{label}}</td><td><input type="number" name="civil.{{k}}" value="{{civil}}" min="0" max="5"></td><td class="{{#if excede}}excede{{/if}}">{{final}} <small>{{estimacion}}</small></td></tr>{{/each}}
+          <tr><td>Idiomas extra</td><td><input type="number" name="idiomas.civil" value="{{e.idiomas.civil}}" min="0"></td><td></td></tr></tbody>
+        </table>
+        <label class="hds-campo"><span>Segunda Habilidad Especial {{#if costeExtra}}({{costeExtra}} puntos){{/if}}</span>
+          <select name="extra"><option value="">— ninguna —</option>{{#each habsExtra}}<option value="{{id}}" {{#if sel}}selected{{/if}}>{{name}} · {{ent}} ({{coste}})</option>{{/each}}</select>
+        </label>
+      </section>
+
+      <section class="hds-paso {{#if (hdsEq e.paso "rasgos")}}active{{/if}}">
+        <p class="hds-ayuda">Motivación, Virtud y Defecto: tira 2d6 o escribe los tuyos. Interpretarlos da puntos de Drama.</p>
+        <div class="hds-rasgos">
+          <label><span>Motivación</span><input type="text" name="motivacion" value="{{e.motivacion}}"><a data-action="rasgo" data-rasgo="motivacion"><i class="fa-solid fa-dice"></i></a></label>
+          <label><span>Virtud</span><input type="text" name="virtud" value="{{e.virtud}}"><a data-action="rasgo" data-rasgo="virtud"><i class="fa-solid fa-dice"></i></a></label>
+          <label><span>Defecto</span><input type="text" name="defecto" value="{{e.defecto}}"><a data-action="rasgo" data-rasgo="defecto"><i class="fa-solid fa-dice"></i></a></label>
+        </div>
+        <p class="hds-ayuda">Después, en la hoja: trasfondo, descripción y la Logística que el DJ te asigne.</p>
+      </section>
+
+      <section class="hds-paso {{#if (hdsEq e.paso "alistar")}}active{{/if}}">
+        <table class="hds-tabla-reparto resumen">
+          <thead><tr><th>Capacidad</th><th>B</th><th>A</th><th>C</th><th>Total</th></tr></thead>
+          <tbody>{{#each filas}}<tr><td>{{label}}</td><td>{{basico}}</td><td>{{avanzado}}</td><td>{{civil}}</td><td class="{{#if excede}}excede{{/if}}"><b>{{final}}</b></td></tr>{{/each}}</tbody>
+        </table>
+        {{#if errores.length}}<ul class="hds-errores">{{#each errores}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+        <button type="button" class="hds-boton-grande" data-action="alistar" {{#if errores.length}}disabled{{/if}}><i class="fa-solid fa-stamp"></i> Alistar</button>
+      </section>
+    </div>
+  </div>
+</div>

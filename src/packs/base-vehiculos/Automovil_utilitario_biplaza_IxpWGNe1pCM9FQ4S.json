@@ -1,0 +1,56 @@
+{
+  "_id": "IxpWGNe1pCM9FQ4S",
+  "_key": "!actors!IxpWGNe1pCM9FQ4S",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Automóvil utilitario biplaza",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg"
+    }
+  },
+  "name": "Automóvil utilitario biplaza",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "terrestre",
+    "vel": 2,
+    "est": 2,
+    "tri": 1,
+    "pas": 1,
+    "bli": 0,
+    "velActual": null,
+    "estructura": {
+      "value": 10
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Puede ser eléctrico.",
+    "notas": ""
+  }
+}

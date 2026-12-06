@@ -1,0 +1,56 @@
+{
+  "_id": "6KgClk1yD2uokCsm",
+  "_key": "!actors!6KgClk1yD2uokCsm",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "HUMVEE",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg"
+    }
+  },
+  "name": "HUMVEE",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "terrestre",
+    "vel": 3,
+    "est": 5,
+    "tri": 1,
+    "pas": 6,
+    "bli": 2,
+    "velActual": null,
+    "estructura": {
+      "value": 13
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Anclaje para un arma pesada en el techo.",
+    "notas": ""
+  }
+}

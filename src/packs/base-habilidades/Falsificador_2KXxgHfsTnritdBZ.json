@@ -1,0 +1,34 @@
+{
+  "_id": "2KXxgHfsTnritdBZ",
+  "_key": "!items!2KXxgHfsTnritdBZ",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-documento.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Falsificador",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Inteligencia",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "−2 a la Dificultad de Construir o Hackear para crear documentación falsa.",
+    "situacionales": [
+      {
+        "capacidades": "construir, hackear",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "crear documentación falsa"
+      }
+    ],
+    "descripcion": "<p>−2 a la Dificultad de Construir o Hackear para crear documentación falsa.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

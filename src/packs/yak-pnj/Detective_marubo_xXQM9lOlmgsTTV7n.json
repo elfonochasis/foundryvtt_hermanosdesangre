@@ -1,0 +1,88 @@
+{
+  "_id": "xXQM9lOlmgsTTV7n",
+  "_key": "!actors!xXQM9lOlmgsTTV7n",
+  "img": "systems/hermanos-de-sangre/icons/actores/policia.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Detective marubō",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/policia.svg"
+    }
+  },
+  "name": "Detective marubō",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "secundario",
+    "nivel": 2,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": 3
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": 3
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": null
+      },
+      "moverse": {
+        "value": null
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": 3
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Acabar con los bōryokudan.",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Itachi, comadreja: tenaz policía de la división contra el crimen organizado.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

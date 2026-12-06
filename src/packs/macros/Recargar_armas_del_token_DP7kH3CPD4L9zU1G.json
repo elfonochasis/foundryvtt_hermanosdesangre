@@ -1,0 +1,21 @@
+{
+  "_id": "DP7kH3CPD4L9zU1G",
+  "_key": "!macros!DP7kH3CPD4L9zU1G",
+  "name": "Recargar armas del token",
+  "type": "script",
+  "scope": "global",
+  "command": "const actor = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!actor) return ui.notifications.warn(\"Selecciona un token.\");\nfor (const a of actor.items.filter(i => i.type === \"arma\" && i.system.cap.max && i.system.equipada)) await a.recargar();",
+  "img": "systems/hermanos-de-sangre/icons/ui/combate.svg",
+  "author": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

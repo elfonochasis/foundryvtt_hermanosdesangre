@@ -1,0 +1,438 @@
+{
+  "id": "hermanos-de-sangre",
+  "title": "Hermanos de Sangre",
+  "description": "Sistema para Hermanos de Sangre (The Hills Press), el juego de rol de operaciones especiales, y sus hacks Hard Boiled (cine de acción de Hong Kong), Blood of the Yakuza y A la deriva (estrés y trauma). Hojas tematizadas por ambientación con navegación vertical, Resolver la Situación con 3d6, Efectos, daño agrupado, Drama, KAG, persecuciones, vehículos, estrés y compendios.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
+    }
+  ],
+  "url": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues",
+  "changelog": "https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "module/hds.mjs"
+  ],
+  "styles": [
+    "styles/fuentes.css",
+    "styles/base.css",
+    "styles/temas/expediente.css",
+    "styles/temas/kowloon.css",
+    "styles/temas/irezumi.css",
+    "styles/chat.css",
+    "styles/apps.css",
+    "styles/interfaz.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personaje": {
+        "htmlFields": [
+          "bio.descripcion",
+          "bio.trasfondo",
+          "bio.notas"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "descripcion",
+          "confidencial"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "blindaje": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "habilidad": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "entrenamiento": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "contacto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "patologia": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "patogeno": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "base-entrenamientos",
+      "label": "Entrenamientos avanzados",
+      "path": "packs/base-entrenamientos",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-habilidades",
+      "label": "Habilidades especiales",
+      "path": "packs/base-habilidades",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-armas",
+      "label": "Armas y explosivos",
+      "path": "packs/base-armas",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-equipo",
+      "label": "Blindaje, equipo y patógenos",
+      "path": "packs/base-equipo",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-vehiculos",
+      "label": "Vehículos",
+      "path": "packs/base-vehiculos",
+      "type": "Actor",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-pnj",
+      "label": "Personajes no jugadores",
+      "path": "packs/base-pnj",
+      "type": "Actor",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-tablas",
+      "label": "Tablas",
+      "path": "packs/base-tablas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "base-reglas",
+      "label": "Referencia y ayuda",
+      "path": "packs/base-reglas",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "hb-entrenamientos",
+      "label": "Entrenamientos (Hard Boiled)",
+      "path": "packs/hb-entrenamientos",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "hb-habilidades",
+      "label": "Habilidades especiales (Hard Boiled)",
+      "path": "packs/hb-habilidades",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "hb-pnj",
+      "label": "Matones, polis y jefes",
+      "path": "packs/hb-pnj",
+      "type": "Actor",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "hb-referencia",
+      "label": "Hard Boiled: referencia y tablas",
+      "path": "packs/hb-referencia",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "hb-tablas",
+      "label": "Tablas (Hard Boiled)",
+      "path": "packs/hb-tablas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-entrenamientos",
+      "label": "Entrenamientos (Yakuza)",
+      "path": "packs/yak-entrenamientos",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-habilidades",
+      "label": "Habilidades especiales (Yakuza)",
+      "path": "packs/yak-habilidades",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-armas",
+      "label": "Armas cuerpo a cuerpo (Yakuza)",
+      "path": "packs/yak-armas",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-pnj",
+      "label": "Clan, policía y bosozoku",
+      "path": "packs/yak-pnj",
+      "type": "Actor",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-referencia",
+      "label": "El mundo de la Yakuza",
+      "path": "packs/yak-referencia",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "yak-tablas",
+      "label": "Tablas y nombres (Yakuza)",
+      "path": "packs/yak-tablas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "deriva-patologias",
+      "label": "Patologías",
+      "path": "packs/deriva-patologias",
+      "type": "Item",
+      "system": "hermanos-de-sangre",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "deriva-tablas",
+      "label": "Crisis y patologías",
+      "path": "packs/deriva-tablas",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "deriva-referencia",
+      "label": "A la deriva: referencia",
+      "path": "packs/deriva-referencia",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Hermanos de Sangre",
+      "sorting": "m",
+      "color": "#8f1d1d",
+      "packs": [
+        "base-entrenamientos",
+        "base-habilidades",
+        "base-armas",
+        "base-equipo",
+        "base-vehiculos",
+        "base-pnj",
+        "base-tablas",
+        "base-reglas",
+        "macros"
+      ]
+    },
+    {
+      "name": "Hard Boiled",
+      "sorting": "m",
+      "color": "#c2185b",
+      "packs": [
+        "hb-entrenamientos",
+        "hb-habilidades",
+        "hb-pnj",
+        "hb-referencia",
+        "hb-tablas"
+      ]
+    },
+    {
+      "name": "Blood of the Yakuza",
+      "sorting": "m",
+      "color": "#1b1714",
+      "packs": [
+        "yak-entrenamientos",
+        "yak-habilidades",
+        "yak-armas",
+        "yak-pnj",
+        "yak-referencia",
+        "yak-tablas"
+      ]
+    },
+    {
+      "name": "A la deriva",
+      "sorting": "m",
+      "color": "#3b3350",
+      "packs": [
+        "deriva-patologias",
+        "deriva-tablas",
+        "deriva-referencia"
+      ]
+    }
+  ],
+  "socket": true,
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "salud",
+  "secondaryTokenAttribute": "drama",
+  "background": "systems/hermanos-de-sangre/icons/marca/fondo.webp",
+  "flags": {}
+}

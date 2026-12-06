@@ -1,0 +1,27 @@
+{
+  "_id": "IdpNgeAzOsP1BJ3E",
+  "_key": "!items!IdpNgeAzOsP1BJ3E",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-contacto.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Amigos en Todas Partes",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Inteligencia",
+    "ambientacion": "base",
+    "clave": "kag2",
+    "resumen": "Tu KAG sube en 2.",
+    "situacionales": [],
+    "descripcion": "<p>Tu KAG sube en 2.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

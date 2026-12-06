@@ -1,0 +1,149 @@
+{
+  "_id": "T4DtqxCuA9PkkvF0",
+  "_key": "!tables!T4DtqxCuA9PkkvF0",
+  "name": "Patologías",
+  "img": "systems/hermanos-de-sangre/icons/ui/psique.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "lWj9pZECPDsCbRnl",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.lWj9pZECPDsCbRnl",
+      "type": "text",
+      "text": "Ansiedad libre flotante",
+      "name": "Ansiedad libre flotante",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "FRFUSiKuhQ9Ljtkf",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.FRFUSiKuhQ9Ljtkf",
+      "type": "text",
+      "text": "Depresión",
+      "name": "Depresión",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "HjClfFq81JXxCvkC",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.HjClfFq81JXxCvkC",
+      "type": "text",
+      "text": "Paranoia",
+      "name": "Paranoia",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "MCSXMqjkqe87foG3",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.MCSXMqjkqe87foG3",
+      "type": "text",
+      "text": "Amnesia / Delirios",
+      "name": "Amnesia / Delirios",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "blmAPm6Gqm3hTmGh",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.blmAPm6Gqm3hTmGh",
+      "type": "text",
+      "text": "Fobia",
+      "name": "Fobia",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "pISB5Apftj2GIzmT",
+      "_key": "!tables.results!T4DtqxCuA9PkkvF0.pISB5Apftj2GIzmT",
+      "type": "text",
+      "text": "Fatiga crónica",
+      "name": "Fatiga crónica",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

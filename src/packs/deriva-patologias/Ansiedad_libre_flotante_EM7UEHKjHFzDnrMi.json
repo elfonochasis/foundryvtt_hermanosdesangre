@@ -1,0 +1,26 @@
+{
+  "_id": "EM7UEHKjHFzDnrMi",
+  "_key": "!items!EM7UEHKjHFzDnrMi",
+  "img": "systems/hermanos-de-sangre/icons/items/patologia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Ansiedad libre flotante",
+  "type": "patologia",
+  "system": {
+    "grado": "leve",
+    "episodio": false,
+    "finEpisodio": "",
+    "origen": "",
+    "descripcion": "<p>Episodios de ansiedad sin causa aparente: temblores, opresión en el pecho, hiperventilación y pensamientos que no paran.</p><p><i>Los síntomas son narrativos: interprétalos con cuidado y acuerdo de la mesa.</i></p>"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "rcp13pzHLk1T5312",
+  "_key": "!items!rcp13pzHLk1T5312",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-pistola.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Pistolero",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Ejecutor",
+    "ambientacion": "hardboiled",
+    "clave": "pistolero",
+    "resumen": "Con pistolas y revólveres: +1 a la tirada y +1D de daño.",
+    "situacionales": [],
+    "descripcion": "<p>Con pistolas y revólveres: +1 a la tirada y +1D de daño.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "_id": "4nGSNKwQKDPLld8H",
+  "_key": "!journal!4nGSNKwQKDPLld8H",
+  "name": "A la deriva · Estrés y trauma",
+  "pages": [
+    {
+      "_id": "BYK3ZgI6Q7kuq2Vr",
+      "_key": "!journal.pages!4nGSNKwQKDPLld8H.BYK3ZgI6Q7kuq2Vr",
+      "name": "Antes de jugar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Estas reglas representan de forma muy simplificada problemas de salud mental. Úsalas con empatía y con el acuerdo de toda la mesa. Si necesitas ayuda de verdad, habla con un profesional.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "dVaSH13FqeM4dIb0",
+      "_key": "!journal.pages!4nGSNKwQKDPLld8H.dVaSH13FqeM4dIb0",
+      "name": "El estrés",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Ante una situación estresante, RlS (Esforzarse) contra su Dificultad; si falla, recibe Estrés (los dados se leen como los de Daño). Una tirada por tipo de situación y escena; si se solapan, solo la peor.</p><table><thead><tr><th>Casillas</th><th>Estado</th><th>Efecto</th></tr></thead><tbody><tr><td>1-4</td><td>Tranquilo</td><td>—</td></tr><tr><td>5-6</td><td>Inquieto</td><td>−1 a las RlS</td></tr><tr><td>7</td><td>Nervioso</td><td>−2</td></tr><tr><td>8</td><td>Crisis</td><td>Tabla de Crisis, chequeo de Trauma, −4</td></tr></tbody></table><p><b>Frío como el acero:</b> 1 Drama cancela 1 punto de Estrés. <b>Tranquilizantes:</b> −2 Estrés, somnolencia y riesgo de adicción. <b>¡Arriba, soldado!:</b> un aliado RlS (Persuadir) 12 + casillas para sacarlo de la crisis o quitarle una casilla.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "JysrCm29wsfDvi42",
+      "_key": "!journal.pages!4nGSNKwQKDPLld8H.JysrCm29wsfDvi42",
+      "name": "Trauma y patologías",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Al entrar en Crisis: chequeo de Trauma, RlS (Esforzarse) 14 sin el −4. Si falla, gana una patología Leve (1d6) o agrava una existente.</p><table><thead><tr><th>Grado</th><th>Control</th><th>Cuándo</th><th>Episodio</th></tr></thead><tbody><tr><td>Leve</td><td>12</td><td>Al ganar Estrés</td><td>1d6 horas, −1</td></tr><tr><td>Moderado</td><td>14</td><td>Al ganar Estrés o con dos unos en una RlS</td><td>2d6 horas, −2</td></tr><tr><td>Agudo</td><td>18</td><td>Al ganar Estrés o con cualquier uno</td><td>1d6 días, incapacitado</td></tr></tbody></table><p>Fármacos específicos: +4 al control y −1 a lo social o mental. Recuperación en terapia: Agudo 6 meses (14), Moderado 3 meses (12), Leve 1 mes (10).</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "yaVdqZqKEEf4A32G",
+      "_key": "!journal.pages!4nGSNKwQKDPLld8H.yaVdqZqKEEf4A32G",
+      "name": "Recuperar estrés",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Casilla</th><th>Tiempo</th></tr></thead><tbody><tr><td>Tranquilo</td><td>15 minutos</td></tr><tr><td>Inquieto</td><td>1 hora</td></tr><tr><td>Nervioso</td><td>1 día</td></tr><tr><td>Crisis</td><td>1 semana</td></tr></tbody></table><p>Con tratamiento, la mitad.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

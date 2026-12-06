@@ -1,0 +1,27 @@
+{
+  "_id": "fY8djJNdOzhvcVPG",
+  "_key": "!items!fY8djJNdOzhvcVPG",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mascara-gas.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Experto NBQ",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "RlS (Tratar) vs. Virulencia para reducir a la mitad la duración o el daño de un patógeno.",
+    "situacionales": [],
+    "descripcion": "<p>RlS (Tratar) vs. Virulencia para reducir a la mitad la duración o el daño de un patógeno.</p>"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "_id": "S2s5Y3wIM2ET7a83",
+  "_key": "!actors!S2s5Y3wIM2ET7a83",
+  "img": "systems/hermanos-de-sangre/icons/actores/jefe.svg",
+  "items": [
+    {
+      "_id": "M4Uxzemj5iOCr14u",
+      "_key": "!actors.items!S2s5Y3wIM2ET7a83.M4Uxzemj5iOCr14u",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-pistola.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Pistola (alto calibre)",
+      "type": "arma",
+      "system": {
+        "tipo": "corta",
+        "dano": 4,
+        "efectos": [
+          "hemorragia"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 7,
+          "max": 7,
+          "tipo": "C"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>.357, .44, .45</p>"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Jefe de la tríada",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/jefe.svg"
+    }
+  },
+  "name": "Jefe de la tríada",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "principal",
+    "nivel": 2,
+    "capacidades": {
+      "acechar": {
+        "value": 2
+      },
+      "conocer": {
+        "value": 3
+      },
+      "construir": {
+        "value": 0
+      },
+      "detectar": {
+        "value": 3
+      },
+      "disparar": {
+        "value": 3
+      },
+      "esforzarse": {
+        "value": 2
+      },
+      "hackear": {
+        "value": 0
+      },
+      "luchar": {
+        "value": 2
+      },
+      "moverse": {
+        "value": 1
+      },
+      "operar": {
+        "value": 1
+      },
+      "persuadir": {
+        "value": 4
+      },
+      "tratar": {
+        "value": 0
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Poder.",
+    "virtud": "Autocontrol",
+    "defecto": "Cruel",
+    "entrenamiento": "Gángster",
+    "descripcion": "<p>Sonríe en las cenas benéficas y ordena masacres en los muelles. 21 puntos: élite.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

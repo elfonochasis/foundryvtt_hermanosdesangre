@@ -1,0 +1,39 @@
+<div class="hds-card hds-rls tema-{{tema}} {{#if ataque}}es-ataque{{/if}}">
+  <header class="hds-card-cabecera">
+    {{#if ataque}}<img class="hds-card-img" src="{{ataque.img}}" alt="">{{/if}}
+    <div>
+      <p class="hds-card-cap">RlS · {{capLabel}} <b>{{cap}}</b>{{#if bono}} <i>{{hdsFmt bono}}</i>{{/if}}</p>
+      <h3>{{titulo}}</h3>
+      {{#if objetivos.length}}<p class="hds-objetivos"><i class="fa-solid fa-crosshairs"></i> {{#each objetivos}}<a data-accion="seleccionar" data-token="{{uuid}}">{{nombre}}</a>{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+    </div>
+  </header>
+  {{#each filas}}
+  <section class="hds-fila r-{{clase}}" data-fila-wrap="{{i}}">
+    {{#if ../multi}}<span class="hds-fila-n">{{#if objetivo}}{{objetivo.nombre}}{{else}}#{{hdsAdd i 1}}{{/if}}</span>{{/if}}
+    <div class="hds-dados">{{{dadosHtml}}}</div>
+    <div class="hds-total"><b>{{total}}</b><span class="hds-dif">≥ {{dif}}</span></div>
+    <div class="hds-resultado">
+      <span class="hds-sello-res">{{etiqueta}}</span>
+      {{#if efectos}}<small class="hds-efectos-n">{{efectosTxt}}</small>{{/if}}
+      {{#if efectosNota}}<small>{{efectosNota}}</small>{{/if}}
+      {{#if drama}}<small class="hds-drama-nota">Drama: {{drama}} dado(s) repetidos</small>{{/if}}
+    </div>
+    <div class="hds-fila-acciones">
+      {{#if puedeDano}}<button type="button" class="hds-solo-dueno hds-btn-dano" data-accion="dano" data-fila="{{i}}"><i class="fa-solid fa-burst"></i> Daño</button>{{/if}}
+      {{#if puedeEfectos}}<button type="button" class="hds-solo-dueno" data-accion="efectos" data-fila="{{i}}"><i class="fa-solid fa-star"></i> Efectos</button>{{/if}}
+      {{#unless danoHecho}}<button type="button" class="hds-solo-dueno hds-solo-pj hds-btn-drama" data-accion="drama" data-fila="{{i}}" data-tooltip="Pulsa los dados a repetir; 1 Drama por dado"><i class="fa-solid fa-masks-theater"></i> Drama <span class="n">0</span></button>{{/unless}}
+    </div>
+  </section>
+  {{/each}}
+  {{#if municion}}<p class="hds-card-pie"><i class="fa-solid fa-person-rifle"></i> {{municion.gastada}} bala(s) · quedan {{municion.queda}}/{{municion.max}}</p>{{/if}}
+  {{#if ataque.extras.length}}<p class="hds-card-pie">Daño extra: {{#each ataque.extras}}{{label}} +{{d}}D{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  {{#if ataque.gratis.length}}<p class="hds-card-pie">Siempre: {{#each ataque.gratis}}{{label}} (Punto vital){{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  {{#if nota}}<p class="hds-card-pie hds-nota-card">{{nota}}</p>{{/if}}
+  <details class="hds-desglose hds-dif">
+    <summary>Desglose</summary>
+    <ul>{{#each desglose}}<li class="{{#if base}}base{{/if}} {{#if rls}}rls{{/if}}"><span>{{label}}</span><b>{{#if base}}{{valor}}{{else}}{{hdsFmt valor}}{{/if}}</b></li>{{/each}}</ul>
+  </details>
+  {{#each episodios}}
+  <footer class="hds-card-alerta"><button type="button" data-accion="episodio" data-item="{{id}}"><i class="fa-solid fa-brain"></i> Control de episodio: {{nombre}}</button></footer>
+  {{/each}}
+</div>

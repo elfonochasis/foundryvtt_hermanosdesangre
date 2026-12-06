@@ -1,0 +1,24 @@
+{
+  "_id": "TYxDeMEg5O9L6t95",
+  "_key": "!items!TYxDeMEg5O9L6t95",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-radio.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Walkie talkie",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Hasta 5 km, varios canales.</p>"
+  }
+}

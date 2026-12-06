@@ -1,0 +1,56 @@
+{
+  "_id": "vTGDLJt7C0UquLrN",
+  "_key": "!actors!vTGDLJt7C0UquLrN",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Planeadora",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg"
+    }
+  },
+  "name": "Planeadora",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "acuatico",
+    "vel": 3,
+    "est": 5,
+    "tri": 1,
+    "pas": 3,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 13
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

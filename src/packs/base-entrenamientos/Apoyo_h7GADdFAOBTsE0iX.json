@@ -1,0 +1,37 @@
+{
+  "_id": "h7GADdFAOBTsE0iX",
+  "_key": "!items!h7GADdFAOBTsE0iX",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-apoyo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Apoyo",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "construir",
+      "operar",
+      "tratar"
+    ],
+    "habilidades": [
+      "Artificiero",
+      "Experto en Demoliciones",
+      "Experto NBQ",
+      "Mecánico Experto",
+      "Sanitario Experto",
+      "Quédate Conmigo"
+    ],
+    "lema": "Sin nosotros, nadie vuelve a casa.",
+    "descripcion": "<p>Especialistas, artificieros, mecánicos y sanitarios que brillan ayudando al resto.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_id": "jXiGkXEJj8yCoECZ",
+  "_key": "!macros!jXiGkXEJj8yCoECZ",
+  "name": "Persecución",
+  "type": "script",
+  "scope": "global",
+  "command": "game.hds.Persecucion.abrir();",
+  "img": "systems/hermanos-de-sangre/icons/ui/maniobras.svg",
+  "author": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

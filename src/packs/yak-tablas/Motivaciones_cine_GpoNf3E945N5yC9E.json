@@ -1,0 +1,170 @@
+{
+  "_id": "GpoNf3E945N5yC9E",
+  "_key": "!tables!GpoNf3E945N5yC9E",
+  "name": "Motivaciones (cine)",
+  "img": "systems/hermanos-de-sangre/icons/ui/dado.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "YxZXI627GunL8iGC",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.YxZXI627GunL8iGC",
+      "type": "text",
+      "text": "Lealtad (a una persona o grupo)",
+      "name": "Lealtad (a una persona o grupo)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "dHfIfG4JACCCBzUV",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.dHfIfG4JACCCBzUV",
+      "type": "text",
+      "text": "Honor",
+      "name": "Honor",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "dfdx8rY12Hld0eHo",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.dfdx8rY12Hld0eHo",
+      "type": "text",
+      "text": "Ansia de emociones",
+      "name": "Ansia de emociones",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "WQk2w3FrziDdvbDH",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.WQk2w3FrziDdvbDH",
+      "type": "text",
+      "text": "Sentido de la justicia",
+      "name": "Sentido de la justicia",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "z6MkxcMVnYJfMFnI",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.z6MkxcMVnYJfMFnI",
+      "type": "text",
+      "text": "Dinero",
+      "name": "Dinero",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "V8FTEXB2CLaUPQ5E",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.V8FTEXB2CLaUPQ5E",
+      "type": "text",
+      "text": "Poder",
+      "name": "Poder",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "1xZxmn5mquBXNeNO",
+      "_key": "!tables.results!GpoNf3E945N5yC9E.1xZxmn5mquBXNeNO",
+      "type": "text",
+      "text": "Ansia de violencia",
+      "name": "Ansia de violencia",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

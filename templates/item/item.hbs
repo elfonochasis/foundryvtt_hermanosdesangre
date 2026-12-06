@@ -1,0 +1,47 @@
+<div class="hds-marco hds-objeto">
+  <header class="hds-cabecera hds-cabecera-item">
+    <figure class="hds-retrato" data-action="imagen"><img src="{{item.img}}" alt=""></figure>
+    <div class="hds-identidad">
+      <p class="hds-sobretitulo"><span class="hds-cinta">{{tipoLabel}}</span>{{#if item.actor}} <span>{{item.actor.name}}</span>{{/if}}</p>
+      <input class="hds-nombre" type="text" name="name" value="{{item.name}}" {{#unless editable}}disabled{{/unless}}>
+    </div>
+    {{#if es_arma}}<a class="hds-marcador" data-action="usar" data-tooltip="Usar"><span>Usar</span><b><i class="fa-solid fa-crosshairs"></i></b></a>{{/if}}
+    {{#if es_patogeno}}<a class="hds-marcador" data-action="usar" data-tooltip="Exposición"><span>Exponer</span><b><i class="fa-solid fa-biohazard"></i></b></a>{{/if}}
+  </header>
+  <div class="hds-cuerpo">
+    {{> hds-nav}}
+    <div class="hds-paneles">
+      <section class="hds-tab {{tab.datos}}" data-group="primary" data-tab="datos">
+        {{#if es_arma}}{{> hds-item-arma}}{{else}}{{> hds-item-otros}}{{/if}}
+      </section>
+      {{#if es_habilidad}}
+      <section class="hds-tab {{tab.auto}}" data-group="primary" data-tab="auto">
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Automatización</span></h2>
+          <label class="hds-campo"><span>Regla automatizada</span>
+            <select name="system.clave">{{#each claves}}<option value="{{k}}" {{hdsSel k @root.system.clave}}>{{label}}</option>{{/each}}</select>
+          </label>
+        </div>
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Modificadores situacionales</span><a class="hds-titulo-accion" data-action="addSit"><i class="fa-solid fa-plus"></i></a></h2>
+          <p class="hds-pie">Aparecen como casillas en el diálogo de RlS de esas Capacidades (desmarcadas: el jugador decide si se cumplen).</p>
+          <ol class="hds-situacionales">
+            {{#each system.situacionales}}
+            <li>
+              <input type="text" name="system.situacionales.{{@index}}.capacidades" value="{{capacidades}}" placeholder="persuadir, detectar…" data-tooltip="Capacidades separadas por comas (vacío: todas)">
+              <select name="system.situacionales.{{@index}}.tipo"><option value="dif" {{hdsSel tipo "dif"}}>Dificultad</option><option value="rls" {{hdsSel tipo "rls"}}>Tirada</option></select>
+              <input type="number" name="system.situacionales.{{@index}}.valor" value="{{valor}}">
+              <input type="text" name="system.situacionales.{{@index}}.condicion" value="{{condicion}}" placeholder="cuándo se aplica">
+              <a data-action="delSit" data-n="{{@index}}"><i class="fa-solid fa-trash"></i></a>
+            </li>
+            {{/each}}
+          </ol>
+        </div>
+      </section>
+      {{/if}}
+      <section class="hds-tab {{tab.descripcion}}" data-group="primary" data-tab="descripcion">
+        <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled data-document-uuid="{{item.uuid}}">{{{descripcion}}}</prose-mirror>
+      </section>
+    </div>
+  </div>
+</div>

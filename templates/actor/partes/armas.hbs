@@ -1,0 +1,35 @@
+<ol class="hds-armas">
+  {{#each armas}}
+  <li class="hds-arma {{#unless s.equipada}}guardada{{/unless}} {{#if explosivo}}explosiva{{/if}}" data-item-id="{{id}}" data-drag-item="{{id}}">
+    <a class="hds-arma-img" data-action="usar" data-tooltip="{{#if explosivo}}Detonar{{else}}Atacar (Mayús: sin diálogo){{/if}}"><img src="{{img}}" alt=""></a>
+    <div class="hds-arma-nombre">
+      <a data-action="usar">{{name}}</a>
+      <small>{{tipo}}{{#if efectos}} · {{efectos}}{{/if}}</small>
+    </div>
+    <dl class="hds-arma-stats">
+      <div><dt>Daño</dt><dd>{{dano}}</dd></div>
+      <div><dt>AE</dt><dd>{{ae}}</dd></div>
+      <div><dt>Modo</dt><dd>{{modos}}</dd></div>
+    </dl>
+    <div class="hds-arma-extra">
+      {{#if municion}}
+      <a class="hds-municion {{#if municion.vacia}}vacia{{/if}}" data-action="recargar" data-tooltip="Recargar ({{municion.tipo}})">
+        {{#if municion.balas}}<span class="hds-balas">{{#each municion.balas}}<i class="{{#if this}}llena{{/if}}"></i>{{/each}}</span>{{else}}<span class="hds-barra"><i style="width:{{municion.pct}}%"></i></span>{{/if}}
+        <b>{{municion.valor}}/{{municion.max}}</b>
+      </a>
+      {{/if}}
+      {{#if cantidad}}<span class="hds-cantidad" data-tooltip="Unidades">×{{cantidad}}</span>{{/if}}
+      {{#if teatral}}<a class="hds-boton-mini {{#if cargado}}on{{/if}}" data-action="cargaTeatral" data-tooltip="Recarga teatral: +1D al próximo disparo">CHK</a>{{/if}}
+    </div>
+    {{#if @root.editable}}
+    <div class="hds-controles">
+      <a data-action="equipar" data-tooltip="{{#if s.equipada}}Guardar{{else}}Empuñar{{/if}}"><i class="fa-solid {{#if s.equipada}}fa-hand-fist{{else}}fa-box-archive{{/if}}"></i></a>
+      <a data-action="editar" data-tooltip="Editar"><i class="fa-solid fa-pen"></i></a>
+      <a data-action="borrar" data-tooltip="Eliminar (Mayús: sin confirmar)"><i class="fa-solid fa-trash"></i></a>
+    </div>
+    {{/if}}
+  </li>
+  {{else}}
+  <li class="hds-vacio">Arrastra armas desde los compendios de Logística.</li>
+  {{/each}}
+</ol>

@@ -1,0 +1,57 @@
+{
+  "_id": "ln5vCr5ZzBnaWYnO",
+  "_key": "!items!ln5vCr5ZzBnaWYnO",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Ametralladora pesada de vehículo",
+  "type": "arma",
+  "system": {
+    "tipo": "vehiculo",
+    "dano": 9,
+    "efectos": [
+      "destrozar",
+      "hemorragia"
+    ],
+    "modos": {
+      "sa": false,
+      "r3": false,
+      "fa": true
+    },
+    "cap": {
+      "valor": 500,
+      "max": 500,
+      "tipo": "L"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

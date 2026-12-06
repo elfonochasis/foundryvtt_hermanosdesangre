@@ -1,0 +1,36 @@
+{
+  "_id": "u6UPyFRsvOgRys5y",
+  "_key": "!items!u6UPyFRsvOgRys5y",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-chimpira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Chimpira (チンピラ)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "yakuza",
+    "capacidades": [
+      "luchar",
+      "moverse",
+      "persuadir"
+    ],
+    "habilidades": [
+      "Furia",
+      "Puños de acero",
+      "Parkour Extremo",
+      "De cabeza sin pensar",
+      "¿No sabes quién soy?"
+    ],
+    "lema": "Todavía tienes que demostrar lo que vales.",
+    "descripcion": "<p>Aspirante joven e indisciplinado, tan violento como bravucón.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Blood of the Yakuza</i></p>"
+  }
+}

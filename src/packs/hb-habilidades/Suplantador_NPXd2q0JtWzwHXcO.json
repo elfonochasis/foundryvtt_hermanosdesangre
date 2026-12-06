@@ -1,0 +1,34 @@
+{
+  "_id": "NPXd2q0JtWzwHXcO",
+  "_key": "!items!NPXd2q0JtWzwHXcO",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mascara.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Suplantador",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Agente Encubierto",
+    "ambientacion": "hardboiled",
+    "clave": "",
+    "resumen": "Con una identidad falsa, −2 a la Dificultad para Persuadir de que eres quien dices.",
+    "situacionales": [
+      {
+        "capacidades": "persuadir",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "mantener una identidad falsa"
+      }
+    ],
+    "descripcion": "<p>Con una identidad falsa, −2 a la Dificultad para Persuadir de que eres quien dices.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "RRKbidn0mcShT0UB",
+  "_key": "!journal!RRKbidn0mcShT0UB",
+  "name": "Hermanos de Sangre · Cómo usar el sistema",
+  "pages": [
+    {
+      "_id": "uVoYQHa1kRLewTgK",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.uVoYQHa1kRLewTgK",
+      "name": "Primeros pasos",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Elige la <b>ambientación del mundo</b> en <i>Configuración del juego → Hermanos de Sangre</i>: juego base, Hard Boiled o Blood of the Yakuza. Cambia el aspecto de hojas, chat, pausa y diálogos, los entrenamientos que ofrece el asistente y las reglas opcionales activas por defecto. Cada regla se puede forzar a mano. «A la deriva» (estrés) se activa aparte y funciona con cualquiera.</p><p>Crea un actor <b>Personaje</b> y pulsa <b>Reclutamiento</b>: el asistente reparte los 8 + 6 + 10 puntos, controla los máximos, ofrece los entrenamientos del compendio de tu ambientación, la Habilidad gratuita y la segunda de pago, y tira los rasgos.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "3FFDc2IIoihnfsqS",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.3FFDc2IIoihnfsqS",
+      "name": "Tiradas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Haz clic en una Capacidad para <b>Resolver la Situación</b>. El diálogo muestra la Dificultad final, el modificador y la probabilidad de éxito, y aplica solo lo que está en la ficha: heridas, aturdimiento, estrés, impulso de moral, Habilidades… Los modificadores condicionales de las Habilidades aparecen desmarcados. Mayúsculas + clic tira con Dificultad 12 sin diálogo.</p><p>Con un objetivo marcado, la Dificultad pasa a ser enfrentada (12 + Capacidad del rival). Con armas, el diálogo calcula alcance, cobertura, movimiento, visibilidad, tamaño, disparo localizado, apuntar, modos de disparo y las reglas opcionales activas (John Woo, Jackie Chan, Chow Yun Fat, Johnny Wong).</p><p>En la tarjeta: <b>Drama</b> (pulsa los dados que quieras repetir y el botón; 1 Drama por dado), <b>Daño</b> (gasta los puntos de Efecto y tira) y <b>Efectos</b> en tiradas que no son ataques.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "5KMObD7DYNM1Pwhm",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.5KMObD7DYNM1Pwhm",
+      "name": "Daño",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>La tarjeta de daño agrupa los dados repetidos (el valor más uno por cada repetición) y se aplica con un clic a los objetivos o a los tokens seleccionados, restando el Blindaje salvo Punto débil. Los Efectos de estado (Aturdir, Hemorragia…) se aplican como estados del token.</p><p>La tarjeta del daño aplicado permite <b>deshacer</b> y, a los PJ, gastar Drama en «No es tan grave como parece» (o la regla de Tsui Hark / «Beat» Takeshi si está activa). Los figurantes caen al primer daño (ajustable).</p>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "dnkv79FruDrssRnY",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.dnkv79FruDrssRnY",
+      "name": "Combate",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Iniciativa: 1d6 + Reacción (PNJ: Nivel ×3). En empate, los PJ primero. Al empezar el turno de cada combatiente se aplica la Hemorragia (cada 5 asaltos), el Fuego (cada 2) y se retira el Aturdimiento cuando acaba. Munición: se descuenta al disparar y se recarga con el icono de balas; con la regla de Ringo Lam / Takashi Miike no se cuenta.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "BBLCPBuoTRljlEfP",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.BBLCPBuoTRljlEfP",
+      "name": "Mesa del DJ",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>En los controles de token: pedir tiradas al grupo, dar o quitar Drama, misión cumplida (+1 Avance), nueva sesión (KAG disponibles), situaciones estresantes, dejar un arma sin balas pagando Drama y abrir el <b>seguimiento de persecución</b> (Distancia, fatiga desde el 5.º asalto, parkour y maniobras de vehículos).</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "u7lU5ee8sEUBZ66i",
+      "_key": "!journal.pages!RRKbidn0mcShT0UB.u7lU5ee8sEUBZ66i",
+      "name": "Macros",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Arrastra Capacidades o armas de la hoja a la barra de macros. También: <code>game.hds.tirar(\"disparar\")</code>, <code>game.hds.MesaDJ.abrir()</code>, <code>game.hds.Persecucion.abrir()</code>.</p>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

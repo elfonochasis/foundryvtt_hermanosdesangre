@@ -1,0 +1,27 @@
+{
+  "_id": "01PlSMozbgp8DAzD",
+  "_key": "!items!01PlSMozbgp8DAzD",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-llave.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Mecánico Experto",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "mecanicoExperto",
+    "resumen": "−2 para reparar o modificar vehículos y en la mitad de tiempo.",
+    "situacionales": [],
+    "descripcion": "<p>−2 para reparar o modificar vehículos y en la mitad de tiempo.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

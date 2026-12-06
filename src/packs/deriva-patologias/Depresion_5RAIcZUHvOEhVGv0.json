@@ -1,0 +1,26 @@
+{
+  "_id": "5RAIcZUHvOEhVGv0",
+  "_key": "!items!5RAIcZUHvOEhVGv0",
+  "img": "systems/hermanos-de-sangre/icons/items/patologia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Depresión",
+  "type": "patologia",
+  "system": {
+    "grado": "leve",
+    "episodio": false,
+    "finEpisodio": "",
+    "origen": "",
+    "descripcion": "<p>Tristeza, apatía, sensación de derrota e incapacidad para disfrutar.</p><p><i>Los síntomas son narrativos: interprétalos con cuidado y acuerdo de la mesa.</i></p>"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "gmthexy2evnLSHV5",
+  "_key": "!items!gmthexy2evnLSHV5",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-furia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Furia",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Chimpira (チンピラ)",
+    "ambientacion": "yakuza",
+    "clave": "furia",
+    "resumen": "Si un enemigo te daña, +2 a tu siguiente ataque contra él.",
+    "situacionales": [],
+    "descripcion": "<p>Si un enemigo te daña, +2 a tu siguiente ataque contra él.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

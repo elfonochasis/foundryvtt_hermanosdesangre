@@ -1,0 +1,36 @@
+{
+  "_id": "rKUcJbfwyAkeANCg",
+  "_key": "!items!rKUcJbfwyAkeANCg",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-cqc.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "CQC (Combate en Espacios Cerrados)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "disparar",
+      "esforzarse",
+      "luchar"
+    ],
+    "habilidades": [
+      "Ataque Coordinado",
+      "Artes Marciales",
+      "Entrenamiento en Escalada",
+      "Protección",
+      "Tirador Letal"
+    ],
+    "lema": "Puerta, granada, entrada.",
+    "descripcion": "<p>Especialista en asaltos y lucha urbana: rescate de rehenes, toma de instalaciones.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

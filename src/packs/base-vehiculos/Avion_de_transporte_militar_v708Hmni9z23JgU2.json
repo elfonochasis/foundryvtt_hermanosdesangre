@@ -1,0 +1,56 @@
+{
+  "_id": "v708Hmni9z23JgU2",
+  "_key": "!actors!v708Hmni9z23JgU2",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Avión de transporte militar",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg"
+    }
+  },
+  "name": "Avión de transporte militar",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 1,
+    "est": 10,
+    "tri": 3,
+    "pas": 60,
+    "bli": 2,
+    "velActual": null,
+    "estructura": {
+      "value": 18
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Transporta vehículos y tropas.",
+    "notas": ""
+  }
+}

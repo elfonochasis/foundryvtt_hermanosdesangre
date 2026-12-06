@@ -1,0 +1,57 @@
+{
+  "_id": "n9HIomnEqFNxzTYi",
+  "_key": "!items!n9HIomnEqFNxzTYi",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-katana.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Katana",
+  "type": "arma",
+  "system": {
+    "tipo": "cac",
+    "dano": 4,
+    "efectos": [
+      "hemorragia",
+      "puntoVital"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 0,
+      "max": 0,
+      "tipo": "C"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "espada-japonesa",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": "<p>Sable japonés de filo extremo, a una o dos manos.</p>"
+  }
+}

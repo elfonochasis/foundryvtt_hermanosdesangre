@@ -1,0 +1,24 @@
+{
+  "_id": "BvqUO6moCFqqVrJV",
+  "_key": "!items!BvqUO6moCFqqVrJV",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-bengala.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Lanzador de bengalas",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Dispara una bengala de emergencia.</p>"
+  }
+}

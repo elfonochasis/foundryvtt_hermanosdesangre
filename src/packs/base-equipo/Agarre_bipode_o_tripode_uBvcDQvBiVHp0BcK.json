@@ -1,0 +1,24 @@
+{
+  "_id": "uBvcDQvBiVHp0BcK",
+  "_key": "!items!uBvcDQvBiVHp0BcK",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-bipode.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Agarre, bípode o trípode",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Apuntando con él, −1 adicional a la Dificultad.</p>"
+  }
+}

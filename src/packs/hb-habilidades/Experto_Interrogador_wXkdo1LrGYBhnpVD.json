@@ -1,0 +1,34 @@
+{
+  "_id": "wXkdo1LrGYBhnpVD",
+  "_key": "!items!wXkdo1LrGYBhnpVD",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-interrogatorio.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Experto Interrogador",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Policía",
+    "ambientacion": "hardboiled",
+    "clave": "",
+    "resumen": "−2 a la Dificultad para interrogar o sonsacar información.",
+    "situacionales": [
+      {
+        "capacidades": "persuadir",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "interrogar o sonsacar"
+      }
+    ],
+    "descripcion": "<p>−2 a la Dificultad para interrogar o sonsacar información.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

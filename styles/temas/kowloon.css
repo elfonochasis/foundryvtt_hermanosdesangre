@@ -1,0 +1,161 @@
+/* ==========================================================================
+   Tema KOWLOON · Hard Boiled (cine de acción de Hong Kong)
+   Noche mojada, rótulos de neón, claqueta de rodaje y casquillos de bala.
+   ========================================================================== */
+
+.hds.tema-kowloon, .hds-card.tema-kowloon, .hds-mensaje.tema-kowloon, .hds-tema-kowloon {
+  --hds-papel: #0d0e13;
+  --hds-papel-2: #151722;
+  --hds-panel: #13151d;
+  --hds-tinta: #ebe7f2;
+  --hds-tinta-suave: #8f8aa3;
+  --hds-acento: #ff2f86;
+  --hds-acento-2: #29e0ff;
+  --hds-acento-tinta: #0d0e13;
+  --hds-linea: #3a3d52;
+  --hds-linea-suave: rgba(150, 146, 190, .2);
+  --hds-campo-bg: #090a0e;
+  --hds-campo-borde: #343750;
+  --hds-nav-bg: #08090c;
+  --hds-nav-fg: #b9b4cc;
+  --hds-nav-activo: transparent;
+  --hds-casilla-bg: #0a0b10;
+  --hds-tacha: #ff2f86;
+  --hds-ok: #3dffb0;
+  --hds-ko: #ff3b4f;
+  --hds-parcial: #f5c04a;
+  --neon-rosa: #ff2f86;
+  --neon-cian: #29e0ff;
+  --neon-oro: #f5c04a;
+  --f-titulo: "Bebas Neue", "Barlow Condensed", Impact, sans-serif;
+  --f-etiqueta: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --f-cuerpo: "Barlow Condensed", "IBM Plex Sans Condensed", sans-serif;
+  --f-dato: "Barlow Condensed", sans-serif;
+  --f-kanji: "Noto Serif TC", "Yuji Syuku", serif;
+}
+
+.hds.tema-kowloon .window-content {
+  font-size: 14px;
+  background:
+    radial-gradient(120% 60% at 100% 0%, rgba(255, 47, 134, .16), transparent 60%),
+    radial-gradient(90% 50% at 0% 100%, rgba(41, 224, 255, .10), transparent 60%),
+    repeating-linear-gradient(100deg, rgba(255, 255, 255, .018) 0 1px, transparent 1px 9px),
+    #0d0e13;
+}
+.hds.application.tema-kowloon .window-header {
+  background: #050608;
+  color: var(--neon-cian);
+  border-bottom: 1px solid var(--neon-rosa);
+  box-shadow: 0 1px 12px rgba(255, 47, 134, .45);
+  font-family: var(--f-titulo);
+  letter-spacing: .12em;
+  font-size: 15px;
+}
+.tema-kowloon :is(input[type="text"], input[type="number"], select, textarea) { color: var(--hds-tinta); }
+.tema-kowloon select option { background: #0d0e13; }
+
+/* Cabecera: cartel de película */
+.tema-kowloon .hds-cabecera { border-bottom: 1px solid var(--hds-linea); padding-top: 16px; }
+.tema-kowloon .hds-cabecera::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--neon-rosa) 20%, var(--neon-cian) 80%, transparent);
+  box-shadow: 0 0 10px var(--neon-rosa);
+}
+.tema-kowloon .hds-retrato img { border: 1px solid var(--neon-cian); box-shadow: 0 0 0 3px #0d0e13, 0 0 14px rgba(41, 224, 255, .45); filter: saturate(.8) contrast(1.1); }
+.tema-kowloon .hds-placa { background: var(--neon-rosa); color: #0d0e13; font-family: var(--f-titulo); font-size: 13px; letter-spacing: .12em; bottom: -8px; }
+.tema-kowloon .hds-sobretitulo { color: var(--hds-tinta-suave); }
+.tema-kowloon .hds-cinta {
+  /* claqueta */
+  background: repeating-linear-gradient(-55deg, #ebe7f2 0 8px, #0d0e13 8px 16px);
+  color: transparent; position: relative; min-width: 120px; height: 16px; padding: 0;
+}
+.tema-kowloon .hds-cinta::after { content: attr(data-x); }
+.tema-kowloon .hds-sobretitulo .hds-cinta { color: transparent; font-size: 0; }
+.tema-kowloon input.hds-nombre {
+  font-family: var(--f-titulo); font-size: 40px; letter-spacing: .04em; color: #fff; border-bottom: 0;
+  text-shadow: 0 0 1px #fff, 0 0 10px rgba(255, 47, 134, .85), 0 0 24px rgba(255, 47, 134, .45);
+}
+.tema-kowloon .hds-id-campos input, .tema-kowloon .hds-id-campos output { font-family: var(--f-etiqueta); font-size: 15px; color: var(--neon-cian); border-bottom-color: var(--hds-linea); }
+.tema-kowloon .hds-sello {
+  right: 12px; top: 14px; writing-mode: vertical-rl;
+  font-family: var(--f-kanji); font-weight: 900; font-size: 34px; line-height: 1;
+  color: #ff4b3e; opacity: .9;
+  text-shadow: 0 0 6px rgba(255, 75, 62, .9), 0 0 22px rgba(255, 75, 62, .5);
+  padding: 6px 4px; border: 2px solid rgba(255, 75, 62, .7); box-shadow: 0 0 12px rgba(255, 75, 62, .4), inset 0 0 10px rgba(255, 75, 62, .3);
+  border-radius: 4px;
+}
+.tema-kowloon.hds-objeto .hds-sello, .tema-kowloon .hds-cabecera-item .hds-sello { display: none; }
+
+/* Marcadores: letreros de neón */
+.tema-kowloon .hds-marcador { border: 1px solid var(--neon-cian); border-radius: 4px; box-shadow: 0 0 8px rgba(41, 224, 255, .35), inset 0 0 8px rgba(41, 224, 255, .15); }
+.tema-kowloon .hds-marcador > span:first-child { color: var(--neon-cian); font-family: var(--f-titulo); font-size: 13px; letter-spacing: .16em; }
+.tema-kowloon .hds-marcador b { font-family: var(--f-titulo); font-size: 38px; color: #fff; text-shadow: 0 0 8px rgba(41, 224, 255, .8); }
+.tema-kowloon .m-drama { border-color: var(--neon-rosa); box-shadow: 0 0 8px rgba(255, 47, 134, .4), inset 0 0 8px rgba(255, 47, 134, .18); }
+.tema-kowloon .m-drama > span:first-child { color: var(--neon-rosa); }
+.tema-kowloon .m-drama .hds-pips { color: var(--neon-rosa); filter: drop-shadow(0 0 4px var(--neon-rosa)); }
+.tema-kowloon a.hds-marcador:hover { background: rgba(41, 224, 255, .12); }
+
+/* Navegación: columna de rótulos de neón apagados/encendidos */
+.tema-kowloon .hds-nav { background: #07080b; border-right: 1px solid var(--hds-linea); padding-top: 14px; gap: 6px; }
+.tema-kowloon .hds-nav-item { font-family: var(--f-titulo); font-size: 17px; letter-spacing: .07em; margin: 0 10px; border: 1px solid #23263a; border-radius: 3px; color: #6f6a86; padding: 7px 10px; }
+.tema-kowloon .hds-nav-item:hover { color: var(--neon-cian); border-color: var(--neon-cian); }
+.tema-kowloon .hds-nav-item.active { color: #fff; border-color: var(--neon-rosa); background: rgba(255, 47, 134, .08); box-shadow: 0 0 10px rgba(255, 47, 134, .55), inset 0 0 10px rgba(255, 47, 134, .25); text-shadow: 0 0 8px var(--neon-rosa); }
+.tema-kowloon .hds-nav-item.active .hds-icono { filter: drop-shadow(0 0 4px var(--neon-rosa)); }
+
+/* Títulos */
+.tema-kowloon .hds-titulo { font-family: var(--f-titulo); font-size: 22px; letter-spacing: .14em; color: var(--neon-oro); text-shadow: 0 0 8px rgba(245, 192, 74, .45); border-bottom: 1px solid var(--hds-linea); }
+.tema-kowloon .hds-titulo-accion { color: var(--neon-cian); border-color: var(--neon-cian); font-family: var(--f-titulo); letter-spacing: .1em; border-radius: 2px; }
+.tema-kowloon .hds-titulo-accion.on { background: var(--neon-rosa); border-color: var(--neon-rosa); color: #0d0e13; }
+
+/* Capacidades: caracteres de rótulo + nombre */
+.tema-kowloon .hds-kanji { display: inline-grid; place-items: center; width: 26px; height: 26px; font-size: 17px; font-weight: 900; color: #0d0e13; background: #ff4b3e; border-radius: 3px; box-shadow: 0 0 8px rgba(255, 75, 62, .6); }
+.tema-kowloon .hds-cap { border-bottom: 1px solid var(--hds-linea-suave); padding: 2px 0; }
+.tema-kowloon .hds-cap-nombre { padding-left: 2px; }
+.tema-kowloon .hds-cap-nombre:hover .hds-cap-label { color: var(--neon-cian); text-shadow: 0 0 8px var(--neon-cian); }
+.tema-kowloon .hds-cap-label { font-family: var(--f-titulo); font-size: 19px; letter-spacing: .1em; }
+.tema-kowloon .hds-cap-pips i { width: 5px; height: 14px; border: 0; background: #262a3b; border-radius: 1px; }
+.tema-kowloon .hds-cap-pips i.on { background: var(--neon-cian); box-shadow: 0 0 6px var(--neon-cian); }
+.tema-kowloon .hds-cap-valor { font-family: var(--f-titulo); font-size: 22px; border-color: #2d3046; border-radius: 3px; color: #fff; }
+.tema-kowloon .hds-cap.de-entrenamiento .hds-cap-label::after { color: var(--neon-rosa); text-shadow: 0 0 6px var(--neon-rosa); }
+
+/* Monitor: casquillos */
+.tema-kowloon .hds-casilla { border: 1px solid #3a3d52; border-radius: 6px 6px 2px 2px; background: linear-gradient(#1c1f2c, #0a0b10); aspect-ratio: 1 / 1.6; }
+.tema-kowloon .hds-casilla::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: 4px; height: 4px; border-radius: 2px; background: #3a3d52; }
+.tema-kowloon .hds-casilla.marcada { background: linear-gradient(#ff5a9f, #b3124f); border-color: #ff5a9f; box-shadow: 0 0 10px rgba(255, 47, 134, .7); }
+.tema-kowloon .hds-casilla.marcada::after { background: #ffd1e4; }
+.tema-kowloon .hds-tacha { background: linear-gradient(-60deg, transparent 46%, #0d0e13 46% 54%, transparent 54%); }
+.tema-kowloon .hds-monitor-etiquetas { color: var(--neon-cian); font-family: var(--f-titulo); font-size: 12px; letter-spacing: .04em; }
+.tema-kowloon .hds-monitor-etiquetas span { border-bottom-color: #2d3046; }
+.tema-kowloon .hds-casilla.c-muerto { border-color: #ff3b4f; }
+
+
+/* Armas */
+.tema-kowloon .hds-arma { background: linear-gradient(90deg, rgba(255, 47, 134, .07), transparent 40%), var(--hds-panel); border: 1px solid #24273a; border-left: 3px solid var(--neon-rosa); }
+.tema-kowloon .hds-arma-img img { filter: drop-shadow(0 0 4px rgba(41, 224, 255, .5)); }
+.tema-kowloon .hds-arma-nombre a { font-family: var(--f-titulo); font-size: 20px; letter-spacing: .08em; }
+.tema-kowloon .hds-arma-stats dd { font-family: var(--f-titulo); font-size: 18px; color: var(--neon-cian); }
+.tema-kowloon .hds-balas i.llena { background: var(--neon-oro); box-shadow: 0 0 3px var(--neon-oro); }
+.tema-kowloon .hds-boton { background: transparent; border-color: #343750; font-family: var(--f-titulo); font-size: 15px; letter-spacing: .12em; border-radius: 2px; }
+.tema-kowloon .hds-boton:hover, .tema-kowloon .hds-boton.on { background: rgba(255, 47, 134, .12); color: #fff; border-color: var(--neon-rosa); box-shadow: 0 0 10px rgba(255, 47, 134, .45); }
+.tema-kowloon .hds-boton-mini { font-family: var(--f-titulo); letter-spacing: .1em; color: var(--neon-oro); }
+.tema-kowloon .hds-boton-mini.on { background: var(--neon-oro); color: #0d0e13; box-shadow: 0 0 8px var(--neon-oro); }
+.tema-kowloon .hds-sello-mini { background: var(--neon-rosa); color: #0d0e13; font-family: var(--f-titulo); letter-spacing: .1em; box-shadow: 0 0 10px var(--neon-rosa); }
+.tema-kowloon .hds-estado { background: #1d2030; border: 1px solid var(--neon-rosa); }
+.tema-kowloon .hds-habilidad, .tema-kowloon .hds-contacto, .tema-kowloon .hds-recurso, .tema-kowloon .hds-kag-barra, .tema-kowloon .hds-maniobra { border-color: #24273a; border-radius: 3px; }
+.tema-kowloon .hds-hab-nombre, .tema-kowloon .hds-contacto h3 { font-family: var(--f-titulo); font-size: 18px; letter-spacing: .08em; color: var(--neon-cian); }
+.tema-kowloon .hds-ent-tarjeta { border: 1px solid var(--neon-oro); border-radius: 4px; box-shadow: 0 0 12px rgba(245, 192, 74, .25); }
+.tema-kowloon .hds-ent-tarjeta h3 { font-family: var(--f-titulo); font-size: 30px; letter-spacing: .08em; color: var(--neon-oro); text-shadow: 0 0 10px rgba(245, 192, 74, .5); }
+.tema-kowloon .hds-recurso b, .tema-kowloon .hds-stats-vehiculo span, .tema-kowloon .hds-stats-vehiculo input { font-family: var(--f-titulo); }
+.tema-kowloon .hds-recurso b { font-size: 26px; color: #fff; }
+.tema-kowloon .hds-stats-vehiculo label { border: 1px solid var(--neon-cian); border-radius: 4px; box-shadow: inset 0 0 10px rgba(41, 224, 255, .15); }
+.tema-kowloon .hds-stats-vehiculo span { color: var(--neon-cian); letter-spacing: .2em; font-size: 18px; }
+.tema-kowloon .hds-categoria { border-color: #343750; font-family: var(--f-titulo); letter-spacing: .12em; font-size: 16px; }
+.tema-kowloon .hds-categoria.sel { background: var(--neon-rosa); border-color: var(--neon-rosa); color: #0d0e13; box-shadow: 0 0 10px var(--neon-rosa); }
+.tema-kowloon .hds-chip { border-color: #343750; }
+.tema-kowloon .hds-chip.on { background: var(--neon-cian); border-color: var(--neon-cian); color: #0d0e13; }
+.tema-kowloon .hds-aviso-crear { background: #1a0712; border-top: 1px solid var(--neon-rosa); border-bottom: 1px solid var(--neon-rosa); color: var(--neon-rosa); font-family: var(--f-titulo); letter-spacing: .14em; }
+.tema-kowloon .hds-aviso-crear button { background: var(--neon-rosa); color: #0d0e13; border: 0; font-family: var(--f-titulo); letter-spacing: .12em; }
+.tema-kowloon prose-mirror { background: #0a0b10; border-color: #24273a; }
+.tema-kowloon .hds-crisis-activa { background: #4a0a1d; border: 1px solid var(--neon-rosa); }
+.tema-kowloon .hds-marcadores { margin-right: 52px; }
+.tema-kowloon .hds-cabecera-item ~ * .hds-marcadores, .tema-kowloon .hds-cabecera-item .hds-marcadores { margin-right: 0; }

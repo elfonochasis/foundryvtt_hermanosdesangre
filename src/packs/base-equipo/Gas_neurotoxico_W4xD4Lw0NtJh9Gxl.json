@@ -1,0 +1,25 @@
+{
+  "_id": "W4xD4Lw0NtJh9Gxl",
+  "_key": "!items!W4xD4Lw0NtJh9Gxl",
+  "img": "systems/hermanos-de-sangre/icons/items/patogeno.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Gas neurotóxico",
+  "type": "patogeno",
+  "system": {
+    "transmisor": "Contacto, respirado",
+    "virulencia": 6,
+    "efectoMecanico": "",
+    "descripcion": "<p>Muerte en 2d6 asaltos por fallo multiorgánico.</p>"
+  }
+}

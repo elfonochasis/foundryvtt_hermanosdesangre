@@ -1,0 +1,36 @@
+{
+  "_id": "HJNUXlHtFoQ9vNJ8",
+  "_key": "!items!HJNUXlHtFoQ9vNJ8",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-ijime.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Ijime (いじめ)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "yakuza",
+    "capacidades": [
+      "esforzarse",
+      "luchar",
+      "operar"
+    ],
+    "habilidades": [
+      "Duro",
+      "Puños de acero",
+      "Fortaleza",
+      "Imponente",
+      "Salud de hierro"
+    ],
+    "lema": "Ser grande no basta… pero ayuda.",
+    "descripcion": "<p>El abusón de siempre, que usa su físico imponente para sacar ventaja.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Blood of the Yakuza</i></p>"
+  }
+}

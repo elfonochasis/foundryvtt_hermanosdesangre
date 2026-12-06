@@ -1,0 +1,36 @@
+{
+  "_id": "Hw8bqr6P2tC0oAop",
+  "_key": "!items!Hw8bqr6P2tC0oAop",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-encubierto.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Agente Encubierto",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "acechar",
+      "persuadir",
+      "disparar"
+    ],
+    "habilidades": [
+      "Suplantador",
+      "Siempre Alerta",
+      "Matar en Silencio",
+      "Aprovechar la Cobertura",
+      "Experto en Evasión"
+    ],
+    "lema": "Te conviertes en ellos.",
+    "descripcion": "<p>Infiltrado en una banda para destruirla desde dentro; la línea entre bandos se difumina.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

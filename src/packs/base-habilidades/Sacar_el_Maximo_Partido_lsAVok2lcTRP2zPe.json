@@ -1,0 +1,27 @@
+{
+  "_id": "lsAVok2lcTRP2zPe",
+  "_key": "!items!lsAVok2lcTRP2zPe",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-volante.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Sacar el Máximo Partido",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Piloto",
+    "ambientacion": "base",
+    "clave": "conductorExperto",
+    "resumen": "Pilotando, la Velocidad del vehículo cuenta 1 punto más.",
+    "situacionales": [],
+    "descripcion": "<p>Pilotando, la Velocidad del vehículo cuenta 1 punto más.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "G0ZJhQ8FxiGPEGRC",
+  "_key": "!items!G0ZJhQ8FxiGPEGRC",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-racion.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Ración MRE",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Comida de campaña que se calienta sin llama.</p>"
+  }
+}

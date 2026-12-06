@@ -1,0 +1,145 @@
+{
+  "_id": "hRUFUz0JDN7zBZ2h",
+  "_key": "!actors!hRUFUz0JDN7zBZ2h",
+  "img": "systems/hermanos-de-sangre/icons/actores/maton.svg",
+  "items": [
+    {
+      "_id": "mwDKUyzUFYM22r7x",
+      "_key": "!actors.items!hRUFUz0JDN7zBZ2h.mwDKUyzUFYM22r7x",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-cuchillo.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Navaja",
+      "type": "arma",
+      "system": {
+        "tipo": "cac",
+        "dano": 1,
+        "efectos": [
+          "hemorragia"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 0,
+          "max": 0,
+          "tipo": "C"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": ""
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Jiyunkouseiin (aspirante)",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/maton.svg"
+    }
+  },
+  "name": "Jiyunkouseiin (aspirante)",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "figurante",
+    "nivel": 1,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": null
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": null
+      },
+      "moverse": {
+        "value": null
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": null
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Ser aceptado.",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Hermano menor: chico de los recados, a veces violento e incontrolable.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

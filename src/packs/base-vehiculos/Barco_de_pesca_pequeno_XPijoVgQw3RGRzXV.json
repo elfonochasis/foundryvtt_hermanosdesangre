@@ -1,0 +1,56 @@
+{
+  "_id": "XPijoVgQw3RGRzXV",
+  "_key": "!actors!XPijoVgQw3RGRzXV",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-barco.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Barco de pesca pequeño",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-barco.svg"
+    }
+  },
+  "name": "Barco de pesca pequeño",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "acuatico",
+    "vel": 1,
+    "est": 6,
+    "tri": 1,
+    "pas": 8,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 14
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

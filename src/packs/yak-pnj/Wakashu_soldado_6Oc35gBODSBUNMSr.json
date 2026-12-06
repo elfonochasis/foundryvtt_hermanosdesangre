@@ -1,0 +1,203 @@
+{
+  "_id": "6Oc35gBODSBUNMSr",
+  "_key": "!actors!6Oc35gBODSBUNMSr",
+  "img": "systems/hermanos-de-sangre/icons/actores/maton.svg",
+  "items": [
+    {
+      "_id": "bhEmQpUW9G8anFO9",
+      "_key": "!actors.items!6Oc35gBODSBUNMSr.bhEmQpUW9G8anFO9",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-tanto.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Tanto",
+      "type": "arma",
+      "system": {
+        "tipo": "cac",
+        "dano": 2,
+        "efectos": [
+          "hemorragia",
+          "puntoVital"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 0,
+          "max": 0,
+          "tipo": "C"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "espada-japonesa",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>Cuchillo largo, ligeramente curvo; el de la ceremonia del yubitsume.</p>"
+      }
+    },
+    {
+      "_id": "7CaspBetCIArbIBu",
+      "_key": "!actors.items!6Oc35gBODSBUNMSr.7CaspBetCIArbIBu",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-puno.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Desarmado",
+      "type": "arma",
+      "system": {
+        "tipo": "desarmado",
+        "dano": 1,
+        "efectos": [
+          "aturdir",
+          "derribar"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 0,
+          "max": 0,
+          "tipo": "C"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>El daño desarmado se divide a la mitad (redondeando abajo) salvo con Artes marciales o Puños de acero.</p>"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Wakashu (soldado)",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/maton.svg"
+    }
+  },
+  "name": "Wakashu (soldado)",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "secundario",
+    "nivel": 1,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": null
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": 2
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": 2
+      },
+      "moverse": {
+        "value": null
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": 2
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Giri hacia su superior.",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>El rango del 95 % de los yakuza.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

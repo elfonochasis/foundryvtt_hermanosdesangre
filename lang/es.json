@@ -1,0 +1,10 @@
+{
+  "TYPES": {
+    "Actor": { "personaje": "Personaje", "pnj": "PNJ", "vehiculo": "Vehículo" },
+    "Item": {
+      "arma": "Arma", "blindaje": "Blindaje", "equipo": "Equipo", "habilidad": "Habilidad especial",
+      "entrenamiento": "Entrenamiento avanzado", "contacto": "Contacto (KAG)", "patologia": "Patología", "patogeno": "Patógeno"
+    }
+  },
+  "HDS": { "Sistema": "Hermanos de Sangre" }
+}

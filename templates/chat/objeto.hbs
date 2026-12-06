@@ -1,0 +1,8 @@
+<div class="hds-card hds-objeto-card tema-{{tema}}">
+  <header class="hds-card-cabecera">
+    <img class="hds-card-img" src="{{item.img}}" alt="">
+    <div><p class="hds-card-cap">{{tipoLabel}}</p><h3>{{item.name}}</h3></div>
+  </header>
+  {{#if lineas.length}}<dl class="hds-ficha-tecnica">{{#each lineas}}<div><dt>{{this.[0]}}</dt><dd>{{this.[1]}}</dd></div>{{/each}}</dl>{{/if}}
+  {{#if descripcion}}<div class="hds-card-texto">{{{descripcion}}}</div>{{/if}}
+</div>

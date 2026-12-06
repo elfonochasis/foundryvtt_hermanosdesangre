@@ -1,0 +1,43 @@
+<div class="hds-marco hds-persecucion-app">
+  <header class="hds-persecucion-cabecera">
+    <div class="hds-modos">
+      <a class="{{#if (hdsEq e.modo "pie")}}sel{{/if}}" data-action="modo" data-modo="pie"><i class="fa-solid fa-person-running"></i> A pie</a>
+      <a class="{{#if (hdsEq e.modo "vehiculo")}}sel{{/if}}" data-action="modo" data-modo="vehiculo"><i class="fa-solid fa-car-side"></i> Vehículos</a>
+      <a class="{{#if (hdsEq e.modo "aire")}}sel{{/if}}" data-action="modo" data-modo="aire"><i class="fa-solid fa-jet-fighter"></i> Aire</a>
+    </div>
+    <div class="hds-asalto">
+      <a data-action="asalto" data-delta="-1"><i class="fa-solid fa-minus"></i></a>
+      <span>Asalto <b>{{e.asalto}}</b></span>
+      <a data-action="asalto" data-delta="1"><i class="fa-solid fa-plus"></i></a>
+      {{#if fatiga}}<span class="hds-sello-mini" data-tooltip="Desde el 5.º asalto pesa la diferencia de Esforzarse">Fatiga</span>{{/if}}
+    </div>
+    <a class="hds-boton" data-action="reiniciar"><i class="fa-solid fa-rotate"></i> Nueva</a>
+  </header>
+  <ol class="hds-distancia" aria-label="Distancia">
+    {{#each distancias}}<li class="{{#if actual}}actual{{/if}}"><a data-action="distancia" data-i="{{i}}"><b>{{label}}</b><small>{{desc}}</small></a></li>{{/each}}
+  </ol>
+  {{#if e.fin}}<p class="hds-fin">{{e.fin}}</p>{{/if}}
+  {{#if e.ventaja}}<p class="hds-ventaja">El perseguido tiene Ventaja (parkour).</p>{{/if}}
+  <div class="hds-bandos">
+    <section class="hds-bando" data-lado="perseguidores">
+      <h3>Perseguidores <a data-action="sumar" data-lado="perseguidores" data-tooltip="Añadir tokens seleccionados"><i class="fa-solid fa-user-plus"></i></a></h3>
+      <ol>{{#each perseguidores}}
+        <li><img src="{{img}}" alt=""><a data-action="abrir" data-uuid="{{uuid}}">{{name}}</a>
+          <small>{{#if (hdsEq tipo "vehiculo")}}VEL {{vel}}{{else}}MOV {{mov}} · ESF {{esf}}{{/if}}</small>
+          <a class="hds-boton-mini" data-action="perseguir" data-uuid="{{uuid}}">Perseguir</a>
+          <a class="hds-x" data-action="quitar" data-uuid="{{uuid}}"><i class="fa-solid fa-xmark"></i></a></li>
+      {{else}}<li class="hds-vacio">Arrastra actores o tokens aquí.</li>{{/each}}</ol>
+    </section>
+    <section class="hds-bando" data-lado="perseguidos">
+      <h3>Perseguidos <a data-action="sumar" data-lado="perseguidos" data-tooltip="Añadir tokens seleccionados"><i class="fa-solid fa-user-plus"></i></a></h3>
+      <ol>{{#each perseguidos}}
+        <li><img src="{{img}}" alt=""><a data-action="abrir" data-uuid="{{uuid}}">{{name}}</a>
+          <small>{{#if (hdsEq tipo "vehiculo")}}VEL {{vel}}{{else}}MOV {{mov}} · ESF {{esf}}{{/if}}</small>
+          <a class="hds-boton-mini" data-action="evadir" data-uuid="{{uuid}}">Evadir</a>
+          {{#if ../pie}}<a class="hds-boton-mini" data-action="parkour" data-uuid="{{uuid}}">Parkour</a>{{/if}}
+          <a class="hds-x" data-action="quitar" data-uuid="{{uuid}}"><i class="fa-solid fa-xmark"></i></a></li>
+      {{else}}<li class="hds-vacio">Arrastra actores o tokens aquí.</li>{{/each}}</ol>
+    </section>
+  </div>
+  <ol class="hds-log">{{#each log}}<li><span>{{asalto}}</span> {{{texto}}}</li>{{/each}}</ol>
+</div>

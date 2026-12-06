@@ -1,0 +1,24 @@
+{
+  "_id": "GFYP25xeOuXoonFS",
+  "_key": "!items!GFYP25xeOuXoonFS",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-cuerda.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Equipo de escalada",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Unos 40 m de cuerda, arneses, mosquetones, bloqueadores y anclajes.</p>"
+  }
+}

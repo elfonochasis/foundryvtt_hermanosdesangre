@@ -1,0 +1,88 @@
+{
+  "_id": "XXPS9zOi7Yd74aOx",
+  "_key": "!actors!XXPS9zOi7Yd74aOx",
+  "img": "systems/hermanos-de-sangre/icons/actores/civil.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Civil",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/civil.svg"
+    }
+  },
+  "name": "Civil",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "figurante",
+    "nivel": 1,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": null
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": null
+      },
+      "moverse": {
+        "value": null
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": null
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Un adulto cualquiera, irrelevante para la historia.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

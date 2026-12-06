@@ -1,0 +1,36 @@
+{
+  "_id": "CW2IG6wYioBZrdzG",
+  "_key": "!items!CW2IG6wYioBZrdzG",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-pandillero.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Pandillero",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "operar",
+      "luchar",
+      "moverse"
+    ],
+    "habilidades": [
+      "Parkour Extremo",
+      "Puños de acero",
+      "Manada de Lobos",
+      "Grand Theft Auto",
+      "Furia"
+    ],
+    "lema": "Este barrio es nuestro.",
+    "descripcion": "<p>Miembro (o exmiembro) de una banda callejera que defiende su territorio.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

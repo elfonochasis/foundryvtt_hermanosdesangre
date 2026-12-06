@@ -1,0 +1,56 @@
+{
+  "_id": "Hr5LBd4Q6I6btCOF",
+  "_key": "!actors!Hr5LBd4Q6I6btCOF",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Camión pequeño",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg"
+    }
+  },
+  "name": "Camión pequeño",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "terrestre",
+    "vel": 2,
+    "est": 5,
+    "tri": 1,
+    "pas": 2,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 13
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Carga hasta 9000 kg.",
+    "notas": ""
+  }
+}

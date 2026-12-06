@@ -1,0 +1,36 @@
+{
+  "_id": "m9kLwF2kWLl1BUKw",
+  "_key": "!items!m9kLwF2kWLl1BUKw",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-francotirador.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Tirador",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "detectar",
+      "disparar",
+      "moverse"
+    ],
+    "habilidades": [
+      "Camuflaje",
+      "Largo Alcance",
+      "Observador",
+      "Paciencia",
+      "Tirador Letal"
+    ],
+    "lema": "Abatir lo que otros ni siquiera ven.",
+    "descripcion": "<p>Experto en armas de largo alcance, capaz de acertar a distancias imposibles.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

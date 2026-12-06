@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Tema IREZUMI · Blood of the Yakuza
+   Papel washi, tinta sumi, olas seigaiha, sello hanko bermellón.
+   ========================================================================== */
+
+.hds.tema-irezumi, .hds-card.tema-irezumi, .hds-mensaje.tema-irezumi, .hds-tema-irezumi {
+  --hds-papel: #efe7d6;
+  --hds-papel-2: #e4d9c2;
+  --hds-panel: #f6f0e3;
+  --hds-tinta: #1d1915;
+  --hds-tinta-suave: #6d6253;
+  --hds-acento: #b3261e;
+  --hds-acento-2: #1d1915;
+  --hds-acento-tinta: #f6f0e3;
+  --hds-linea: #1d1915;
+  --hds-linea-suave: rgba(29, 25, 21, .18);
+  --hds-campo-bg: rgba(255, 252, 244, .7);
+  --hds-campo-borde: rgba(29, 25, 21, .45);
+  --hds-nav-bg: #1d1915;
+  --hds-nav-fg: #d9ceb6;
+  --hds-nav-activo: transparent;
+  --hds-casilla-bg: rgba(255, 252, 244, .75);
+  --hds-tacha: #b3261e;
+  --ai: #233a5e;
+  --f-titulo: "Shippori Mincho", "Noto Serif TC", Georgia, serif;
+  --f-etiqueta: "Shippori Mincho", Georgia, serif;
+  --f-cuerpo: "Shippori Mincho", Georgia, serif;
+  --f-dato: "Shippori Mincho", Georgia, serif;
+  --f-kanji: "Yuji Syuku", "Shippori Mincho", serif;
+  --washi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .09' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  --seigaiha: radial-gradient(circle at 50% 100%, transparent 26%, var(--ai) 27% 31%, transparent 32% 40%, var(--ai) 41% 45%, transparent 46% 54%, var(--ai) 55% 59%, transparent 60%);
+}
+
+.hds.tema-irezumi .window-content {
+  font-size: 13.5px;
+  background-color: var(--hds-papel);
+  background-image: var(--washi);
+}
+.hds.application.tema-irezumi .window-header {
+  background: #1d1915;
+  color: #efe7d6;
+  font-family: var(--f-titulo);
+  letter-spacing: .08em;
+  border-bottom: 2px solid #b3261e;
+}
+
+/* Cabecera: banda de olas seigaiha y sello hanko */
+.tema-irezumi .hds-cabecera { padding-top: 26px; border-bottom: 1px solid var(--hds-linea); }
+.tema-irezumi .hds-cabecera::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 16px; z-index: -1;
+  background: var(--seigaiha) 0 0 / 28px 14px, #efe7d6;
+  opacity: .9;
+  border-bottom: 1px solid var(--ai);
+}
+.tema-irezumi .hds-retrato img { border: 1px solid #1d1915; padding: 3px; background: #f6f0e3; filter: sepia(.15) contrast(1.05); }
+.tema-irezumi .hds-placa { background: #1d1915; color: #efe7d6; font-family: var(--f-titulo); letter-spacing: .12em; font-size: 11px; }
+.tema-irezumi .hds-sobretitulo { font-family: var(--f-titulo); letter-spacing: .2em; color: var(--hds-tinta-suave); }
+.tema-irezumi .hds-cinta { background: var(--ai); color: #efe7d6; padding: 1px 10px; }
+.tema-irezumi input.hds-nombre { font-family: var(--f-titulo); font-weight: 700; font-size: 30px; letter-spacing: .04em; border-bottom: 1px solid var(--hds-linea); }
+.tema-irezumi .hds-sello {
+  right: 18px; top: 22px; z-index: 0;
+  writing-mode: vertical-rl;
+  font-family: var(--f-kanji); font-size: 30px; line-height: 1.05;
+  color: #f6f0e3; background: #b3261e;
+  padding: 8px 6px; border-radius: 3px;
+  box-shadow: inset 0 0 0 3px #b3261e, inset 0 0 0 5px #f6f0e3;
+  transform: rotate(3deg);
+  opacity: .95;
+}
+.tema-irezumi .hds-marcadores { margin-right: 62px; }
+.tema-irezumi.hds-objeto .hds-marcadores, .tema-irezumi .hds-cabecera-item ~ * .hds-marcadores { margin-right: 0; }
+
+/* Marcadores: tablillas de madera con trazo de pincel */
+.tema-irezumi .hds-marcador { border: 1px solid var(--hds-linea); background: rgba(246, 240, 227, .8); }
+.tema-irezumi .hds-marcador > span:first-child { font-family: var(--f-titulo); letter-spacing: .18em; color: var(--hds-tinta-suave); }
+.tema-irezumi .hds-marcador b { font-family: var(--f-titulo); font-weight: 700; font-size: 30px; }
+.tema-irezumi .m-drama .hds-pips { color: #b3261e; }
+.tema-irezumi .m-drama .hds-pips i { border-radius: 50%; transform: none; }
+.tema-irezumi a.hds-marcador:hover { background: #1d1915; color: #efe7d6; }
+
+/* Navegación: kakejiku (rollo colgante) */
+.tema-irezumi .hds-nav { background: linear-gradient(90deg, #14110e, #2a241d 50%, #14110e); border-right: 4px solid #8a6a3a; padding: 16px 0; }
+.tema-irezumi .hds-nav-item { font-family: var(--f-titulo); letter-spacing: .14em; text-transform: none; font-size: 14px; border-left: 0; padding-left: 18px; }
+.tema-irezumi .hds-nav-item.active { color: #f6f0e3; background: transparent; }
+.tema-irezumi .hds-nav-item.active::before { content: ""; position: absolute; left: 6px; top: 50%; width: 6px; height: 22px; margin-top: -11px; background: #b3261e; border-radius: 1px; }
+.tema-irezumi .hds-nav-item.active .hds-icono { background: #b3261e; }
+
+/* Títulos con pincelada */
+.tema-irezumi .hds-titulo { font-family: var(--f-titulo); font-weight: 700; font-size: 16px; letter-spacing: .14em; text-transform: none; padding-bottom: 4px; background: linear-gradient(90deg, #1d1915, rgba(29, 25, 21, .55) 60%, transparent) bottom left / 100% 2px no-repeat; }
+.tema-irezumi .hds-titulo-accion { border-radius: 2px; font-family: var(--f-titulo); letter-spacing: .08em; }
+
+/* Capacidades: sello kanji bermellón */
+.tema-irezumi .hds-kanji { display: inline-grid; place-items: center; width: 26px; height: 26px; font-size: 18px; color: #f6f0e3; background: #b3261e; border-radius: 3px; box-shadow: inset 0 0 0 1px #f6f0e3, inset 0 0 0 2px #b3261e; transform: rotate(-3deg); }
+.tema-irezumi .hds-cap { border-bottom: 1px dashed var(--hds-linea-suave); padding: 2px 0; }
+.tema-irezumi .hds-cap-label { font-family: var(--f-titulo); letter-spacing: .05em; text-transform: none; font-size: 14px; font-weight: 700; }
+.tema-irezumi .hds-cap-nombre:hover .hds-cap-label { color: #b3261e; }
+.tema-irezumi .hds-cap-pips i { border-radius: 50%; width: 9px; height: 9px; border-color: rgba(29, 25, 21, .35); }
+.tema-irezumi .hds-cap-pips i.on { background: #1d1915; }
+.tema-irezumi .hds-cap-valor { font-family: var(--f-titulo); font-weight: 700; font-size: 19px; border: 0; border-bottom: 1px solid var(--hds-linea); background: transparent; }
+.tema-irezumi .hds-cap.de-entrenamiento .hds-cap-label::after { color: #b3261e; }
+
+/* Monitor: casillas con trazo de pincel */
+.tema-irezumi .hds-casilla { border: 1.5px solid #1d1915; border-radius: 2px; }
+.tema-irezumi .hds-tacha {
+  inset: 2px;
+  background:
+    linear-gradient(35deg, transparent 42%, #b3261e 43% 52%, transparent 58%),
+    radial-gradient(circle at 78% 22%, #b3261e 0 9%, transparent 10%);
+  filter: blur(.3px);
+}
+.tema-irezumi .hds-monitor-etiquetas { font-family: var(--f-titulo); letter-spacing: .06em; text-transform: none; font-size: 11px; color: var(--hds-tinta); }
+.tema-irezumi .hds-casilla.c-muerto { background: #1d1915; }
+.tema-irezumi .hds-casilla.c-muerto .hds-tacha { background: linear-gradient(35deg, transparent 42%, #efe7d6 43% 52%, transparent 58%); }
+
+/* Armas */
+.tema-irezumi .hds-arma { background: rgba(246, 240, 227, .75); border: 1px solid var(--hds-linea-suave); border-left: 3px solid #1d1915; }
+.tema-irezumi .hds-arma-nombre a { font-family: var(--f-titulo); font-weight: 700; text-transform: none; letter-spacing: .06em; font-size: 15px; }
+.tema-irezumi .hds-arma-stats dd { font-family: var(--f-titulo); font-weight: 700; }
+.tema-irezumi .hds-boton { background: rgba(246, 240, 227, .8); font-family: var(--f-titulo); text-transform: none; letter-spacing: .08em; }
+.tema-irezumi .hds-boton:hover, .tema-irezumi .hds-boton.on { background: #1d1915; color: #efe7d6; border-color: #1d1915; }
+.tema-irezumi .hds-sello-mini { border-radius: 2px; font-family: var(--f-titulo); }
+.tema-irezumi .hds-estado { background: var(--ai); }
+.tema-irezumi .hds-habilidad { background: rgba(246, 240, 227, .8); border-left: 3px solid #b3261e; }
+.tema-irezumi .hds-hab-nombre { font-family: var(--f-titulo); font-weight: 700; text-transform: none; letter-spacing: .06em; }
+.tema-irezumi .hds-ent-tarjeta { background: #1d1915; color: #efe7d6; position: relative; overflow: hidden; }
+.tema-irezumi .hds-ent-tarjeta::after { content: ""; position: absolute; right: -10px; top: 0; bottom: 0; width: 140px; background: var(--seigaiha) 0 0 / 28px 14px; opacity: .35; --ai: #8a6a3a; }
+.tema-irezumi .hds-ent-tarjeta h3 { font-family: var(--f-titulo); font-weight: 700; color: #f6f0e3; }
+.tema-irezumi .hds-ent-tarjeta .hds-sobretitulo { color: #b8a98c; }
+.tema-irezumi .hds-recurso { background: rgba(246, 240, 227, .7); }
+.tema-irezumi .hds-recurso b { font-family: var(--f-titulo); font-weight: 700; }
+.tema-irezumi .hds-categoria { font-family: var(--f-titulo); text-transform: none; letter-spacing: .1em; }
+.tema-irezumi .hds-categoria.sel, .tema-irezumi .hds-chip.on { background: #b3261e; border-color: #b3261e; }
+.tema-irezumi .hds-chip { font-family: var(--f-titulo); text-transform: none; }
+.tema-irezumi .hds-stats-vehiculo label { border: 1px solid #1d1915; background: rgba(246, 240, 227, .7); }
+.tema-irezumi .hds-stats-vehiculo span { font-family: var(--f-titulo); font-weight: 700; letter-spacing: .2em; }
+.tema-irezumi .hds-aviso-crear { background: #1d1915; color: #efe7d6; font-family: var(--f-titulo); letter-spacing: .1em; }
+.tema-irezumi .hds-aviso-crear button { background: #b3261e; color: #f6f0e3; border: 0; font-family: var(--f-titulo); }
+.tema-irezumi prose-mirror { background: rgba(255, 252, 244, .6); }
+.tema-irezumi.hds-pnj .hds-sello { background: #1d1915; box-shadow: inset 0 0 0 3px #1d1915, inset 0 0 0 5px #efe7d6; }

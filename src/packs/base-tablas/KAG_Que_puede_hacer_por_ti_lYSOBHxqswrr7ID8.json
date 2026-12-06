@@ -1,0 +1,149 @@
+{
+  "_id": "lYSOBHxqswrr7ID8",
+  "_key": "!tables!lYSOBHxqswrr7ID8",
+  "name": "KAG · ¿Qué puede hacer por ti?",
+  "img": "systems/hermanos-de-sangre/icons/ui/contactos.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "qHCzwZFjGhzLnbqH",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.qHCzwZFjGhzLnbqH",
+      "type": "text",
+      "text": "Lo hará, a cambio de algo muy importante o peligroso.",
+      "name": "Lo hará, a cambio de algo muy importante o peligroso.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "5kVdXrAeCtyz4nlC",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.5kVdXrAeCtyz4nlC",
+      "type": "text",
+      "text": "Lo hará, con garantías, compensación o tiempo.",
+      "name": "Lo hará, con garantías, compensación o tiempo.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "gFTVFqWKpQgMtuBw",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.gFTVFqWKpQgMtuBw",
+      "type": "text",
+      "text": "Puede, pero no quiere.",
+      "name": "Puede, pero no quiere.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "RleojXepoeAYlx8G",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.RleojXepoeAYlx8G",
+      "type": "text",
+      "text": "No sabe si podrá, pero lo intentará.",
+      "name": "No sabe si podrá, pero lo intentará.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "nCrW69Chf4l8weAR",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.nCrW69Chf4l8weAR",
+      "type": "text",
+      "text": "Lo hará sin preguntas.",
+      "name": "Lo hará sin preguntas.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "uJDRukxwYSOiHThl",
+      "_key": "!tables.results!lYSOBHxqswrr7ID8.uJDRukxwYSOiHThl",
+      "type": "text",
+      "text": "Lo hará, pero te pedirá algo personal.",
+      "name": "Lo hará, pero te pedirá algo personal.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

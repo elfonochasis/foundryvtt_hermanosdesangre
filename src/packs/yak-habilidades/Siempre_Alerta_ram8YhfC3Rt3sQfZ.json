@@ -1,0 +1,27 @@
+{
+  "_id": "ram8YhfC3Rt3sQfZ",
+  "_key": "!items!ram8YhfC3Rt3sQfZ",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-ojo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Siempre Alerta",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Yojimbo (ようじんぼう)",
+    "ambientacion": "yakuza",
+    "clave": "",
+    "resumen": "Sorprenderte o evitar que detectes algo tiene +2 a la Dificultad.",
+    "situacionales": [],
+    "descripcion": "<p>Sorprenderte o evitar que detectes algo tiene +2 a la Dificultad.</p>"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "DqpqO3QxLuL9CTwf",
+  "_key": "!actors!DqpqO3QxLuL9CTwf",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Motocicleta (todoterreno)",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg"
+    }
+  },
+  "name": "Motocicleta (todoterreno)",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "terrestre",
+    "vel": 3,
+    "est": 1,
+    "tri": 1,
+    "pas": 1,
+    "bli": 0,
+    "velActual": null,
+    "estructura": {
+      "value": 9
+    },
+    "contramedidas": false,
+    "terrenoReduce": 2,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Reduce en 2 las penalizaciones por terreno difícil.",
+    "notas": ""
+  }
+}

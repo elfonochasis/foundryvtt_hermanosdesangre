@@ -1,0 +1,27 @@
+{
+  "_id": "pWx02jsXNYVaG2ED",
+  "_key": "!items!pWx02jsXNYVaG2ED",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Paciencia",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Tirador",
+    "ambientacion": "base",
+    "clave": "paciencia",
+    "resumen": "Puedes apuntar hasta cinco asaltos en lugar de tres.",
+    "situacionales": [],
+    "descripcion": "<p>Puedes apuntar hasta cinco asaltos en lugar de tres.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

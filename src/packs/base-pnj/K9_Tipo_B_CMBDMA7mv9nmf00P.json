@@ -1,0 +1,146 @@
+{
+  "_id": "CMBDMA7mv9nmf00P",
+  "_key": "!actors!CMBDMA7mv9nmf00P",
+  "img": "systems/hermanos-de-sangre/icons/actores/perro.svg",
+  "items": [
+    {
+      "_id": "2iH1KUhbuZNjFKxR",
+      "_key": "!actors.items!CMBDMA7mv9nmf00P.2iH1KUhbuZNjFKxR",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-puno.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Mordisco",
+      "type": "arma",
+      "system": {
+        "tipo": "cac",
+        "dano": 1,
+        "efectos": [
+          "hemorragia",
+          "agarrar"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 0,
+          "max": 0,
+          "tipo": "C"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>El daño desarmado se divide a la mitad (redondeando abajo) salvo con Artes marciales o Puños de acero.</p>"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "K9 Tipo B",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/perro.svg"
+    }
+  },
+  "name": "K9 Tipo B",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "secundario",
+    "nivel": 0,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": 4
+      },
+      "disparar": {
+        "value": null
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": 1
+      },
+      "moverse": {
+        "value": 3
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": null
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Perro de detección. Mordisco: 1d6, Hemorragia y Agarrar.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "a9R1rBna2iFWhdkW",
+  "_key": "!actors!a9R1rBna2iFWhdkW",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Zódiac",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg"
+    }
+  },
+  "name": "Zódiac",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "acuatico",
+    "vel": 2,
+    "est": 3,
+    "tri": 1,
+    "pas": 12,
+    "bli": 0,
+    "velActual": null,
+    "estructura": {
+      "value": 11
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Desmontable y portátil entre varias personas.",
+    "notas": ""
+  }
+}

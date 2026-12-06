@@ -1,0 +1,36 @@
+{
+  "_id": "6Ng11XAlgd8RYmuW",
+  "_key": "!items!6Ng11XAlgd8RYmuW",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-reconocimiento.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Reconocimiento",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "acechar",
+      "detectar",
+      "moverse"
+    ],
+    "habilidades": [
+      "Aprovechar la Cobertura",
+      "Matar en Silencio",
+      "Siempre Alerta",
+      "Superviviente",
+      "Experto en Evasión"
+    ],
+    "lema": "Entrar, ver y salir sin dejar rastro.",
+    "descripcion": "<p>Infiltración tras las líneas enemigas mediante sigilo y eliminación silenciosa.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

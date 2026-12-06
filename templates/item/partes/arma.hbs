@@ -1,0 +1,38 @@
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Tipo</span><select name="system.tipo">{{#each tiposArma}}<option value="{{k}}" {{hdsSel k @root.system.tipo}}>{{label}}</option>{{/each}}</select></label>
+  <label class="hds-campo"><span>Daño (dados)</span><input type="number" name="system.dano" value="{{system.dano}}" min="0"></label>
+  <label class="hds-campo"><span>Alcance efectivo</span><select name="system.alcance">{{#each alcances}}<option value="{{k}}" {{hdsSel k @root.source.alcance}}>{{label}}</option>{{/each}}</select></label>
+  <label class="hds-campo"><span>Munición</span><span class="hds-par"><input type="number" name="system.cap.valor" value="{{system.cap.valor}}" min="0"> / <input type="number" name="system.cap.max" value="{{system.cap.max}}" min="0"></span></label>
+  <label class="hds-campo"><span>Almacenamiento</span><select name="system.cap.tipo"><option value="C" {{hdsSel system.cap.tipo "C"}}>C · Cargador</option><option value="I" {{hdsSel system.cap.tipo "I"}}>I · Interna</option><option value="L" {{hdsSel system.cap.tipo "L"}}>L · Cinta</option></select></label>
+  <label class="hds-campo"><span>Unidades</span><input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0"></label>
+</div>
+<div class="hds-fila-checks">
+  <label class="hds-check"><input type="checkbox" name="system.modos.sa" {{hdsCheck system.modos.sa}}> SA</label>
+  <label class="hds-check"><input type="checkbox" name="system.modos.r3" {{hdsCheck system.modos.r3}}> R3</label>
+  <label class="hds-check"><input type="checkbox" name="system.modos.fa" {{hdsCheck system.modos.fa}}> FA</label>
+  <label class="hds-check"><input type="checkbox" name="system.explosivo" {{hdsCheck system.explosivo}}> Daño explosivo</label>
+  <label class="hds-check"><input type="checkbox" name="system.porKg" {{hdsCheck system.porKg}}> Por kg</label>
+  {{#if system.porKg}}<label class="hds-check">kg <input type="number" name="system.kg" value="{{system.kg}}" min="1"></label>{{/if}}
+  <label class="hds-check"><input type="checkbox" name="system.aturdeAuto" {{hdsCheck system.aturdeAuto}}> Aturde sin gastar Efecto</label>
+  <label class="hds-check"><input type="checkbox" name="system.equipada" {{hdsCheck system.equipada}}> Empuñada</label>
+</div>
+<div class="hds-bloque">
+  <h2 class="hds-titulo"><span>Efectos</span><small>se activan con puntos de Efecto</small></h2>
+  <div class="hds-chips">
+    {{#each efectos}}<a class="hds-chip {{#if on}}on{{/if}}" data-action="efecto" data-efecto="{{k}}" data-tooltip="{{desc}}">{{label}}</a>{{/each}}
+  </div>
+</div>
+<div class="hds-bloque">
+  <h2 class="hds-titulo"><span>Accesorios</span></h2>
+  <div class="hds-fila-checks">
+    <label class="hds-check">Mira telescópica <select name="system.accesorios.mira"><option value="0" {{hdsSel system.accesorios.mira 0}}>—</option><option value="1" {{hdsSel system.accesorios.mira 1}}>×1</option><option value="2" {{hdsSel system.accesorios.mira 2}}>×2</option><option value="3" {{hdsSel system.accesorios.mira 3}}>×3</option></select></label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.holografica" {{hdsCheck system.accesorios.holografica}}> Holográfica</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.laser" {{hdsCheck system.accesorios.laser}}> Láser</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.nocturna" {{hdsCheck system.accesorios.nocturna}}> Visión nocturna</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.silenciador" {{hdsCheck system.accesorios.silenciador}}> Silenciador</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.agarre" {{hdsCheck system.accesorios.agarre}}> Agarre / bípode</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.linterna" {{hdsCheck system.accesorios.linterna}}> Linterna</label>
+    <label class="hds-check"><input type="checkbox" name="system.accesorios.lanzagranadas" {{hdsCheck system.accesorios.lanzagranadas}}> Lanzagranadas</label>
+  </div>
+</div>
+<label class="hds-campo"><span>Etiquetas</span><input type="text" name="system.etiquetas" value="{{system.etiquetas}}" placeholder="espada-japonesa, corredera…"></label>

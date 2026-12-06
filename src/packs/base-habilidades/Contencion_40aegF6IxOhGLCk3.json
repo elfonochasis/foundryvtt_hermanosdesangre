@@ -1,0 +1,27 @@
+{
+  "_id": "40aegF6IxOhGLCk3",
+  "_key": "!items!40aegF6IxOhGLCk3",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-volante.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Contención",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Piloto",
+    "ambientacion": "base",
+    "clave": "contencion",
+    "resumen": "En un accidente, tú y tus pasajeros recibís la mitad del daño.",
+    "situacionales": [],
+    "descripcion": "<p>En un accidente, tú y tus pasajeros recibís la mitad del daño.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

@@ -1,0 +1,56 @@
+{{#if es_blindaje}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Blindaje</span><input type="number" name="system.valor" value="{{system.valor}}" min="0" max="8"></label>
+  <label class="hds-check"><input type="checkbox" name="system.equipado" {{hdsCheck system.equipado}}> Puesto</label>
+</div>
+<p class="hds-pie">Se resta a los puntos de Daño. Si llevas dos protecciones, cuenta la mayor.</p>
+{{/if}}
+{{#if es_equipo}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Cantidad</span><input type="number" name="system.cantidad" value="{{system.cantidad}}" min="0"></label>
+  <label class="hds-campo"><span>Etiquetas</span><input type="text" name="system.etiquetas" value="{{system.etiquetas}}" placeholder="desfibrilador, comunicaciones…"></label>
+</div>
+{{/if}}
+{{#if es_habilidad}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Entrenamiento</span><input type="text" name="system.entrenamiento" value="{{system.entrenamiento}}"></label>
+  <label class="hds-campo"><span>Ambientación</span><select name="system.ambientacion">{{#each ambientaciones}}<option value="{{k}}" {{hdsSel k @root.system.ambientacion}}>{{label}}</option>{{/each}}</select></label>
+</div>
+<label class="hds-campo"><span>Resumen</span><input type="text" name="system.resumen" value="{{system.resumen}}"></label>
+{{/if}}
+{{#if es_entrenamiento}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Ambientación</span><select name="system.ambientacion">{{#each ambientaciones}}<option value="{{k}}" {{hdsSel k @root.system.ambientacion}}>{{label}}</option>{{/each}}</select></label>
+  <label class="hds-campo"><span>Lema</span><input type="text" name="system.lema" value="{{system.lema}}"></label>
+</div>
+<div class="hds-bloque">
+  <h2 class="hds-titulo"><span>Capacidades del entrenamiento</span><small>6 puntos a repartir</small></h2>
+  <div class="hds-chips">{{#each capacidades}}<a class="hds-chip {{#if on}}on{{/if}}" data-action="capEnt" data-cap="{{k}}">{{label}}</a>{{/each}}</div>
+</div>
+<p class="hds-pie">Habilidades: {{#each system.habilidades}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>
+{{/if}}
+{{#if es_contacto}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Oficio</span><input type="text" name="system.oficio" value="{{system.oficio}}"></label>
+  <label class="hds-campo"><span>Competencia</span><select name="system.modalidad">{{#each modalidades}}<option value="{{k}}" {{hdsSel k @root.system.modalidad}}>{{label}}</option>{{/each}}</select></label>
+  <label class="hds-campo"><span>Nivel</span><input type="number" name="system.nivel" value="{{system.nivel}}" min="0" max="6"></label>
+  <label class="hds-campo"><span>Especialidades</span><input type="text" name="system.especialidades" value="{{system.especialidades}}" placeholder="Hackear 4"></label>
+</div>
+{{#each kagTablas}}<label class="hds-campo"><span>{{label}}</span><input type="text" name="system.{{k}}" value="{{valor}}"></label>{{/each}}
+{{/if}}
+{{#if es_patologia}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Grado</span><select name="system.grado">{{#each grados}}<option value="{{k}}" {{hdsSel k @root.system.grado}}>{{label}}</option>{{/each}}</select></label>
+  <label class="hds-check"><input type="checkbox" name="system.episodio" {{hdsCheck system.episodio}}> Episodio en curso</label>
+  <label class="hds-campo"><span>Duración del episodio</span><input type="text" name="system.finEpisodio" value="{{system.finEpisodio}}"></label>
+  <label class="hds-campo"><span>Origen</span><input type="text" name="system.origen" value="{{system.origen}}"></label>
+</div>
+<p class="hds-pie">Leve: control 12, −1, episodio 1d6 h · Moderado: 14, −2, 2d6 h · Agudo: 18, incapacitado, 1d6 días.</p>
+{{/if}}
+{{#if es_patogeno}}
+<div class="hds-rejilla-campos">
+  <label class="hds-campo"><span>Transmisor</span><input type="text" name="system.transmisor" value="{{system.transmisor}}" placeholder="Contacto, respirado…"></label>
+  <label class="hds-campo"><span>Virulencia</span><input type="number" name="system.virulencia" value="{{system.virulencia}}" min="1" max="6"></label>
+</div>
+<p class="hds-pie">Exposición: RlS (Esforzarse) contra 12 + Virulencia.</p>
+{{/if}}

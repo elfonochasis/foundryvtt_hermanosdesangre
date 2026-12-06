@@ -1,0 +1,27 @@
+{
+  "_id": "VnWFGc2GBqdu9wFj",
+  "_key": "!items!VnWFGc2GBqdu9wFj",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-coordinado.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Manada de Lobos",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Pandillero",
+    "ambientacion": "hardboiled",
+    "clave": "",
+    "resumen": "Un aliado gana 1 punto de Efecto en su siguiente ataque con éxito.",
+    "situacionales": [],
+    "descripcion": "<p>Un aliado gana 1 punto de Efecto en su siguiente ataque con éxito.</p>"
+  }
+}

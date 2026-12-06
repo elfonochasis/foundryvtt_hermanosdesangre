@@ -1,0 +1,26 @@
+{
+  "_id": "Z9doLrWEIULOdcCx",
+  "_key": "!items!Z9doLrWEIULOdcCx",
+  "img": "systems/hermanos-de-sangre/icons/items/patologia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Fobia",
+  "type": "patologia",
+  "system": {
+    "grado": "leve",
+    "episodio": false,
+    "finEpisodio": "",
+    "origen": "",
+    "descripcion": "<p>Miedo irracional a algo relacionado con el trauma, con crisis de ansiedad al enfrentarlo.</p><p><i>Los síntomas son narrativos: interprétalos con cuidado y acuerdo de la mesa.</i></p>"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "pQhnKzLQkAx5TKTe",
+  "_key": "!items!pQhnKzLQkAx5TKTe",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-bomba.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Experto en Demoliciones",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Al colocar un explosivo, su área puede ser una categoría mayor o menor de la que le toca.",
+    "situacionales": [],
+    "descripcion": "<p>Al colocar un explosivo, su área puede ser una categoría mayor o menor de la que le toca.</p>"
+  }
+}

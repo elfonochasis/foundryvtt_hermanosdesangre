@@ -1,0 +1,21 @@
+{
+  "_id": "rQHAu47c4YBoYsm3",
+  "_key": "!macros!rQHAu47c4YBoYsm3",
+  "name": "RlS rápida",
+  "type": "script",
+  "scope": "global",
+  "command": "const caps = { acechar: \"Acechar\", conocer: \"Conocer\", construir: \"Construir\", detectar: \"Detectar\", disparar: \"Disparar\", esforzarse: \"Esforzarse\", hackear: \"Hackear\", luchar: \"Luchar\", moverse: \"Moverse\", operar: \"Operar\", persuadir: \"Persuadir\", tratar: \"Tratar\" };\nconst cap = await foundry.applications.api.DialogV2.wait({\n  window: { title: \"Resolver la Situación\" },\n  content: `<select name=\"c\">${Object.entries(caps).map(([k, v]) => `<option value=\"${k}\">${v}</option>`).join(\"\")}</select>`,\n  buttons: [{ action: \"ok\", label: \"Tirar\", default: true, callback: (e, b) => b.form.elements.c.value }]\n});\nif (cap) game.hds.tirar(cap);",
+  "img": "systems/hermanos-de-sangre/icons/ui/dado.svg",
+  "author": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

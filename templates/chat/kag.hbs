@@ -1,0 +1,9 @@
+<div class="hds-card hds-kag-card tema-{{tema}}">
+  <header class="hds-card-cabecera">
+    <div><p class="hds-card-cap">Conozco a un tipo… · {{modalidad}} · Nivel {{nivel}}</p><h3>{{nombre}}{{#if oficio}} <small>{{oficio}}</small>{{/if}}</h3></div>
+  </header>
+  {{#if especialidades}}<p class="hds-card-pie">Especialidades: {{especialidades}}</p>{{/if}}
+  <dl class="hds-kag-tablas">
+    {{#each filas}}<div><dt>{{{dado}}} {{pregunta}}</dt><dd>{{respuesta}}</dd></div>{{/each}}
+  </dl>
+</div>

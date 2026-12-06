@@ -1,0 +1,24 @@
+{
+  "_id": "L2lbnm8eraEg82pi",
+  "_key": "!items!L2lbnm8eraEg82pi",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-desfibrilador.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Desfibrilador portátil",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "desfibrilador",
+    "descripcion": "<p>Con «Quédate conmigo», la Dificultad baja de 18 a 16.</p>"
+  }
+}

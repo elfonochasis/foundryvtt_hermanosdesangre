@@ -1,0 +1,21 @@
+{
+  "_id": "cgEzNVpQfGDGlxWi",
+  "_key": "!macros!cgEzNVpQfGDGlxWi",
+  "name": "+1 Drama a los seleccionados",
+  "type": "script",
+  "scope": "global",
+  "command": "for (const t of canvas.tokens.controlled) {\n  const a = t.actor; if (a?.type !== \"personaje\") continue;\n  await a.update({ \"system.drama.value\": Math.min(3, a.system.drama.value + 1) });\n}",
+  "img": "systems/hermanos-de-sangre/icons/ui/drama.svg",
+  "author": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

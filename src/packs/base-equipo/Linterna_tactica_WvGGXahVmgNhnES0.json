@@ -1,0 +1,24 @@
+{
+  "_id": "WvGGXahVmgNhnES0",
+  "_key": "!items!WvGGXahVmgNhnES0",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-linterna.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Linterna táctica",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>A alcance Corto, elimina hasta 2 puntos de penalización por luz.</p>"
+  }
+}

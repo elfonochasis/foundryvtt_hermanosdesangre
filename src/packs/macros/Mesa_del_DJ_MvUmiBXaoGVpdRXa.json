@@ -1,0 +1,21 @@
+{
+  "_id": "MvUmiBXaoGVpdRXa",
+  "_key": "!macros!MvUmiBXaoGVpdRXa",
+  "name": "Mesa del DJ",
+  "type": "script",
+  "scope": "global",
+  "command": "game.hds.MesaDJ.abrir();",
+  "img": "systems/hermanos-de-sangre/icons/ui/mesa.svg",
+  "author": null,
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

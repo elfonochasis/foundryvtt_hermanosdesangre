@@ -1,0 +1,27 @@
+{
+  "_id": "i6Ve5isbGbqmsjmO",
+  "_key": "!items!i6Ve5isbGbqmsjmO",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-corazon.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Quédate Conmigo",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "quedateConmigo",
+    "resumen": "RlS (Tratar) 18 (16 con desfibrilador) para devolver a Incapacitado a quien acaba de morir, si la ficción lo permite.",
+    "situacionales": [],
+    "descripcion": "<p>RlS (Tratar) 18 (16 con desfibrilador) para devolver a Incapacitado a quien acaba de morir, si la ficción lo permite.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

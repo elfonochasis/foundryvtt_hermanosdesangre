@@ -1,0 +1,16 @@
+<div class="hds-efectos-dialogo">
+  <p class="hds-puntos">Puntos de Efecto: <b class="hds-puntos-restantes">{{puntos}}</b> / {{puntos}}</p>
+  {{#if gratis.length}}<p class="hds-pie">Incluido sin coste: {{#each gratis}}{{label}} (Punto vital){{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  <ul class="hds-efectos-lista">
+    {{#each opciones}}
+    <li>
+      <label>
+        {{#if (hdsGt max 1)}}<input type="number" name="ef-{{id}}" value="0" min="0" max="{{max}}">{{else}}<input type="checkbox" name="ef-{{id}}" value="1">{{/if}}
+        <b>{{label}}</b>{{#if r}} <small>(R)</small>{{/if}}
+      </label>
+      <span>{{desc}}</span>
+    </li>
+    {{/each}}
+  </ul>
+  {{#if extras.length}}<p class="hds-pie">Daño extra ya sumado: {{#each extras}}{{label}} +{{d}}D{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+</div>

@@ -1,0 +1,24 @@
+{
+  "_id": "7lXjw1TpN2sjXnbf",
+  "_key": "!items!7lXjw1TpN2sjXnbf",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-mochila.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Menaje de campaña",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Cantimplora, marmita y cubiertos.</p>"
+  }
+}

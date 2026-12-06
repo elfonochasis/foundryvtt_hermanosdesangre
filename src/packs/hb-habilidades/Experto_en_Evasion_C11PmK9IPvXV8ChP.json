@@ -1,0 +1,27 @@
+{
+  "_id": "C11PmK9IPvXV8ChP",
+  "_key": "!items!C11PmK9IPvXV8ChP",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-carrera.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Experto en Evasión",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Agente Encubierto",
+    "ambientacion": "hardboiled",
+    "clave": "expertoEvasion",
+    "resumen": "Huyendo en una persecución a pie, −2 a la Dificultad (con parkour, solo para ti).",
+    "situacionales": [],
+    "descripcion": "<p>Huyendo en una persecución a pie, −2 a la Dificultad (con parkour, solo para ti).</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "L8mAwS2Yon9rXjMP",
+  "_key": "!actors!L8mAwS2Yon9rXjMP",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Helicóptero civil",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg"
+    }
+  },
+  "name": "Helicóptero civil",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 2,
+    "est": 6,
+    "tri": 1,
+    "pas": 6,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 14
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

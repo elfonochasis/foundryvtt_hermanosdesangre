@@ -1,0 +1,24 @@
+{
+  "_id": "be4q11OUImFuCEXb",
+  "_key": "!items!be4q11OUImFuCEXb",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-radio.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Transceptor portátil",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Unos 300 km de alcance, varios canales.</p>"
+  }
+}

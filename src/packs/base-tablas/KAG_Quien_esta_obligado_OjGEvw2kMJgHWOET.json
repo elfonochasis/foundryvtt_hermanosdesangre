@@ -1,0 +1,149 @@
+{
+  "_id": "OjGEvw2kMJgHWOET",
+  "_key": "!tables!OjGEvw2kMJgHWOET",
+  "name": "KAG · ¿Quién está obligado?",
+  "img": "systems/hermanos-de-sangre/icons/ui/contactos.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "Q2L3dP62LPP17CR6",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.Q2L3dP62LPP17CR6",
+      "type": "text",
+      "text": "Le debes una muy gorda.",
+      "name": "Le debes una muy gorda.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "GTHg3PwYrCRaybqo",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.GTHg3PwYrCRaybqo",
+      "type": "text",
+      "text": "Le debes una.",
+      "name": "Le debes una.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "kosHlDLCCKwDuFVw",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.kosHlDLCCKwDuFVw",
+      "type": "text",
+      "text": "Estáis en paz.",
+      "name": "Estáis en paz.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "1SkvhpgFjM6JQhc6",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.1SkvhpgFjM6JQhc6",
+      "type": "text",
+      "text": "Te debe una.",
+      "name": "Te debe una.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "12BYj30Hp32ojBcR",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.12BYj30Hp32ojBcR",
+      "type": "text",
+      "text": "Te debe una muy gorda.",
+      "name": "Te debe una muy gorda.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "pAhXLsT9Az6d7NZi",
+      "_key": "!tables.results!OjGEvw2kMJgHWOET.pAhXLsT9Az6d7NZi",
+      "type": "text",
+      "text": "¿Quién lleva la cuenta?",
+      "name": "¿Quién lleva la cuenta?",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

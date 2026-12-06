@@ -1,0 +1,56 @@
+{
+  "_id": "ibUyXhRo2gNKmpUk",
+  "_key": "!items!ibUyXhRo2gNKmpUk",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-arco.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Arco de poleas",
+  "type": "arma",
+  "system": {
+    "tipo": "tiro",
+    "dano": 3,
+    "efectos": [
+      "hemorragia"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 1,
+      "max": 1,
+      "tipo": "I"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

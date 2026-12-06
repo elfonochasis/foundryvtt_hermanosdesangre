@@ -1,0 +1,27 @@
+{
+  "_id": "RgehajHQWFToLVXR",
+  "_key": "!items!RgehajHQWFToLVXR",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-contacto.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Contactos en el Infierno",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Kuromaku (くろまく)",
+    "ambientacion": "yakuza",
+    "clave": "kag2",
+    "resumen": "Tu KAG sube en 2.",
+    "situacionales": [],
+    "descripcion": "<p>Tu KAG sube en 2.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

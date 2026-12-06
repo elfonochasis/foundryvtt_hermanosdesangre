@@ -1,0 +1,27 @@
+{
+  "_id": "7Yghi6IKLg1QMBsL",
+  "_key": "!items!7Yghi6IKLg1QMBsL",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-pistola.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Pistolero",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Yojimbo (ようじんぼう)",
+    "ambientacion": "yakuza",
+    "clave": "pistolero",
+    "resumen": "Con pistolas y revólveres: +1 a la tirada y +1D de daño.",
+    "situacionales": [],
+    "descripcion": "<p>Con pistolas y revólveres: +1 a la tirada y +1D de daño.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

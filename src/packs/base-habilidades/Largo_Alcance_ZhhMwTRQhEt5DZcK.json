@@ -1,0 +1,27 @@
+{
+  "_id": "ZhhMwTRQhEt5DZcK",
+  "_key": "!items!ZhhMwTRQhEt5DZcK",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Largo Alcance",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Tirador",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Apuntando, dobla la distancia máxima del último rango de alcance de tu arma de fuego.",
+    "situacionales": [],
+    "descripcion": "<p>Apuntando, dobla la distancia máxima del último rango de alcance de tu arma de fuego.</p>"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_id": "Hy5OXBAQloxGwOaE",
+  "_key": "!items!Hy5OXBAQloxGwOaE",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-volante.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Conductor experto",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Gángster",
+    "ambientacion": "hardboiled",
+    "clave": "conductorExperto",
+    "resumen": "Pilotando, la Velocidad del vehículo cuenta 1 punto más.",
+    "situacionales": [],
+    "descripcion": "<p>Pilotando, la Velocidad del vehículo cuenta 1 punto más.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

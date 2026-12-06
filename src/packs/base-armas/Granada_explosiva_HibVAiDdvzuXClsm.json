@@ -1,0 +1,57 @@
+{
+  "_id": "HibVAiDdvzuXClsm",
+  "_key": "!items!HibVAiDdvzuXClsm",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-granada.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Granada explosiva",
+  "type": "arma",
+  "system": {
+    "tipo": "granada",
+    "dano": 5,
+    "efectos": [
+      "destrozar",
+      "hemorragia"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 0,
+      "max": 0,
+      "tipo": "C"
+    },
+    "explosivo": true,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 2,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

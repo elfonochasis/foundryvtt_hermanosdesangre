@@ -1,0 +1,27 @@
+{
+  "_id": "0ijk1mQgldCMwa0V",
+  "_key": "!items!0ijk1mQgldCMwa0V",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-carrera.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Parkour Extremo",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Pandillero",
+    "ambientacion": "hardboiled",
+    "clave": "parkourExtremo",
+    "resumen": "En persecuciones a pie, −1 a la Dificultad de cualquier acción (con parkour, solo para ti).",
+    "situacionales": [],
+    "descripcion": "<p>En persecuciones a pie, −1 a la Dificultad de cualquier acción (con parkour, solo para ti).</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

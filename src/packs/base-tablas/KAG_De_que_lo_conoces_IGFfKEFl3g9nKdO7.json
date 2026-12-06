@@ -1,0 +1,149 @@
+{
+  "_id": "IGFfKEFl3g9nKdO7",
+  "_key": "!tables!IGFfKEFl3g9nKdO7",
+  "name": "KAG · ¿De qué lo conoces?",
+  "img": "systems/hermanos-de-sangre/icons/ui/contactos.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "MZqjc3BogckQkCay",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.MZqjc3BogckQkCay",
+      "type": "text",
+      "text": "Os criasteis juntos.",
+      "name": "Os criasteis juntos.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "Q7UNwpEDQWzfVRmm",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.Q7UNwpEDQWzfVRmm",
+      "type": "text",
+      "text": "Estudiasteis juntos.",
+      "name": "Estudiasteis juntos.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "uHMTaevAn1eg2HI8",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.uHMTaevAn1eg2HI8",
+      "type": "text",
+      "text": "Habéis trabajado juntos.",
+      "name": "Habéis trabajado juntos.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "mq66xWjHGLv2q3Xf",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.mq66xWjHGLv2q3Xf",
+      "type": "text",
+      "text": "Tuvisteis una relación personal.",
+      "name": "Tuvisteis una relación personal.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "DxHsGagaXZxFjNBL",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.DxHsGagaXZxFjNBL",
+      "type": "text",
+      "text": "Es amigo de un amigo.",
+      "name": "Es amigo de un amigo.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "wKZ19nAmK84gLVp7",
+      "_key": "!tables.results!IGFfKEFl3g9nKdO7.wKZ19nAmK84gLVp7",
+      "type": "text",
+      "text": "Sale con una de tus exparejas.",
+      "name": "Sale con una de tus exparejas.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

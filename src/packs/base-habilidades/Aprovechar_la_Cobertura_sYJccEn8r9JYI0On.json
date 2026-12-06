@@ -1,0 +1,27 @@
+{
+  "_id": "sYJccEn8r9JYI0On",
+  "_key": "!items!sYJccEn8r9JYI0On",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-cobertura.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Aprovechar la Cobertura",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Reconocimiento",
+    "ambientacion": "base",
+    "clave": "aprovecharCobertura",
+    "resumen": "A cubierto, los modificadores para atacarte o detectarte suben 2 puntos.",
+    "situacionales": [],
+    "descripcion": "<p>A cubierto, los modificadores para atacarte o detectarte suben 2 puntos.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

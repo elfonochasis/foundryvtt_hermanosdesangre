@@ -1,0 +1,36 @@
+{
+  "_id": "E9H5vQmypgu1tPSb",
+  "_key": "!items!E9H5vQmypgu1tPSb",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-artista-marcial.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Artista Marcial",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "esforzarse",
+      "luchar",
+      "moverse"
+    ],
+    "habilidades": [
+      "Parkour Extremo",
+      "Artes Marciales",
+      "Duro",
+      "Matar en Silencio",
+      "Aprovechar la Cobertura"
+    ],
+    "lema": "Cuerpo y mente, una sola arma.",
+    "descripcion": "<p>Toda una vida dedicada a perfeccionarse a través de las artes marciales.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

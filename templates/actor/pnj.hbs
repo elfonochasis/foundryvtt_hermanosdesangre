@@ -1,0 +1,126 @@
+<div class="hds-drop hds-marco hds-dossier">
+  <header class="hds-cabecera">
+    <figure class="hds-retrato" data-action="imagen" data-tooltip="Cambiar retrato">
+      <img src="{{actor.img}}" alt="{{actor.name}}">
+      <figcaption class="hds-placa">{{#each categorias}}{{#if sel}}{{label}}{{/if}}{{/each}}</figcaption>
+    </figure>
+    <div class="hds-identidad">
+      <p class="hds-sobretitulo"><span class="hds-cinta">{{textos.pnj}}</span>{{#if rango}} <span>{{rango}} · {{system.puntosCapacidad}} puntos</span>{{/if}}</p>
+      <input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" {{#unless editable}}disabled{{/unless}}>
+      <div class="hds-id-campos">
+        <label><span>Motivación</span><input type="text" name="system.motivacion" value="{{system.motivacion}}" placeholder="—"></label>
+        {{#if principal}}
+        <label><span>Entrenamiento</span><input type="text" name="system.entrenamiento" value="{{system.entrenamiento}}" placeholder="—"></label>
+        {{/if}}
+      </div>
+    </div>
+    <div class="hds-marcadores">
+      {{#unless principal}}
+      <label class="hds-marcador m-nivel" data-tooltip="El Nivel es el valor de cualquier Capacidad sin especialidad">
+        <span>Nivel</span><input type="number" name="system.nivel" value="{{system.nivel}}" min="0" max="6">
+      </label>
+      {{/unless}}
+      <a class="hds-marcador m-reaccion" data-action="iniciativa" data-tooltip="{{#if principal}}Detectar + Disparar + Luchar{{else}}Nivel ×3{{/if}}. Clic: tirar iniciativa">
+        <span>Reacción</span><b>{{system.reaccion}}</b>
+      </a>
+      <div class="hds-marcador m-blindaje"><span>Blindaje</span><b>{{system.blindaje}}</b></div>
+    </div>
+    <div class="hds-sello" aria-hidden="true">{{amb.sello}}</div>
+  </header>
+
+  <div class="hds-cuerpo">
+    {{> hds-nav}}
+    <div class="hds-paneles">
+      <section class="hds-tab {{tab.ficha}}" data-group="primary" data-tab="ficha">
+        <div class="hds-categorias" role="radiogroup" aria-label="Categoría">
+          {{#each categorias}}
+          <a class="hds-categoria {{#if sel}}sel{{/if}}" data-action="categoria" data-cat="{{k}}" data-tooltip="{{desc}}">{{label}}</a>
+          {{/each}}
+        </div>
+        <div class="hds-ficha-rejilla">
+          <div class="hds-bloque hds-capacidades">
+            <h2 class="hds-titulo"><span>{{#if principal}}Capacidades{{else}}Especialidades{{/if}}</span></h2>
+            {{#unless principal}}<p class="hds-pie">Vacío = usa el Nivel ({{system.nivel}}). Rellena solo sus especialidades.</p>{{/unless}}
+            <ol class="hds-caps">
+              {{#each capacidades}}
+              <li class="hds-cap v{{valor}} {{#if propia}}especialidad{{/if}}">
+                <a class="hds-cap-nombre" data-action="tirar" data-cap="{{k}}" data-drag-cap="{{k}}" data-tooltip="RlS ({{label}}) · Mayús: sin diálogo">
+                  <span class="hds-kanji" aria-hidden="true">{{kanji}}</span><span class="hds-cap-label">{{label}}</span>
+                </a>
+                <span class="hds-cap-pips" aria-hidden="true">{{#each pips}}<i class="{{#if this}}on{{/if}}"></i>{{/each}}</span>
+                <input class="hds-cap-valor" type="number" name="system.capacidades.{{k}}.value" value="{{hdsVal fuente}}" placeholder="{{#unless @root.principal}}{{@root.system.nivel}}{{else}}0{{/unless}}" min="0" max="6" aria-label="{{label}}">
+              </li>
+              {{/each}}
+            </ol>
+          </div>
+          <div class="hds-columna">
+            <div class="hds-bloque">
+              <h2 class="hds-titulo"><span>{{textos.monitor}}</span><small class="hds-estado-txt e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</small></h2>
+              {{> hds-monitor casillas=monitor ruta="salud" titulo="Monitor de estado"}}
+              {{> hds-estados}}
+              {{#if (hdsEq system.categoria "figurante")}}<p class="hds-pie">Figurante: cae con el primer daño que reciba.</p>{{/if}}
+            </div>
+            {{#if principal}}
+            <div class="hds-bloque">
+              <h2 class="hds-titulo"><span>Rasgos</span></h2>
+              <div class="hds-rasgos">
+                <label><span>Virtud</span><input type="text" name="system.virtud" value="{{system.virtud}}"></label>
+                <label><span>Defecto</span><input type="text" name="system.defecto" value="{{system.defecto}}"></label>
+              </div>
+            </div>
+            {{/if}}
+            <div class="hds-bloque">
+              <h2 class="hds-titulo"><span>Armas</span></h2>
+              <ol class="hds-armas-mini">
+                {{#each armas}}
+                <li data-item-id="{{id}}"><a data-action="usar"><img src="{{img}}" alt=""> {{name}}</a><span>{{dano}} · {{ae}}{{#if municion}} · {{municion.valor}}/{{municion.max}}{{/if}}</span></li>
+                {{else}}<li class="hds-vacio">Desarmado.</li>{{/each}}
+              </ol>
+            </div>
+            <label class="hds-campo"><span>Blindaje natural / fijo</span><input type="number" name="system.blindajeNatural" value="{{system.blindajeNatural}}" min="0"></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="hds-tab {{tab.arsenal}}" data-group="primary" data-tab="arsenal">
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Armas</span>{{#if editable}}<a class="hds-titulo-accion" data-action="crear" data-type="arma" data-nombre="Nueva arma"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+          {{> hds-armas}}
+        </div>
+        <div class="hds-dos-col">
+          <div class="hds-bloque">
+            <h2 class="hds-titulo"><span>Blindaje y equipo</span></h2>
+            {{> hds-lista items=blindajes vacio="Sin blindaje."}}
+            {{> hds-lista items=equipo vacio="Sin equipo."}}
+          </div>
+          <div class="hds-bloque">
+            <h2 class="hds-titulo"><span>Habilidades especiales</span></h2>
+            <ol class="hds-habilidades">
+              {{#each habilidades}}
+              <li class="hds-habilidad" data-item-id="{{id}}"><img src="{{img}}" alt=""><div><a data-action="mostrar" class="hds-hab-nombre">{{name}}</a><p>{{system.resumen}}</p></div>
+                {{#if @root.editable}}<span class="hds-controles"><a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></span>{{/if}}</li>
+              {{else}}<li class="hds-vacio">Arrastra de una a tres Habilidades.</li>{{/each}}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="hds-tab {{tab.notas}}" data-group="primary" data-tab="notas">
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Descripción</span></h2>
+          <prose-mirror name="system.descripcion" value="{{system.descripcion}}" toggled data-document-uuid="{{actor.uuid}}">{{{descripcion}}}</prose-mirror>
+        </div>
+        {{#if gm}}
+        <div class="hds-bloque hds-confidencial">
+          <h2 class="hds-titulo"><span>Confidencial para el DJ</span></h2>
+          <prose-mirror name="system.confidencial" value="{{system.confidencial}}" toggled data-document-uuid="{{actor.uuid}}">{{{confidencial}}}</prose-mirror>
+        </div>
+        {{/if}}
+        <label class="hds-campo"><span>Ambientación de la hoja</span>
+          <select name="system.ambientacion">{{#each ambientaciones}}<option value="{{k}}" {{hdsSel k @root.source.ambientacion}}>{{label}}</option>{{/each}}</select>
+        </label>
+        <label class="hds-check"><input type="checkbox" name="system.animal" {{hdsCheck system.animal}}> Animal (K9, perro guardián…)</label>
+      </section>
+    </div>
+  </div>
+</div>

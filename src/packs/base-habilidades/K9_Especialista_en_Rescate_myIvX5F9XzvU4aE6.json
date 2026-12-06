@@ -1,0 +1,40 @@
+{
+  "_id": "myIvX5F9XzvU4aE6",
+  "_key": "!items!myIvX5F9XzvU4aE6",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-perro.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "K9: Especialista en Rescate",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Instructor K9",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "El K9 rastrea personas y pasa por sitios estrechos con −2 a la Dificultad.",
+    "situacionales": [
+      {
+        "capacidades": "detectar",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "el K9 rastrea a una persona"
+      },
+      {
+        "capacidades": "moverse",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "el K9 cruza espacios estrechos"
+      }
+    ],
+    "descripcion": "<p>El K9 rastrea personas y pasa por sitios estrechos con −2 a la Dificultad.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

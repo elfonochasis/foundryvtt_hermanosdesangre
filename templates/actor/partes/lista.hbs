@@ -1,0 +1,24 @@
+<ol class="hds-lista">
+  {{#each items}}
+  <li class="hds-fila-item" data-item-id="{{id}}" data-drag-item="{{id}}">
+    <img src="{{img}}" alt="">
+    <a class="hds-fila-nombre" data-action="mostrar" data-tooltip="Mostrar en el chat">{{name}}</a>
+    <span class="hds-fila-info">
+      {{#if (hdsEq type "blindaje")}}Blindaje <b>{{system.valor}}</b>{{/if}}
+      {{#if (hdsEq type "patogeno")}}Virulencia <b>{{system.virulencia}}</b> · {{system.transmisor}}{{/if}}
+      {{#if (hdsEq type "equipo")}}{{#if (hdsGt system.cantidad 1)}}×{{system.cantidad}}{{/if}}{{/if}}
+    </span>
+    {{#if @root.editable}}
+    <span class="hds-controles">
+      {{#if (hdsEq type "blindaje")}}<a data-action="equipar" data-tooltip="{{#if system.equipado}}Quitárselo{{else}}Ponérselo{{/if}}"><i class="fa-solid {{#if system.equipado}}fa-shield-halved{{else}}fa-shirt{{/if}}"></i></a>{{/if}}
+      {{#if (hdsEq type "patogeno")}}<a data-action="usar" data-tooltip="Exposición (objetivo o seleccionados)"><i class="fa-solid fa-biohazard"></i></a>{{/if}}
+      {{#if (hdsEq type "equipo")}}<a data-action="contador" data-item-id="{{id}}" data-ruta="system.cantidad" data-delta="-1" data-tooltip="Gastar uno"><i class="fa-solid fa-minus"></i></a><a data-action="contador" data-item-id="{{id}}" data-ruta="system.cantidad" data-delta="1" data-tooltip="Añadir uno"><i class="fa-solid fa-plus"></i></a>{{/if}}
+      <a data-action="editar" data-tooltip="Editar"><i class="fa-solid fa-pen"></i></a>
+      <a data-action="borrar" data-tooltip="Eliminar"><i class="fa-solid fa-trash"></i></a>
+    </span>
+    {{/if}}
+  </li>
+  {{else}}
+  <li class="hds-vacio">{{vacio}}</li>
+  {{/each}}
+</ol>

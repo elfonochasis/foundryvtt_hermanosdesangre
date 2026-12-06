@@ -1,0 +1,27 @@
+{
+  "_id": "kY8XARyyGBewHry7",
+  "_key": "!items!kY8XARyyGBewHry7",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-botiquin.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Sanitario Experto",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "sanitarioExperto",
+    "resumen": "Primeros auxilios con éxito: dos niveles, un nivel y un estado, o dos estados.",
+    "situacionales": [],
+    "descripcion": "<p>Primeros auxilios con éxito: dos niveles, un nivel y un estado, o dos estados.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

@@ -1,0 +1,7 @@
+<nav class="hds-nav" aria-label="Secciones de la hoja">
+  {{#each pestanas}}
+  <a class="hds-nav-item {{#if activa}}active{{/if}}" data-action="pestana" data-group="primary" data-tab="{{id}}" data-tooltip="{{label}}" aria-label="{{label}}">
+    <i class="hds-icono" style="--icono:url('{{icono}}')"></i><span>{{label}}</span>
+  </a>
+  {{/each}}
+</nav>

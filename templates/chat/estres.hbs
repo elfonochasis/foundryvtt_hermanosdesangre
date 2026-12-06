@@ -1,0 +1,14 @@
+<div class="hds-card hds-estres-card tema-{{tema}}">
+  <header class="hds-card-cabecera">
+    <div><p class="hds-card-cap">Situación estresante · Esforzarse {{sit.dif}} · Estrés {{sit.estres}}</p><h3>{{sit.label}}</h3></div>
+  </header>
+  <ul class="hds-lista-tiradas">
+    {{#each actores}}
+    <li class="{{#if res}}{{#if res.ok}}ok{{else}}ko{{/if}}{{/if}}">
+      <img src="{{img}}" alt=""><span>{{nombre}}</span>
+      {{#if res}}<b>{{res.txt}}</b>{{else}}<button type="button" data-accion="estres" data-uuid="{{uuid}}"><i class="fa-solid fa-dice-d6"></i> Resistir</button>{{/if}}
+    </li>
+    {{/each}}
+  </ul>
+  <p class="hds-card-pie">Si falla, recibe el Estrés (los dados funcionan como los de Daño). Frío como el acero: 1 Drama cancela 1 punto.</p>
+</div>

@@ -1,0 +1,24 @@
+{
+  "_id": "IIX7euN72OL7N6Mj",
+  "_key": "!items!IIX7euN72OL7N6Mj",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-botiquin.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Botiquín de campaña",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Material para emergencias e intervenciones sencillas.</p>"
+  }
+}

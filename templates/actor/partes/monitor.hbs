@@ -1,0 +1,10 @@
+<div class="hds-monitor-etiquetas" aria-hidden="true">
+  {{#each casillas}}{{#if primeraEstado}}<span class="c-{{id}}" style="grid-column: span {{span}}">{{corto}}{{#if dif}} <small>+{{dif}}</small>{{/if}}{{#if pen}} <small>−{{pen}}</small>{{/if}}</span>{{/if}}{{/each}}
+</div>
+<div class="hds-monitor hds-monitor-{{ruta}}" role="group" aria-label="{{titulo}}">
+  {{#each casillas}}
+  <button type="button" class="hds-casilla c-{{id}} {{#if marcada}}marcada{{/if}} {{#if primeraEstado}}inicio{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="{{ruta}}" data-tooltip="{{label}}{{#if dif}} · +{{dif}} a la Dificultad{{/if}}{{#if pen}} · −{{pen}} a la tirada{{/if}}" aria-label="{{label}}" {{#unless @root.editable}}disabled{{/unless}}>
+    <span class="hds-tacha" aria-hidden="true"></span>
+  </button>
+  {{/each}}
+</div>

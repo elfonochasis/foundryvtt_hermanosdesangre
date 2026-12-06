@@ -1,0 +1,26 @@
+{
+  "_id": "H8GMGJUotQippm8K",
+  "_key": "!items!H8GMGJUotQippm8K",
+  "img": "systems/hermanos-de-sangre/icons/items/patologia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Amnesia / Delirios",
+  "type": "patologia",
+  "system": {
+    "grado": "leve",
+    "episodio": false,
+    "finEpisodio": "",
+    "origen": "",
+    "descripcion": "<p>El suceso se borra o se sustituye por otra versión, pero vuelve en pesadillas y flashbacks.</p><p><i>Los síntomas son narrativos: interprétalos con cuidado y acuerdo de la mesa.</i></p>"
+  }
+}

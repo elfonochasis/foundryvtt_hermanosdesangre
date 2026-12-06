@@ -1,0 +1,171 @@
+{
+  "_id": "GEbPlLZlJcvn1kbn",
+  "_key": "!actors!GEbPlLZlJcvn1kbn",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-caza.svg",
+  "items": [
+    {
+      "_id": "CqGeGN0m9m2uYobs",
+      "_key": "!actors.items!GEbPlLZlJcvn1kbn.CqGeGN0m9m2uYobs",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Cañón automático",
+      "type": "arma",
+      "system": {
+        "tipo": "vehiculo",
+        "dano": 10,
+        "efectos": [
+          "destrozar",
+          "hemorragia"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 1000,
+          "max": 1000,
+          "tipo": "I"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": ""
+      }
+    },
+    {
+      "_id": "gdDDjf185YNs38TC",
+      "_key": "!actors.items!GEbPlLZlJcvn1kbn.gdDDjf185YNs38TC",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-misil.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Misil",
+      "type": "arma",
+      "system": {
+        "tipo": "vehiculo",
+        "dano": 10,
+        "efectos": [
+          "destrozar",
+          "puntoVital"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 1,
+          "max": 1,
+          "tipo": "I"
+        },
+        "explosivo": true,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>Guiado: requiere Fijar blanco.</p>"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Caza de 4.ª generación",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-caza.svg"
+    }
+  },
+  "name": "Caza de 4.ª generación",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 4,
+    "est": 7,
+    "tri": 2,
+    "pas": 0,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 15
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Cañón automático y hasta 4 misiles.",
+    "notas": ""
+  }
+}

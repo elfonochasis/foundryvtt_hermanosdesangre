@@ -1,0 +1,90 @@
+{
+  "_id": "JdjCt7xE93DUO5rY",
+  "_key": "!journal!JdjCt7xE93DUO5rY",
+  "name": "Hard Boiled · Cine de acción de Hong Kong",
+  "pages": [
+    {
+      "_id": "eNaFUK6GiaJkM5fL",
+      "_key": "!journal.pages!JdjCt7xE93DUO5rY.eNaFUK6GiaJkM5fL",
+      "name": "El género",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Tiroteos coreografiados como un ballet (gun fu), peleas acrobáticas que usan todo el escenario, tríadas con ejércitos de matones sin cara y héroes con códigos de honor que acaban en un baño de sangre por amistad o redención.</p><ul><li>La ciudad es el telón de fondo: callejones con neón, almacenes, clubes, áticos de lujo, puestos callejeros.</li><li>Las armas pesadas escasean al principio; la escalada llega con la historia.</li><li>Nadie está a salvo cuando silban las balas.</li><li>Los héroes también mueren: una muerte heroica puede cerrar la historia.</li></ul>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "ZLwyxxLwv5mXg6nW",
+      "_key": "!journal.pages!JdjCt7xE93DUO5rY.ZLwyxxLwv5mXg6nW",
+      "name": "Reglas activas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Con la ambientación Hard Boiled se activan por defecto todas las reglas del cine de Hong Kong; puedes cambiar cada una en los ajustes.</p><table><thead><tr><th>Regla</th><th>Efecto</th></tr></thead><tbody><tr><td>John Woo</td><td>Disparos SA hasta tu Disparar; +1 a la Dificultad tras el primero</td></tr><tr><td>Jackie Chan</td><td>Ataques CaC hasta la mitad de Luchar (arriba); +1 tras el primero</td></tr><tr><td>Chow Yun Fat</td><td>Dos armas cortas: una tirada, +2D al daño mayor</td></tr><tr><td>Johnny Wong</td><td>Imita la corredera: +1D al siguiente disparo de escopeta</td></tr><tr><td>Tsui Hark</td><td>1 Drama cancela todo el daño menos 1, que el Blindaje no para</td></tr><tr><td>Ringo Lam</td><td>Recarga fuera de cámara; el DJ paga 1 Drama para dejarte sin balas (o +2 si estás a tope)</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "nCV9S2EVXLFTYJlK",
+      "_key": "!journal.pages!JdjCt7xE93DUO5rY.nCV9S2EVXLFTYJlK",
+      "name": "Filmografía",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Hard Boiled · The Killer · A Better Tomorrow I y II (John Woo)</li><li>A Better Tomorrow III (Tsui Hark)</li><li>Ciudad en llamas · Prisión en llamas · Full Contact (Ringo Lam)</li><li>Cara a cara · Amenaza final II (John Woo)</li><li>Asesinos de reemplazo (Antoine Fuqua)</li><li>John Wick I-III (Chad Stahelski)</li></ul>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_id": "cNzbgPwSG9l4NG5f",
+  "_key": "!items!cNzbgPwSG9l4NG5f",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-silenciador.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Silenciador / supresor",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Detectar el disparo tiene +3 a la Dificultad. Los supresores se recalientan con tres asaltos de fuego automático por minuto.</p>"
+  }
+}

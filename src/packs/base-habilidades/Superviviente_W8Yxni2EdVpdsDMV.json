@@ -1,0 +1,27 @@
+{
+  "_id": "W8Yxni2EdVpdsDMV",
+  "_key": "!items!W8Yxni2EdVpdsDMV",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-supervivencia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Superviviente",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Reconocimiento",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Aguantas el doble de tiempo sin comida ni bebida antes de sufrir daño.",
+    "situacionales": [],
+    "descripcion": "<p>Aguantas el doble de tiempo sin comida ni bebida antes de sufrir daño.</p>"
+  }
+}

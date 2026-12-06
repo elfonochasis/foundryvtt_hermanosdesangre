@@ -1,0 +1,56 @@
+{
+  "_id": "O4424OjtZbC21VDL",
+  "_key": "!actors!O4424OjtZbC21VDL",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Avión de pasajeros",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg"
+    }
+  },
+  "name": "Avión de pasajeros",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 2,
+    "est": 9,
+    "tri": 3,
+    "pas": 242,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 17
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

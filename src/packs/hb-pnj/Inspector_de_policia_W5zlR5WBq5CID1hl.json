@@ -1,0 +1,145 @@
+{
+  "_id": "W5zlR5WBq5CID1hl",
+  "_key": "!actors!W5zlR5WBq5CID1hl",
+  "img": "systems/hermanos-de-sangre/icons/actores/policia.svg",
+  "items": [
+    {
+      "_id": "xQyj9s9QudNQWGJp",
+      "_key": "!actors.items!W5zlR5WBq5CID1hl.xQyj9s9QudNQWGJp",
+      "img": "systems/hermanos-de-sangre/icons/items/arma-revolver.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      },
+      "name": "Revólver (alto calibre)",
+      "type": "arma",
+      "system": {
+        "tipo": "corta",
+        "dano": 4,
+        "efectos": [
+          "hemorragia"
+        ],
+        "modos": {
+          "sa": true,
+          "r3": false,
+          "fa": false
+        },
+        "cap": {
+          "valor": 6,
+          "max": 6,
+          "tipo": "I"
+        },
+        "explosivo": false,
+        "porKg": false,
+        "kg": 1,
+        "aturdeAuto": false,
+        "etiquetas": "",
+        "alcance": "",
+        "cantidad": 1,
+        "equipada": true,
+        "cargaTeatral": false,
+        "accesorios": {
+          "mira": 0,
+          "holografica": false,
+          "laser": false,
+          "nocturna": false,
+          "silenciador": false,
+          "agarre": false,
+          "linterna": false,
+          "lanzagranadas": false
+        },
+        "descripcion": "<p>.357, .44, .45</p>"
+      }
+    }
+  ],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Inspector de policía",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/policia.svg"
+    }
+  },
+  "name": "Inspector de policía",
+  "type": "pnj",
+  "system": {
+    "ambientacion": "",
+    "categoria": "secundario",
+    "nivel": 2,
+    "capacidades": {
+      "acechar": {
+        "value": null
+      },
+      "conocer": {
+        "value": null
+      },
+      "construir": {
+        "value": null
+      },
+      "detectar": {
+        "value": 3
+      },
+      "disparar": {
+        "value": 3
+      },
+      "esforzarse": {
+        "value": null
+      },
+      "hackear": {
+        "value": null
+      },
+      "luchar": {
+        "value": null
+      },
+      "moverse": {
+        "value": null
+      },
+      "operar": {
+        "value": null
+      },
+      "persuadir": {
+        "value": 3
+      },
+      "tratar": {
+        "value": null
+      }
+    },
+    "salud": {
+      "value": 8
+    },
+    "blindajeNatural": 0,
+    "motivacion": "Sentido de la justicia.",
+    "virtud": "",
+    "defecto": "",
+    "entrenamiento": "",
+    "descripcion": "<p>Lleva años detrás de la misma tríada y ya no distingue la línea.</p>",
+    "confidencial": "",
+    "apuntar": 0,
+    "impulso": 0,
+    "furia": false,
+    "animal": false
+  }
+}

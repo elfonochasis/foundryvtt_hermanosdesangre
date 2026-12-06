@@ -1,0 +1,548 @@
+{
+  "_id": "IcfEZzSFFOdDlhHv",
+  "_key": "!tables!IcfEZzSFFOdDlhHv",
+  "name": "Nombres japoneses (masculinos)",
+  "img": "systems/hermanos-de-sangre/icons/ui/historia.svg",
+  "description": "",
+  "formula": "1d25",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "ATG4aGmEbR2LBJKZ",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.ATG4aGmEbR2LBJKZ",
+      "type": "text",
+      "text": "Akira",
+      "name": "Akira",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "7wDaVXXfeQ5nwNAt",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.7wDaVXXfeQ5nwNAt",
+      "type": "text",
+      "text": "Hayato",
+      "name": "Hayato",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "WPWf2qJhKLI6KoEl",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.WPWf2qJhKLI6KoEl",
+      "type": "text",
+      "text": "Hiroki",
+      "name": "Hiroki",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "2V43dnWVYRr3e8gy",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.2V43dnWVYRr3e8gy",
+      "type": "text",
+      "text": "Hotaru",
+      "name": "Hotaru",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "fMJu2RLk6I2IUjff",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.fMJu2RLk6I2IUjff",
+      "type": "text",
+      "text": "Kaito",
+      "name": "Kaito",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "6ACApu0debHl657T",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.6ACApu0debHl657T",
+      "type": "text",
+      "text": "Kazuo",
+      "name": "Kazuo",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "vXGHZzKD9G0a5yp4",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.vXGHZzKD9G0a5yp4",
+      "type": "text",
+      "text": "Kazuma",
+      "name": "Kazuma",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "X5p10xtd1W7unmKV",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.X5p10xtd1W7unmKV",
+      "type": "text",
+      "text": "Ken",
+      "name": "Ken",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "UJsWNZF69ZrnMf6w",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.UJsWNZF69ZrnMf6w",
+      "type": "text",
+      "text": "Kenji",
+      "name": "Kenji",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "nT5DfaJ0VQLNr5Tn",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.nT5DfaJ0VQLNr5Tn",
+      "type": "text",
+      "text": "Kentaro",
+      "name": "Kentaro",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "dBB9cvOtqzzuE1il",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.dBB9cvOtqzzuE1il",
+      "type": "text",
+      "text": "Ren",
+      "name": "Ren",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "1b0uDSIpf5rtEMuu",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.1b0uDSIpf5rtEMuu",
+      "type": "text",
+      "text": "Rin",
+      "name": "Rin",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "12oxmeyd0MlYc3RO",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.12oxmeyd0MlYc3RO",
+      "type": "text",
+      "text": "Rintaro",
+      "name": "Rintaro",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "oOTuKZkqt5Kkdaqi",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.oOTuKZkqt5Kkdaqi",
+      "type": "text",
+      "text": "Ryu",
+      "name": "Ryu",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "N9woeXXx8LAckSLd",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.N9woeXXx8LAckSLd",
+      "type": "text",
+      "text": "Ryunosuke",
+      "name": "Ryunosuke",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "nIyC07aTpnwnCGdN",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.nIyC07aTpnwnCGdN",
+      "type": "text",
+      "text": "Sasuke",
+      "name": "Sasuke",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "Ljfx2jjn3WuoP6rW",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.Ljfx2jjn3WuoP6rW",
+      "type": "text",
+      "text": "Shin",
+      "name": "Shin",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "oh4BuePqDD7tkt37",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.oh4BuePqDD7tkt37",
+      "type": "text",
+      "text": "Shun",
+      "name": "Shun",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "QXnLAwhXKx3GW8zZ",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.QXnLAwhXKx3GW8zZ",
+      "type": "text",
+      "text": "Tadashi",
+      "name": "Tadashi",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "Wa5qN8r1Ovcjm2l6",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.Wa5qN8r1Ovcjm2l6",
+      "type": "text",
+      "text": "Taiga",
+      "name": "Taiga",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "xtDvuzE9mLE8rcC2",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.xtDvuzE9mLE8rcC2",
+      "type": "text",
+      "text": "Takeshi",
+      "name": "Takeshi",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "NilLOKscfEJyKS3Y",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.NilLOKscfEJyKS3Y",
+      "type": "text",
+      "text": "Takumi",
+      "name": "Takumi",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "8wDXNrS9chJ08S2h",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.8wDXNrS9chJ08S2h",
+      "type": "text",
+      "text": "Tsubasa",
+      "name": "Tsubasa",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "ShkEE5GxTYzBJdJ8",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.ShkEE5GxTYzBJdJ8",
+      "type": "text",
+      "text": "Yamato",
+      "name": "Yamato",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "JIGA5axhOEJt8L1R",
+      "_key": "!tables.results!IcfEZzSFFOdDlhHv.JIGA5axhOEJt8L1R",
+      "type": "text",
+      "text": "Yuri",
+      "name": "Yuri",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

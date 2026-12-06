@@ -1,0 +1,27 @@
+{
+  "_id": "1LeXIlXuhzu5BJMC",
+  "_key": "!items!1LeXIlXuhzu5BJMC",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-perro.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "K9: Vínculo",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Instructor K9",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Entrenamiento extra: puedes gastar tus puntos de Drama en tu K9.",
+    "situacionales": [],
+    "descripcion": "<p>Entrenamiento extra: puedes gastar tus puntos de Drama en tu K9.</p>"
+  }
+}

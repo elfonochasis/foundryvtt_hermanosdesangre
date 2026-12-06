@@ -1,0 +1,27 @@
+{
+  "_id": "EZhStuwz8ecfWR8T",
+  "_key": "!items!EZhStuwz8ecfWR8T",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-escudo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "En la línea de fuego",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Yojimbo (ようじんぼう)",
+    "ambientacion": "yakuza",
+    "clave": "enLaLineaDeFuego",
+    "resumen": "Por 1 Drama te interpones en un ataque contra un aliado cercano y recibes 1 punto menos.",
+    "situacionales": [],
+    "descripcion": "<p>Por 1 Drama te interpones en un ataque contra un aliado cercano y recibes 1 punto menos.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

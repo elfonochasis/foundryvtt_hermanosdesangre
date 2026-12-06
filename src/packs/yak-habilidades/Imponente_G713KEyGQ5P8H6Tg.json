@@ -1,0 +1,34 @@
+{
+  "_id": "G713KEyGQ5P8H6Tg",
+  "_key": "!items!G713KEyGQ5P8H6Tg",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-furia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Imponente",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Ijime (いじめ)",
+    "ambientacion": "yakuza",
+    "clave": "",
+    "resumen": "+2 a Persuadir cuando intimidas con tu físico.",
+    "situacionales": [
+      {
+        "capacidades": "persuadir",
+        "tipo": "rls",
+        "valor": 2,
+        "condicion": "intimidar con tu físico"
+      }
+    ],
+    "descripcion": "<p>+2 a Persuadir cuando intimidas con tu físico.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

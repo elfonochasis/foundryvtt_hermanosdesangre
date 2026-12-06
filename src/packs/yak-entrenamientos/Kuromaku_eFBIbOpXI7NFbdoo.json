@@ -1,0 +1,36 @@
+{
+  "_id": "eFBIbOpXI7NFbdoo",
+  "_key": "!items!eFBIbOpXI7NFbdoo",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-kuromaku.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Kuromaku (くろまく)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "yakuza",
+    "capacidades": [
+      "acechar",
+      "conocer",
+      "persuadir"
+    ],
+    "habilidades": [
+      "Suplantador",
+      "Siempre Alerta",
+      "Contactos en el Infierno",
+      "Falsificador",
+      "Lengua de zorro"
+    ],
+    "lema": "La cortina negra detrás de todo.",
+    "descripcion": "<p>Embaucador, manipulador y hombre para todo con contactos en todas partes.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Blood of the Yakuza</i></p>"
+  }
+}

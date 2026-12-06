@@ -1,0 +1,27 @@
+{
+  "_id": "jIIAX4FXxqu2A3mp",
+  "_key": "!items!jIIAX4FXxqu2A3mp",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-chaleco.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Duro",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Policía",
+    "ambientacion": "hardboiled",
+    "clave": "duro",
+    "resumen": "Si no llevas Blindaje, cuenta como Blindaje 1.",
+    "situacionales": [],
+    "descripcion": "<p>Si no llevas Blindaje, cuenta como Blindaje 1.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

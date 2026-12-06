@@ -1,0 +1,149 @@
+{
+  "_id": "LYpizsz8ALQqdXus",
+  "_key": "!tables!LYpizsz8ALQqdXus",
+  "name": "KAG · ¿Cómo acabó la última vez?",
+  "img": "systems/hermanos-de-sangre/icons/ui/contactos.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "amTxDQ73HvFcN0hk",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.amTxDQ73HvFcN0hk",
+      "type": "text",
+      "text": "Muy mal.",
+      "name": "Muy mal.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "3shRxeXqCnlbcZcN",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.3shRxeXqCnlbcZcN",
+      "type": "text",
+      "text": "Mal.",
+      "name": "Mal.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "8ZB5NAWSt2tppoa1",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.8ZB5NAWSt2tppoa1",
+      "type": "text",
+      "text": "Normal.",
+      "name": "Normal.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "5TX4wsFzg6daHJD5",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.5TX4wsFzg6daHJD5",
+      "type": "text",
+      "text": "Bien.",
+      "name": "Bien.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "xT3XVMPM4dJglWlA",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.xT3XVMPM4dJglWlA",
+      "type": "text",
+      "text": "Muy bien.",
+      "name": "Muy bien.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "14SYsPASi8evLTb4",
+      "_key": "!tables.results!LYpizsz8ALQqdXus.14SYsPASi8evLTb4",
+      "type": "text",
+      "text": "Especialmente bien.",
+      "name": "Especialmente bien.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

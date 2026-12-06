@@ -1,0 +1,24 @@
+{
+  "_id": "1obQsZ0vo6faBcZv",
+  "_key": "!items!1obQsZ0vo6faBcZv",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-camara.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Cámara de fibra óptica",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Microcámara que se cuela por ranuras para ver al otro lado.</p>"
+  }
+}

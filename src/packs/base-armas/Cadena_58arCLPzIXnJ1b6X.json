@@ -1,0 +1,58 @@
+{
+  "_id": "58arCLPzIXnJ1b6X",
+  "_key": "!items!58arCLPzIXnJ1b6X",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-cadena.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Cadena",
+  "type": "arma",
+  "system": {
+    "tipo": "cac",
+    "dano": 1,
+    "efectos": [
+      "aturdir",
+      "derribar",
+      "agarrar"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 0,
+      "max": 0,
+      "tipo": "C"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

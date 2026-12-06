@@ -1,0 +1,36 @@
+{
+  "_id": "kFVQQHacuJa9jsBr",
+  "_key": "!items!kFVQQHacuJa9jsBr",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-policia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Policía",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "detectar",
+      "disparar",
+      "conocer"
+    ],
+    "habilidades": [
+      "Duro",
+      "Experto Interrogador",
+      "Conductor experto",
+      "Pistolero",
+      "Puños de acero"
+    ],
+    "lema": "A veces hay que cruzar la línea para cazarlos.",
+    "descripcion": "<p>Un poli duro que responde a la violencia con violencia.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

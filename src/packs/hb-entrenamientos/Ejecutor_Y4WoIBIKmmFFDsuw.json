@@ -1,0 +1,36 @@
+{
+  "_id": "Y4WoIBIKmmFFDsuw",
+  "_key": "!items!Y4WoIBIKmmFFDsuw",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-ejecutor.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Ejecutor",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "hardboiled",
+    "capacidades": [
+      "acechar",
+      "disparar",
+      "luchar"
+    ],
+    "habilidades": [
+      "Pistolero",
+      "Matar en Silencio",
+      "Tirador Letal",
+      "Suplantador",
+      "Largo Alcance"
+    ],
+    "lema": "Pocos se atreven a mirarte a los ojos.",
+    "descripcion": "<p>Asesino profesional, brutal o sutil, capaz de acabar casi con cualquiera.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hard Boiled</i></p>"
+  }
+}

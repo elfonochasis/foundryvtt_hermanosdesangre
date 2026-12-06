@@ -1,0 +1,24 @@
+/* ==========================================================================
+   Interfaz tematizada (opcional en ajustes de cliente)
+   ========================================================================== */
+
+/* Pausa */
+#pause.hds-pausa figcaption { font-family: var(--f-titulo); text-transform: uppercase; letter-spacing: .12em; }
+#pause.hds-pausa.tema-expediente { background: none; }
+#pause.hds-pausa.tema-expediente::before { content: ""; position: absolute; inset: 30% 0; background: repeating-linear-gradient(-45deg, rgba(241, 194, 27, .9) 0 24px, rgba(20, 20, 20, .92) 24px 48px); z-index: -1; }
+#pause.hds-pausa.tema-expediente figcaption { background: #161514; color: #f2eee5; padding: 4px 26px; font-family: "Black Ops One", sans-serif; border-top: 3px solid #b3171f; border-bottom: 3px solid #b3171f; }
+#pause.hds-pausa.tema-kowloon figcaption { font-family: "Bebas Neue", "Noto Serif TC", sans-serif; font-size: 3.4em; color: #fff; text-shadow: 0 0 8px #ff2f86, 0 0 26px #ff2f86; }
+#pause.hds-pausa.tema-kowloon img { filter: drop-shadow(0 0 12px #ff2f86); }
+#pause.hds-pausa.tema-irezumi figcaption { font-family: "Yuji Syuku", serif; font-size: 3.4em; color: #f2ebdc; letter-spacing: .3em; }
+#pause.hds-pausa img { opacity: .9; }
+
+/* Mensajes del sistema en el chat */
+body.hds-ui .chat-message.hds-mensaje { background: transparent; border: 0; box-shadow: none; }
+body.hds-ui .chat-message.hds-mensaje .message-header { padding: 0 2px 4px; }
+body.hds-ui.hds-tema-kowloon .chat-message.hds-mensaje .message-header { color: #29e0ff; }
+
+/* Acento de la interfaz según ambientación */
+body.hds-ui.hds-tema-expediente { --color-warm-1: #b3171f; }
+body.hds-ui.hds-tema-kowloon { --color-warm-1: #ff2f86; }
+body.hds-ui.hds-tema-irezumi { --color-warm-1: #b3261e; }
+body.hds-ui #combat .combatant.active { box-shadow: inset 3px 0 0 var(--hds-acento, #b3171f); }

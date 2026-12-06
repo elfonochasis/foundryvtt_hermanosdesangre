@@ -1,0 +1,24 @@
+{
+  "_id": "0p55vWFdylXGHz4j",
+  "_key": "!items!0p55vWFdylXGHz4j",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-supervivencia.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Equipo de supervivencia",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Manta térmica, luces químicas, calor químico, pastillas potabilizadoras, navaja y brújula.</p>"
+  }
+}

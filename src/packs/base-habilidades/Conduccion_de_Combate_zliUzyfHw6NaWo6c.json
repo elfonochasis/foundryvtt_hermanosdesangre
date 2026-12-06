@@ -1,0 +1,27 @@
+{
+  "_id": "zliUzyfHw6NaWo6c",
+  "_key": "!items!zliUzyfHw6NaWo6c",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-volante.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Conducción de Combate",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Piloto",
+    "ambientacion": "base",
+    "clave": "conduccionCombate",
+    "resumen": "Pilotando, la Estructura del vehículo cuenta 1 punto más.",
+    "situacionales": [],
+    "descripcion": "<p>Pilotando, la Estructura del vehículo cuenta 1 punto más.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

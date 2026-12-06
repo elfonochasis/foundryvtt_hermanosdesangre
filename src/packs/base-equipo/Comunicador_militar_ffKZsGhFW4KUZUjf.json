@@ -1,0 +1,24 @@
+{
+  "_id": "ffKZsGhFW4KUZUjf",
+  "_key": "!items!ffKZsGhFW4KUZUjf",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-radio.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Comunicador militar",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Hasta 10 km, varios canales, rastreo de banda y canal cifrado.</p>"
+  }
+}

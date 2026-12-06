@@ -1,0 +1,24 @@
+{
+  "_id": "1rbr07qO8D0obAYE",
+  "_key": "!items!1rbr07qO8D0obAYE",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-chaleco.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Chaleco de kevlar",
+  "type": "blindaje",
+  "system": {
+    "valor": 1,
+    "equipado": true,
+    "descripcion": ""
+  }
+}

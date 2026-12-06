@@ -1,0 +1,57 @@
+{
+  "_id": "kwTv8UNH1rrIU3bd",
+  "_key": "!items!kwTv8UNH1rrIU3bd",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-misil.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Misil",
+  "type": "arma",
+  "system": {
+    "tipo": "vehiculo",
+    "dano": 10,
+    "efectos": [
+      "destrozar",
+      "puntoVital"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 1,
+      "max": 1,
+      "tipo": "I"
+    },
+    "explosivo": true,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": "<p>Guiado: requiere Fijar blanco.</p>"
+  }
+}

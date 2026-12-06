@@ -1,0 +1,25 @@
+{
+  "_id": "bQ3qCNYsRZoZ7oOM",
+  "_key": "!items!bQ3qCNYsRZoZ7oOM",
+  "img": "systems/hermanos-de-sangre/icons/items/patogeno.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Veneno de serpiente cascabel",
+  "type": "patogeno",
+  "system": {
+    "transmisor": "Intravenoso (mordedura)",
+    "virulencia": 4,
+    "efectoMecanico": "",
+    "descripcion": "<p>Inflamación y fiebre 2d6 horas: una casilla del Monitor de Estado por hora.</p>"
+  }
+}

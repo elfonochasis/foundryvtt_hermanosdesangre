@@ -1,0 +1,10 @@
+{{#if estados.length}}
+<ul class="hds-estados">
+  {{#each estados}}
+  <li class="hds-estado" data-tooltip="{{name}}{{#if desc}}: {{desc}}{{/if}}{{#if hasta}} · hasta el asalto {{hasta}}{{/if}}{{#if fuente}} · {{fuente}}{{/if}}">
+    <img src="{{img}}" alt=""><span>{{name}}</span>
+    {{#if @root.editable}}<a class="hds-x" data-action="quitarEstado" data-estado="{{id}}" aria-label="Quitar {{name}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+  </li>
+  {{/each}}
+</ul>
+{{/if}}

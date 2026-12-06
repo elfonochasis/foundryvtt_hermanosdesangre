@@ -1,0 +1,27 @@
+{
+  "_id": "9ujqPgEBjCyHlD37",
+  "_key": "!items!9ujqPgEBjCyHlD37",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Tirador Letal",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "CQC (Combate en Espacios Cerrados)",
+    "ambientacion": "base",
+    "clave": "tiradorLetal",
+    "resumen": "Tus disparos con armas de fuego siempre añaden el Efecto Punto vital.",
+    "situacionales": [],
+    "descripcion": "<p>Tus disparos con armas de fuego siempre añaden el Efecto Punto vital.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

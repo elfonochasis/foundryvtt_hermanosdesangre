@@ -1,0 +1,54 @@
+{
+  "_id": "7tFdNDMgzCvpDu4c",
+  "_key": "!items!7tFdNDMgzCvpDu4c",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-humo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Granada de humo",
+  "type": "arma",
+  "system": {
+    "tipo": "granada",
+    "dano": 0,
+    "efectos": [],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 0,
+      "max": 0,
+      "tipo": "C"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 2,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": "<p>Humo denso en unos doce metros: +3 a la Dificultad de disparar a través.</p>"
+  }
+}

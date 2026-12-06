@@ -1,0 +1,34 @@
+{
+  "_id": "nIwcUGR5xDKBDU0W",
+  "_key": "!items!nIwcUGR5xDKBDU0W",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-portatil.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Hacker Experto",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Inteligencia",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "−2 a la Dificultad para hackear un sistema y tardas la mitad.",
+    "situacionales": [
+      {
+        "capacidades": "hackear",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "obtener información o tomar el control (mitad de tiempo)"
+      }
+    ],
+    "descripcion": "<p>−2 a la Dificultad para hackear un sistema y tardas la mitad.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

@@ -1,0 +1,20 @@
+<div class="hds-card hds-aplicado tema-{{tema}} {{#if deshecho}}deshecho{{/if}}">
+  <header class="hds-card-cabecera">
+    <img class="hds-card-img" src="{{img}}" alt="">
+    <div>
+      <p class="hds-card-cap">{{#if fuente}}{{fuente}}{{else}}Daño{{/if}}</p>
+      <h3>{{nombre}}</h3>
+    </div>
+  </header>
+  <p class="hds-calculo">{{puntos}}{{#if blindaje}} − {{blindaje}} <small>Blindaje</small>{{/if}}{{#if ignorarBlindaje}} <small>(sin Blindaje)</small>{{/if}} = <b>{{neto}}</b> casilla{{#unless (hdsEq neto 1)}}s{{/unless}}</p>
+  <p class="hds-estado-final">{{#if veh}}Estado: {{estado}}{{else}}{{estado}}{{/if}}{{#if figurante}} · Figurante fuera de combate{{/if}}</p>
+  {{#if estados.length}}<p class="hds-card-pie">Estados: {{#each estados}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+  {{#if furia}}<p class="hds-card-pie">Furia: +2 a su próximo ataque.</p>{{/if}}
+  {{#if nota}}<p class="hds-card-pie hds-drama-nota">{{nota}}</p>{{/if}}
+  {{#unless deshecho}}
+  <footer class="hds-aplicar">
+    {{#if pj}}{{#unless drama}}{{#if neto}}<button type="button" class="hds-solo-dueno" data-accion="no-grave"><i class="fa-solid fa-masks-theater"></i> {{#if tsui}}{{nombreRegla}}{{else}}No es tan grave…{{/if}}</button>{{/if}}{{/unless}}{{/if}}
+    <button type="button" class="hds-solo-dueno" data-accion="deshacer"><i class="fa-solid fa-rotate-left"></i> Deshacer</button>
+  </footer>
+  {{else}}<p class="hds-card-pie">Deshecho.</p>{{/unless}}
+</div>

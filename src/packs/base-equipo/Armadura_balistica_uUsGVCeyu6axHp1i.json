@@ -1,0 +1,24 @@
+{
+  "_id": "uUsGVCeyu6axHp1i",
+  "_key": "!items!uUsGVCeyu6axHp1i",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-chaleco.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Armadura balística",
+  "type": "blindaje",
+  "system": {
+    "valor": 2,
+    "equipado": true,
+    "descripcion": ""
+  }
+}

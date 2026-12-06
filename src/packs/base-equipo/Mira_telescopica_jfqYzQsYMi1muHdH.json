@@ -1,0 +1,24 @@
+{
+  "_id": "jfqYzQsYMi1muHdH",
+  "_key": "!items!jfqYzQsYMi1muHdH",
+  "img": "systems/hermanos-de-sangre/icons/items/eq-mira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Mira telescópica",
+  "type": "equipo",
+  "system": {
+    "cantidad": 1,
+    "etiquetas": "",
+    "descripcion": "<p>Apuntando: −1, −2 o −3 a la Dificultad por alcance (según aumentos). Márcala en el arma.</p>"
+  }
+}

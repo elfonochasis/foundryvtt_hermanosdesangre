@@ -1,0 +1,152 @@
+/* ==========================================================================
+   Tema EXPEDIENTE · Hermanos de Sangre (juego base)
+   Hoja de servicio: papel de oficio, rojo de la portada, plantilla de estarcido,
+   cinta negra de rotulación y casillas tachadas a rotulador.
+   ========================================================================== */
+
+.hds.tema-expediente, .hds-card.tema-expediente, .hds-mensaje.tema-expediente, .hds-tema-expediente {
+  --hds-papel: #f2eee5;
+  --hds-papel-2: #e6e0d2;
+  --hds-panel: #faf8f3;
+  --hds-tinta: #1a1918;
+  --hds-tinta-suave: #6a6358;
+  --hds-acento: #b3171f;
+  --hds-acento-2: #1a1918;
+  --hds-acento-tinta: #fbf7ef;
+  --hds-linea: #1a1918;
+  --hds-linea-suave: rgba(26, 25, 24, .2);
+  --hds-campo-bg: #fffdf8;
+  --hds-campo-borde: #1a1918;
+  --hds-nav-bg: #161514;
+  --hds-nav-fg: #ece6d8;
+  --hds-nav-activo: #b3171f;
+  --hds-casilla-bg: #fffdf8;
+  --hds-tacha: #b3171f;
+  --papel-ruido: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hds.tema-expediente .window-content {
+  background-color: var(--hds-papel);
+  background-image: var(--papel-ruido);
+}
+
+/* Cabecera de ventana: barra negra con remache rojo */
+.hds.application.tema-expediente .window-header {
+  background: #161514;
+  color: #ece6d8;
+  border-bottom: 3px solid #b3171f;
+  font-family: var(--f-etiqueta);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+/* Banda roja diagonal de la hoja de personaje oficial */
+.tema-expediente .hds-cabecera {
+  background:
+    linear-gradient(100deg, #b3171f 0 31%, transparent 31.2%) top left / 100% 46px no-repeat;
+  border-bottom: 3px solid var(--hds-linea);
+}
+.tema-expediente .hds-cabecera::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -9px; height: 4px;
+  background: repeating-linear-gradient(90deg, var(--hds-linea) 0 18px, transparent 18px 26px);
+  opacity: .55;
+}
+.tema-expediente .hds-retrato {
+  transform: rotate(-2deg);
+  background: #fffdf8;
+  padding: 5px 5px 18px;
+  box-shadow: 2px 3px 0 rgba(0, 0, 0, .25);
+  width: 112px;
+}
+.tema-expediente .hds-retrato img { width: 102px; height: 112px; filter: grayscale(.15) contrast(1.05); }
+.tema-expediente .hds-retrato::before {
+  /* cinta adhesiva */
+  content: "";
+  position: absolute; top: -9px; left: 26px; width: 58px; height: 18px;
+  background: rgba(214, 199, 160, .78);
+  transform: rotate(4deg);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, .15);
+}
+.tema-expediente .hds-placa { bottom: 2px; color: var(--hds-tinta); font-family: var(--f-dato); text-transform: none; letter-spacing: 0; font-size: 11px; }
+.tema-expediente .hds-sobretitulo { color: #fbf7ef; margin-bottom: 8px; }
+.tema-expediente .hds-sobretitulo span:last-child { color: var(--hds-tinta); }
+.tema-expediente .hds-cinta {
+  background: #161514; color: #ece6d8; font-family: var(--f-dato); text-transform: none; letter-spacing: .02em; font-size: 12px;
+  clip-path: polygon(0 8%, 3% 0, 100% 4%, 98% 50%, 100% 100%, 2% 94%, 0 60%);
+  padding: 3px 14px 3px 10px;
+}
+.tema-expediente input.hds-nombre { font-family: var(--f-titulo); color: var(--hds-tinta); letter-spacing: .01em; text-transform: uppercase; }
+.tema-expediente .hds-sello {
+  right: 18px; top: -4px;
+  font-family: var(--f-titulo); font-size: 92px; color: transparent;
+  -webkit-text-stroke: 2px rgba(179, 23, 31, .14);
+  transform: rotate(-8deg);
+}
+
+/* Marcadores: casillas como las de la hoja (cabecera roja, valor en blanco) */
+.tema-expediente .hds-marcador { border: 2px solid var(--hds-linea); background: #fffdf8; padding: 0 0 4px; overflow: hidden; }
+.tema-expediente .hds-marcador > span:first-child { width: 100%; background: #b3171f; color: #fbf7ef; padding: 3px 6px; margin-bottom: 2px; font-family: var(--f-etiqueta); font-weight: 700; }
+.tema-expediente .hds-marcador b { font-family: var(--f-dato); font-size: 30px; }
+.tema-expediente .m-drama .hds-pips { color: #b3171f; margin: 4px 0; }
+.tema-expediente a.hds-marcador:hover { background: #161514; color: #fbf7ef; }
+
+/* Navegación: tira de cinta negra rotulada */
+.tema-expediente .hds-nav { border-right: 3px solid #b3171f; }
+.tema-expediente .hds-nav-item { font-family: var(--f-etiqueta); font-weight: 700; letter-spacing: .1em; }
+.tema-expediente .hds-nav-item.active { clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%); }
+
+/* Títulos de bloque: estarcido rojo subrayado */
+.tema-expediente .hds-titulo { font-family: var(--f-titulo); color: #b3171f; font-size: 17px; letter-spacing: .04em; border-bottom: 2px solid var(--hds-linea); padding-bottom: 2px; }
+.tema-expediente .hds-titulo-accion { font-family: var(--f-etiqueta); color: var(--hds-tinta); }
+
+/* Capacidades: etiqueta roja + valor en casilla blanca */
+.tema-expediente .hds-cap { gap: 0; grid-template-columns: minmax(0, 1fr) auto 44px 80px; }
+.tema-expediente .hds-cap-nombre { background: #b3171f; color: #fbf7ef; height: 30px; border-bottom: 1px solid #fbf7ef; }
+.tema-expediente .hds-cap-nombre:hover { background: #161514; }
+.tema-expediente .hds-cap-label { font-family: var(--f-etiqueta); font-weight: 700; letter-spacing: .1em; }
+.tema-expediente .hds-cap-pips { padding: 0 8px; height: 30px; align-items: center; background: #fffdf8; border-top: 2px solid var(--hds-linea); border-bottom: 2px solid var(--hds-linea); }
+.tema-expediente .hds-cap-pips i { width: 6px; height: 12px; border-color: rgba(26, 25, 24, .3); }
+.tema-expediente .hds-cap-pips i.on { background: #b3171f; border-color: #b3171f; }
+.tema-expediente .hds-cap-valor { border: 2px solid var(--hds-linea); font-family: var(--f-dato); font-size: 19px; }
+.tema-expediente .hds-cap-est { padding-left: 8px; font-family: var(--f-dato); }
+.tema-expediente .hds-cap.de-entrenamiento .hds-cap-label::after { color: #fbf7ef; }
+.tema-expediente .hds-pnj .hds-cap { grid-template-columns: minmax(0, 1fr) auto 48px; }
+
+/* Monitor: casillas con tacha de rotulador y etiquetas verticales como en la hoja */
+.tema-expediente .hds-monitor { gap: 5px; margin-top: 4px; padding-bottom: 2px; }
+.tema-expediente .hds-casilla { border: 2px solid var(--hds-linea); }
+.tema-expediente .hds-tacha {
+  background:
+    linear-gradient(45deg, transparent 44%, var(--hds-tacha) 44% 56%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--hds-tacha) 44% 56%, transparent 56%);
+  transform: rotate(-4deg) scale(1.15);
+}
+.tema-expediente .hds-casilla.c-muerto { background: #161514; }
+.tema-expediente .hds-casilla.c-crisis { background: #4b0d11; }
+.tema-expediente .hds-casilla.marcada { background: #fffdf8; }
+.tema-expediente .hds-casilla.c-muerto.marcada .hds-tacha, .tema-expediente .hds-casilla.c-crisis.marcada .hds-tacha { --hds-tacha: #ece6d8; }
+
+/* Armas: fila de tabla de equipo de combate */
+.tema-expediente .hds-arma { border: 1px solid var(--hds-linea); border-left: 8px solid #b3171f; background: #fffdf8; }
+.tema-expediente .hds-arma-nombre a { font-family: var(--f-etiqueta); font-weight: 700; letter-spacing: .06em; }
+.tema-expediente .hds-arma-stats dd { font-family: var(--f-dato); font-size: 14px; }
+.tema-expediente .hds-boton { background: #fffdf8; font-weight: 700; }
+.tema-expediente .hds-estado { background: #161514; clip-path: polygon(0 0, 100% 6%, 97% 100%, 2% 92%); }
+.tema-expediente .hds-ent-tarjeta { background: #161514; color: #ece6d8; border-left: 8px solid #b3171f; }
+.tema-expediente .hds-ent-tarjeta .hds-sobretitulo { color: #b9b1a1; }
+.tema-expediente .hds-ent-tarjeta h3 { color: #fbf7ef; text-transform: uppercase; }
+.tema-expediente .hds-habilidad { border: 1px solid var(--hds-linea); border-top: 4px solid #b3171f; }
+.tema-expediente .hds-hab-nombre { font-weight: 700; }
+.tema-expediente .hds-aviso-crear { background: repeating-linear-gradient(-45deg, #f1c21b 0 14px, #161514 14px 28px); color: #fff; }
+.tema-expediente .hds-aviso-crear p { background: #161514; padding: 2px 10px; }
+.tema-expediente .hds-aviso-crear button { background: #b3171f; color: #fff; border: 2px solid #161514; }
+.tema-expediente .hds-categoria.sel, .tema-expediente .hds-chip.on { background: #b3171f; }
+.tema-expediente .hds-stats-vehiculo label { background: #fffdf8; }
+.tema-expediente .hds-stats-vehiculo span { background: #b3171f; color: #fbf7ef; width: 100%; text-align: center; }
+.tema-expediente.hds-pnj .hds-cabecera { background: linear-gradient(100deg, #161514 0 31%, transparent 31.2%) top left / 100% 46px no-repeat; }
+.tema-expediente.hds-pnj .hds-sello { -webkit-text-stroke-color: rgba(26, 25, 24, .12); }
+.tema-expediente.hds-pnj .hds-categoria.sel { background: #161514; border-color: #161514; }
+.tema-expediente .hds-monitor-etiquetas { font-family: var(--f-etiqueta); font-weight: 700; color: #b3171f; font-size: 9.5px; }
+.tema-expediente .hds-monitor-etiquetas span { border-bottom: 2px solid var(--hds-linea); }

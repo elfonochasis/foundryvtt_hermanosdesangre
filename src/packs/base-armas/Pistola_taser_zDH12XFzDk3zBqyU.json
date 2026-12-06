@@ -1,0 +1,54 @@
+{
+  "_id": "zDH12XFzDk3zBqyU",
+  "_key": "!items!zDH12XFzDk3zBqyU",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-taser.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Pistola taser",
+  "type": "arma",
+  "system": {
+    "tipo": "corta",
+    "dano": 0,
+    "efectos": [],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 4,
+      "max": 4,
+      "tipo": "I"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": true,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": "<p>Aturde sin necesidad de gastar puntos de Efecto.</p>"
+  }
+}

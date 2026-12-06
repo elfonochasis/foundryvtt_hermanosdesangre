@@ -1,0 +1,45 @@
+<div class="hds-marco hds-mesa-app">
+  <section class="hds-bloque">
+    <h2 class="hds-titulo"><span>Pedir una tirada</span></h2>
+    <div class="hds-rejilla3">
+      <label>Capacidad <select name="cap">{{#each capacidades}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>
+      <label>Dificultad <select name="dif">{{#each dificultades}}<option value="{{v}}" {{#if sel}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label>Motivo <input type="text" name="motivo" placeholder="Saltar al tejado…"></label>
+    </div>
+    <button type="button" data-action="pedir"><i class="fa-solid fa-bullhorn"></i> Publicar en el chat</button>
+  </section>
+
+  <section class="hds-bloque">
+    <h2 class="hds-titulo"><span>Equipo</span><small>afecta a los seleccionados o, si no hay, a todos los PJ</small></h2>
+    <table class="hds-tabla-pjs">
+      <thead><tr><th></th><th>PJ</th><th>Drama</th><th>KAG</th><th>Avance</th>{{#if fueraDeCamara}}<th></th>{{/if}}</tr></thead>
+      <tbody>{{#each pjs}}<tr><td><img src="{{img}}" alt=""></td><td>{{name}}</td><td>{{drama}}/3</td><td>{{kag}}</td><td>{{avance}}</td>
+        {{#if ../fueraDeCamara}}<td><a class="hds-boton-mini" data-action="sinMunicion" data-id="{{id}}" data-tooltip="{{../nombreFdc}}: le pagas 1 Drama y su arma se queda sin balas">Sin balas</a></td>{{/if}}</tr>
+      {{else}}<tr><td colspan="6" class="hds-vacio">No hay PJ con jugador.</td></tr>{{/each}}</tbody>
+    </table>
+    <div class="hds-barra-acciones">
+      <a class="hds-boton" data-action="drama" data-delta="1"><i class="fa-solid fa-masks-theater"></i> +1 Drama</a>
+      <a class="hds-boton" data-action="drama" data-delta="-1">−1 Drama</a>
+      <a class="hds-boton" data-action="mision"><i class="fa-solid fa-medal"></i> Misión cumplida (+1 Avance)</a>
+      <a class="hds-boton" data-action="sesion"><i class="fa-solid fa-address-book"></i> Nueva sesión (KAG)</a>
+    </div>
+  </section>
+
+  {{#if estres}}
+  <section class="hds-bloque">
+    <h2 class="hds-titulo"><span>Situación estresante</span></h2>
+    <label class="hds-campo"><select name="situacion">{{#each situaciones}}<option value="{{id}}">{{label}} · Dif. {{dif}} · {{estres}}</option>{{/each}}</select></label>
+    <button type="button" data-action="estres"><i class="fa-solid fa-brain"></i> Pedir chequeo de Estrés</button>
+  </section>
+  {{/if}}
+
+  <section class="hds-bloque">
+    <h2 class="hds-titulo"><span>Persecución</span></h2>
+    <button type="button" data-action="persecucion"><i class="fa-solid fa-person-running"></i> Abrir el seguimiento de persecución</button>
+  </section>
+
+  <section class="hds-bloque hds-reglas-activas">
+    <h2 class="hds-titulo"><span>{{amb.label}}</span><small>reglas opcionales</small></h2>
+    <ul>{{#each reglas}}<li class="{{#if on}}on{{/if}}" data-tooltip="{{desc}}"><i class="fa-solid {{#if on}}fa-circle-check{{else}}fa-circle{{/if}}"></i> {{nombre}}</li>{{/each}}</ul>
+  </section>
+</div>

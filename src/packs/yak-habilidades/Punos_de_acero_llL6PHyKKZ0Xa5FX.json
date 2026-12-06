@@ -1,0 +1,27 @@
+{
+  "_id": "llL6PHyKKZ0Xa5FX",
+  "_key": "!items!llL6PHyKKZ0Xa5FX",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-puno.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Puños de acero",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Chimpira (チンピラ)",
+    "ambientacion": "yakuza",
+    "clave": "artesMarciales",
+    "resumen": "Desarmado, no divides tu daño a la mitad.",
+    "situacionales": [],
+    "descripcion": "<p>Desarmado, no divides tu daño a la mitad.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}

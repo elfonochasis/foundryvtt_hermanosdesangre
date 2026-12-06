@@ -1,0 +1,36 @@
+{
+  "_id": "UUptwn8y2mAA6zkN",
+  "_key": "!items!UUptwn8y2mAA6zkN",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-yojimbo.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Yojimbo (ようじんぼう)",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "yakuza",
+    "capacidades": [
+      "disparar",
+      "luchar",
+      "operar"
+    ],
+    "habilidades": [
+      "Pistolero",
+      "Duro",
+      "Conductor experto",
+      "Siempre Alerta",
+      "En la línea de fuego"
+    ],
+    "lema": "Antes la muerte que perder a quien proteges.",
+    "descripcion": "<p>Guardaespaldas, mercenario eficaz y soldado leal que custodia personas, lugares y bienes.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Blood of the Yakuza</i></p>"
+  }
+}

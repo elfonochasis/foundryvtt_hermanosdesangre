@@ -1,0 +1,120 @@
+# Hermanos de Sangre · Foundry VTT
+
+<p align="center"><img src="docs/capturas/pj-expediente.webp" alt="Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado" width="900"></p>
+
+Sistema para jugar a **Hermanos de Sangre** (The Hills Press), el juego de rol de operaciones especiales, y a sus hacks **Hard Boiled** (cine de acción de Hong Kong), **Blood of the Yakuza** y **A la deriva** (estrés y trauma) en [Foundry Virtual Tabletop](https://foundryvtt.com).
+
+Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: la **hoja de servicio** del juego base (papel de oficio, rojo de portada, estarcido y cinta de rotular), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
+
+- **Foundry:** v13 · **Idioma:** español · **ID:** `hermanos-de-sangre`
+
+## Instalación
+
+En Foundry, *Configuración → Sistemas de juego → Instalar sistema* y pega el manifiesto:
+
+```
+https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/system.json
+```
+
+Instalación manual: descarga [`hermanos-de-sangre.zip`](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest/download/hermanos-de-sangre.zip) y descomprímelo en `Data/systems/hermanos-de-sangre/`.
+
+Después, en *Configuración del juego → Hermanos de Sangre*, elige la **ambientación del mundo**.
+
+## Ambientaciones
+
+| | Juego base | Hard Boiled | Blood of the Yakuza |
+|---|---|---|---|
+| Tema | Hoja de servicio | Neón de Kowloon | Washi e irezumi |
+| Entrenamientos | Tirador, CQC, Reconocimiento, Inteligencia, Apoyo, Piloto, Instructor K9 | Policía, Agente Encubierto, Pandillero, Gángster, Ejecutor, Artista Marcial | Chimpira, Heiho, Ijime, Kuromaku, Yojimbo |
+| Motivaciones | Tabla base | Lealtad, honor… | Lealtad, honor… |
+| Reglas activas por defecto | ninguna | John Woo, Jackie Chan, Chow Yun Fat, Johnny Wong, Tsui Hark, Ringo Lam | John Woo, «Beat» Takeshi, Takashi Miike |
+
+Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los ajustes. **A la deriva** se activa aparte y funciona con cualquier ambientación. Cada actor puede usar una ambientación distinta a la del mundo (desde su pestaña Historia/Notas), útil para crossovers.
+
+<p align="center">
+  <img src="docs/capturas/pj-kowloon.webp" alt="Hard Boiled: hoja neón y tarjetas con la regla de John Woo" width="440">
+  <img src="docs/capturas/pj-irezumi.webp" alt="Blood of the Yakuza: hoja washi con sellos hanko" width="440">
+</p>
+
+## Qué incluye
+
+### Hojas con navegación vertical
+- **Personaje:** Ficha (12 Capacidades con tirada al clic, Monitor de Estado de 8 casillas, rasgos con tirada 2d6, KAG, Avance, Impulso), Combate (armas con munición, apuntar, iniciativa, blindaje, estados), Habilidades (entrenamiento y Habilidades Especiales), Logística, Contactos, Psique (con A la deriva) e Historia.
+- **PNJ:** figurante, secundario o principal. Nivel + especialidades (vacío = usa el Nivel) o Capacidades completas con rango (importante, élite, superior). Notas confidenciales solo para el DJ.
+- **Vehículo:** VEL/EST/TRI/PAS/BLI con valores efectivos por daño, monitor de Estructura + 4 y estados, tripulación por arrastre, maniobras, incidentes, taller y armamento integrado.
+- **Objetos:** arma, blindaje, equipo, Habilidad Especial (con automatización configurable), entrenamiento, contacto, patología y patógeno.
+- La navegación se pliega a iconos en ventanas estrechas. Arrastra Capacidades u objetos a la barra de macros.
+
+<p align="center">
+  <img src="docs/capturas/combate-kowloon.webp" alt="Pestaña Combate en Hard Boiled" width="440">
+  <img src="docs/capturas/especial-irezumi.webp" alt="Pestaña Habilidades en Blood of the Yakuza" width="440">
+</p>
+
+### Resolver la Situación
+- 3d6 + Capacidad contra Dificultad; éxito parcial (falla por 1-3), fallo crítico (tres unos), puntos de Efecto por cada 6.
+- El diálogo calcula en vivo la **Dificultad final y la probabilidad de éxito** y desglosa cada modificador: heridas, aturdimiento, ceguera, desjarretado, tullido, impulso de moral, estrés, episodios, medicación, Furia, Pistolero, El camino de la espada y los modificadores situacionales de cada Habilidad (desmarcados: decide el jugador).
+- Con objetivo marcado: Dificultad enfrentada (12 + Capacidad del rival) y Aprovechar la cobertura del blanco.
+- Disparos: alcance limitado al AE del arma, cobertura, movimiento, visibilidad (visión nocturna y linterna), tamaño, disparo localizado, apuntar (Paciencia hasta 5), miras, láser, agarre, R3, rociada, zona mortal (una fila por blanco) y munición.
+- Mayúsculas + clic: tirada directa con Dificultad 12.
+
+<p align="center"><img src="docs/capturas/dialogo-rls.webp" alt="Diálogo de Resolver la Situación en los temas expediente y Kowloon" width="900"></p>
+
+### Efectos, daño y Drama
+- Gasta los puntos de Efecto en un diálogo (Daño crítico, Punto vital, Punto débil, Aturdir, Hemorragia…) con los Efectos del arma y los de la localización.
+- Daño con la regla de **agrupar dados repetidos**, desarmado a la mitad, Tirador letal y Matar en silencio automáticos, área de explosión.
+- Aplicar a objetivos o tokens seleccionados (por socket si el jugador no es dueño), restando Blindaje y aplicando estados.
+- **Drama:** pulsa los dados de la tarjeta y repítelos (también en daño). En el daño recibido: *No es tan grave como parece* o la regla de Tsui Hark / «Beat» Takeshi, y *deshacer*.
+- Yojimbo: botón **Interponerse** (En la línea de fuego).
+- Hemorragia (cada 5 asaltos), Fuego (cada 2) y Aturdimiento (1d6 asaltos) se resuelven solos al pasar los turnos. Figurantes fuera de combate al primer daño.
+
+### Combate y persecuciones
+- Iniciativa 1d6 + Reacción (PNJ: Nivel ×3); en empate, los PJ primero.
+- **Seguimiento de persecución:** a pie, vehículos o aire, Distancia Corta → Extrema, fatiga desde el 5.º asalto, parkour con Ventaja, Experto en evasión y Parkour extremo.
+- Maniobras de vehículos con comparación automática de Velocidad o Estructura (Conductor experto, Conducción de combate), terreno, tráfico, visibilidad y clima; Empujar daña a ambos; accidentes con Contención; atropellos; saltar en marcha; reparar, blindar y más potencia con chapuza.
+
+<p align="center"><img src="docs/capturas/vehiculo-expediente.webp" alt="Hoja de vehículo y seguimiento de persecución" width="900"></p>
+
+### QoL para jugadores y DJ
+- **Reclutamiento:** asistente paso a paso (Básico 8 · Avanzado 6 · Vida civil 10) con límites, entrenamientos de la ambientación, Habilidad gratuita, segunda Habilidad de pago, idiomas y rasgos.
+- **Modo Avance:** mejora Capacidades con los costes del manual y compra Habilidades al soltarlas.
+- **Conozco a un tipo…:** crea contactos generalista, concentrado o especialista tirando las cinco tablas; KAG automático según el número de PJ y contador por sesión.
+- **Primeros auxilios** (Sanitario experto) y **¡Quédate conmigo!** (desfibrilador incluido).
+- **Mesa del DJ** (controles de token): pedir tiradas, Drama, misión cumplida (+1 Avance), nueva sesión, situaciones estresantes y «sin balas» de Ringo Lam / Takashi Miike.
+- Dice So Nice!: colores de cada ambientación (opcional).
+
+<p align="center">
+  <img src="docs/capturas/reclutamiento.webp" alt="Asistente de reclutamiento" width="440">
+  <img src="docs/capturas/pnj-irezumi.webp" alt="PNJ principales en dos ambientaciones" width="440">
+</p>
+
+### A la deriva
+Monitor de Estrés (Tranquilo, Inquieto −1, Nervioso −2, Crisis −4), situaciones estresantes, *Frío como el acero*, tabla de Crisis, chequeo de Trauma, patologías por grados con controles de episodio automáticos (al ganar estrés o con unos en las tiradas), fármacos, tranquilizantes, *¡Arriba, soldado!* y tiempos de recuperación.
+
+<p align="center"><img src="docs/capturas/psique-expediente.webp" alt="Pestaña Psique de A la deriva" width="600"></p>
+
+## Compendios
+
+| Carpeta | Contenido |
+|---|---|
+| Hermanos de Sangre | Entrenamientos (7), Habilidades especiales, Armas y explosivos, Blindaje/equipo/patógenos, Vehículos (33), PNJ y K9, Tablas (rasgos y KAG), Referencia rápida, Macros |
+| Hard Boiled | Entrenamientos, Habilidades, Matones/polis/jefes, Referencia y tablas |
+| Blood of the Yakuza | Entrenamientos, Habilidades, Armas japonesas, Clan/policía/bosozoku, El mundo de la Yakuza (jerarquía, rituales, clanes, pronunciación), Tablas y nombres |
+| A la deriva | Patologías, Crisis y patologías, Referencia |
+
+Las descripciones son resúmenes propios para consultar en mesa: **no sustituyen a los manuales**.
+
+## Desarrollo
+
+```
+cd tools && npm install
+npm run datos       # regenera src/packs y la lista de compendios de system.json
+npm run comprobar   # sintaxis, plantillas, manifiesto, compendios y rutas
+npm run packs       # compila src/packs → packs (LevelDB)
+npm run capturas    # renderiza las plantillas reales y hace las capturas de docs/
+node iconos.mjs /ruta/a/game-icons   # regenera los iconos
+```
+
+Cada commit en `main` publica una release automáticamente (versión `1.0.<n.º de ejecución>`). Para saltarla, añade `[skip release]` al mensaje.
+
+## Créditos y licencia
+Hermanos de Sangre © 2020 The Hills Press; hacks de José Manuel Palacios Rodrigo. Proyecto de aficionado sin ánimo de lucro. Iconos de [game-icons.net](https://game-icons.net) (CC BY 3.0), tipografías OFL; detalle en [CREDITS.md](CREDITS.md). Código bajo licencia MIT.

@@ -1,0 +1,170 @@
+{
+  "_id": "NnrBw12ZC0wN5SoQ",
+  "_key": "!tables!NnrBw12ZC0wN5SoQ",
+  "name": "Virtudes",
+  "img": "systems/hermanos-de-sangre/icons/ui/dado.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "f2SN4gr6z5s47XOM",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.f2SN4gr6z5s47XOM",
+      "type": "text",
+      "text": "Autocontrol: siempre templado",
+      "name": "Autocontrol: siempre templado",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "8nLhWJh81CH9WCwH",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.8nLhWJh81CH9WCwH",
+      "type": "text",
+      "text": "Discreto: perfil bajo",
+      "name": "Discreto: perfil bajo",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "DOmOOXHREvmSAXln",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.DOmOOXHREvmSAXln",
+      "type": "text",
+      "text": "Optimista: ve el lado bueno",
+      "name": "Optimista: ve el lado bueno",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "VchxGWFrCQ0YweiX",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.VchxGWFrCQ0YweiX",
+      "type": "text",
+      "text": "Adaptable: los cambios no le hunden",
+      "name": "Adaptable: los cambios no le hunden",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "ez2BRGI7Yoq19lj1",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.ez2BRGI7Yoq19lj1",
+      "type": "text",
+      "text": "Prudente: evalúa antes de lanzarse",
+      "name": "Prudente: evalúa antes de lanzarse",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "3oHUHrZ5FKaDMc2j",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.3oHUHrZ5FKaDMc2j",
+      "type": "text",
+      "text": "Pulcro: busca la perfección",
+      "name": "Pulcro: busca la perfección",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "f6SwhoDDNNJVDdtk",
+      "_key": "!tables.results!NnrBw12ZC0wN5SoQ.f6SwhoDDNNJVDdtk",
+      "type": "text",
+      "text": "Confiable: cumple lo que promete",
+      "name": "Confiable: cumple lo que promete",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

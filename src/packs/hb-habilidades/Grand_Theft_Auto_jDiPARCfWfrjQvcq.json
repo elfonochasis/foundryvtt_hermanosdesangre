@@ -1,0 +1,34 @@
+{
+  "_id": "jDiPARCfWfrjQvcq",
+  "_key": "!items!jDiPARCfWfrjQvcq",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-llave-coche.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Grand Theft Auto",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Pandillero",
+    "ambientacion": "hardboiled",
+    "clave": "",
+    "resumen": "−2 para abrir o arrancar un vehículo sin llaves.",
+    "situacionales": [
+      {
+        "capacidades": "operar, construir",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "abrir o arrancar sin llaves"
+      }
+    ],
+    "descripcion": "<p>−2 para abrir o arrancar un vehículo sin llaves.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

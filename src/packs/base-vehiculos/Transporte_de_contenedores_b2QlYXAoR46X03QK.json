@@ -1,0 +1,56 @@
+{
+  "_id": "b2QlYXAoR46X03QK",
+  "_key": "!actors!b2QlYXAoR46X03QK",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-carguero.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Transporte de contenedores",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-carguero.svg"
+    }
+  },
+  "name": "Transporte de contenedores",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "acuatico",
+    "vel": 1,
+    "est": 10,
+    "tri": 8,
+    "pas": 0,
+    "bli": 2,
+    "velActual": null,
+    "estructura": {
+      "value": 18
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "Cientos de contenedores de carga.",
+    "notas": ""
+  }
+}

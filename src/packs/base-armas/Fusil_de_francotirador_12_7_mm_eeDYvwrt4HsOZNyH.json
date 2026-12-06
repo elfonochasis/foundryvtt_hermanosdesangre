@@ -1,0 +1,56 @@
+{
+  "_id": "eeDYvwrt4HsOZNyH",
+  "_key": "!items!eeDYvwrt4HsOZNyH",
+  "img": "systems/hermanos-de-sangre/icons/items/arma-francotirador.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Fusil de francotirador (12,7 mm)",
+  "type": "arma",
+  "system": {
+    "tipo": "francotirador",
+    "dano": 6,
+    "efectos": [
+      "hemorragia"
+    ],
+    "modos": {
+      "sa": true,
+      "r3": false,
+      "fa": false
+    },
+    "cap": {
+      "valor": 5,
+      "max": 5,
+      "tipo": "C"
+    },
+    "explosivo": false,
+    "porKg": false,
+    "kg": 1,
+    "aturdeAuto": false,
+    "etiquetas": "",
+    "alcance": "",
+    "cantidad": 1,
+    "equipada": true,
+    "cargaTeatral": false,
+    "accesorios": {
+      "mira": 0,
+      "holografica": false,
+      "laser": false,
+      "nocturna": false,
+      "silenciador": false,
+      "agarre": false,
+      "linterna": false,
+      "lanzagranadas": false
+    },
+    "descripcion": ""
+  }
+}

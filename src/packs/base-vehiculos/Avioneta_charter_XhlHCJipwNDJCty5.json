@@ -1,0 +1,56 @@
+{
+  "_id": "XhlHCJipwNDJCty5",
+  "_key": "!actors!XhlHCJipwNDJCty5",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Avioneta chárter",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg"
+    }
+  },
+  "name": "Avioneta chárter",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 2,
+    "est": 7,
+    "tri": 1,
+    "pas": 19,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 15
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

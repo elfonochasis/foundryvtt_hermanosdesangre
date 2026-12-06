@@ -1,0 +1,186 @@
+{
+  "_id": "wKFXenump4wcAHCM",
+  "_key": "!journal!wKFXenump4wcAHCM",
+  "name": "Hermanos de Sangre · Referencia rápida",
+  "pages": [
+    {
+      "_id": "eUYgkdM8OiiydEDq",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.eUYgkdM8OiiydEDq",
+      "name": "Resolver la Situación",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>3d6 + Capacidad ≥ Dificultad. Normal 12. Falla por 1-3: el DJ puede dar un éxito parcial o un éxito con precio. Tres unos: fallo crítico. Cada 6 en un éxito: 1 punto de Efecto. Enfrentada: 12 + Capacidad del rival. Competición: gana el mayor margen. Cooperar: −1 por ayudante con nivel 2 o más.</p><table><thead><tr><th>Dificultad</th><th>Estimación</th></tr></thead><tbody><tr><td>8-9</td><td>Muy fácil</td></tr><tr><td>10-11</td><td>Fácil</td></tr><tr><td>12-13</td><td>Normal</td></tr><tr><td>14-15</td><td>Difícil</td></tr><tr><td>16-17</td><td>Muy difícil</td></tr><tr><td>18</td><td>Prácticamente imposible</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "A8rQcIWzTl18GEWP",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.A8rQcIWzTl18GEWP",
+      "name": "Disparos",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Alcance</th><th>Dificultad</th><th>Distancia</th></tr></thead><tbody><tr><td>Bocajarro</td><td>10</td><td>< 2 m</td></tr><tr><td>Corto</td><td>12</td><td>2-20 m</td></tr><tr><td>Medio</td><td>14</td><td>21-100 m</td></tr><tr><td>Largo</td><td>16</td><td>101-300 m</td></tr><tr><td>Extremo</td><td>18</td><td>301-600 m</td></tr></tbody></table><p>Cobertura +1/+2/+3 · Blanco a la carrera +1 · Tirador caminando o en vehículo +2, corriendo +3 · Penumbra +1, oscuridad +2 · Blanco pequeño +1 a +4 · Localizado +2 · Apuntar −1 por asalto (máx. 3, mínimo 10).</p><p>Ráfaga de tres: +1D. Rociada: mín. 5 balas, −1 y +1D, +1D por cada 5 balas más (máx. 5D). Zona mortal: 5 balas por blanco, +1 acumulativo por blanco; con 10 balas, +1D.</p>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "hcoRg1kHwVtDYFZq",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.hcoRg1kHwVtDYFZq",
+      "name": "Localizaciones",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Zona</th><th>Efectos</th></tr></thead><tbody><tr><td>Cabeza</td><td>Aturdir, Punto vital</td></tr><tr><td>Brazo</td><td>Tullir</td></tr><tr><td>Pierna</td><td>Desjarretar, Derribar</td></tr><tr><td>Torso</td><td>Punto vital</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "hwCqtCyAZDgfccPL",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.hwCqtCyAZDgfccPL",
+      "name": "Monitor de Estado",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Casillas</th><th>Estado</th><th>Efecto</th></tr></thead><tbody><tr><td>1-4</td><td>Sano</td><td>—</td></tr><tr><td>5</td><td>Herido</td><td>+1 Dificultad</td></tr><tr><td>6</td><td>Herido grave</td><td>+2 Dificultad</td></tr><tr><td>7</td><td>Incapacitado</td><td>Fuera de combate (Esforzarse 12 para seguir consciente)</td></tr><tr><td>8</td><td>Muerto</td><td>—</td></tr></tbody></table><p>Curación por casilla: Sano 1 día · Herido 2 · Grave 4 · Incapacitado 8. Sin reposo, el doble; con médico, la mitad. Primeros auxilios: Tratar 12 + casillas tachadas; cura un nivel o un estado.</p>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "6GoYNY1jCiLGqM9K",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.6GoYNY1jCiLGqM9K",
+      "name": "Otros daños",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Fuente</th><th>Daño</th></tr></thead><tbody><tr><td>Caída</td><td>1D cada 2 m a partir de 2 m</td></tr><tr><td>Fuego</td><td>1D (cocina) a 5D (lava, químico)</td></tr><tr><td>Electricidad</td><td>2D (batería) a 6D (rayo, alta tensión) por asalto</td></tr><tr><td>Sin comida / sin agua</td><td>1 / 2 casillas por día</td></tr><tr><td>Asfixia</td><td>15 asaltos; luego Esforzarse desde 8 y +1 cada 5; 1 punto por asalto</td></tr></tbody></table><table><thead><tr><th>Explosivo</th><th>Área</th></tr></thead><tbody><tr><td>Hasta 5D</td><td>Bocajarro</td></tr><tr><td>6D-10D</td><td>Corto</td></tr><tr><td>11D-20D</td><td>Medio</td></tr><tr><td>21D-30D</td><td>Largo</td></tr><tr><td>31D-40D</td><td>Extremo</td></tr><tr><td>41D+</td><td>Kilómetros</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "FbkC5L2hsYYJ0EOT",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.FbkC5L2hsYYJ0EOT",
+      "name": "Persecuciones",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Distancia: Corta, Media, Larga, Extrema. Perseguir/Evadir: Moverse (a pie) u Operar (vehículos) enfrentado. Desde el 5.º asalto a pie, la diferencia de Esforzarse ajusta la Dificultad; en vehículos, la de Velocidad. Adelantar, Empujar y Cerrar el paso solo a Distancia Corta (Empujar y Cerrar comparan Estructura).</p><table><thead><tr><th>Modificador</th><th>+0</th><th>+1</th><th>+2</th><th>+3</th></tr></thead><tbody><tr><td>Terreno</td><td>Carretera</td><td>Pista</td><td>Agreste</td><td>Campo a través</td></tr><tr><td>Tráfico</td><td>Ligero</td><td>Moderado</td><td>Denso</td><td>Muy denso</td></tr><tr><td>Visibilidad</td><td>Buena</td><td>Mala</td><td>Muy mala</td><td>Nula</td></tr><tr><td>Clima</td><td>Despejado</td><td>Tormenta</td><td>Tropical</td><td>Huracán</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "7HATLHs9jwPSnirF",
+      "_key": "!journal.pages!wKFXenump4wcAHCM.7HATLHs9jwPSnirF",
+      "name": "Drama, KAG y Avance",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>Drama (máx. 3): repetir un dado por punto (también daño e iniciativa) o cancelar un punto de Daño por punto. KAG: contactos por sesión (4+ PJ: 1, 2-3: 2, 1: 4). Avance por misión: +1 Capacidad (hasta 4) 1 punto, de 4 a 5 2 puntos, idioma 2, Habilidad de tu entrenamiento 3, de otro 6.</p>",
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

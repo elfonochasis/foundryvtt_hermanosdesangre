@@ -1,0 +1,170 @@
+{
+  "_id": "1dd2LVeF2HeQKgFK",
+  "_key": "!tables!1dd2LVeF2HeQKgFK",
+  "name": "Defectos",
+  "img": "systems/hermanos-de-sangre/icons/ui/dado.svg",
+  "description": "",
+  "formula": "2d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "iHPRUJYEhaDFDyHb",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.iHPRUJYEhaDFDyHb",
+      "type": "text",
+      "text": "Cruel: disfruta haciendo daño",
+      "name": "Cruel: disfruta haciendo daño",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "Jd8YPkowU4ZV4Vgd",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.Jd8YPkowU4ZV4Vgd",
+      "type": "text",
+      "text": "Terco: no atiende a razones",
+      "name": "Terco: no atiende a razones",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "PHAKC7jsGewBFgDO",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.PHAKC7jsGewBFgDO",
+      "type": "text",
+      "text": "Pesimista: espera lo peor",
+      "name": "Pesimista: espera lo peor",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "8RoHc4du9eE3A3jk",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.8RoHc4du9eE3A3jk",
+      "type": "text",
+      "text": "Arrogante: se cree mejor que nadie",
+      "name": "Arrogante: se cree mejor que nadie",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "piAuhsUupM0uJjAp",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.piAuhsUupM0uJjAp",
+      "type": "text",
+      "text": "Vago: el mínimo esfuerzo",
+      "name": "Vago: el mínimo esfuerzo",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "IUTyOoG9dJXXP9Wa",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.IUTyOoG9dJXXP9Wa",
+      "type": "text",
+      "text": "Mezquino: poco noble",
+      "name": "Mezquino: poco noble",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "leoQPouEJJpOftqC",
+      "_key": "!tables.results!1dd2LVeF2HeQKgFK.leoQPouEJJpOftqC",
+      "type": "text",
+      "text": "Corrupto: cae en los vicios",
+      "name": "Corrupto: cae en los vicios",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

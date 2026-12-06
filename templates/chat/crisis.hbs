@@ -1,0 +1,9 @@
+<div class="hds-card hds-crisis tema-{{tema}}">
+  <header class="hds-card-cabecera">
+    <img class="hds-card-img" src="{{img}}" alt="">
+    <div><p class="hds-card-cap">Crisis {{#if situacion}}· {{situacion}}{{/if}}</p><h3>{{nombre}}: {{crisis.label}}</h3></div>
+  </header>
+  <div class="hds-crisis-cuerpo"><div class="hds-dados">{{{dadoHtml}}}</div><p>{{crisis.desc}}</p></div>
+  <p class="hds-card-pie">Duración: <b>{{minutos}} minuto(s)</b>. Mientras tenga la casilla de Crisis, −4 a sus RlS. Un aliado puede intentar «¡Arriba, soldado!».</p>
+  <footer class="hds-aplicar"><button type="button" data-accion="arriba" data-uuid="{{actor}}"><i class="fa-solid fa-hand"></i> ¡Arriba, soldado!</button></footer>
+</div>

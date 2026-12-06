@@ -1,0 +1,118 @@
+<div class="hds-drop hds-marco hds-parque">
+  <header class="hds-cabecera">
+    <figure class="hds-retrato" data-action="imagen" data-tooltip="Cambiar imagen">
+      <img src="{{actor.img}}" alt="{{actor.name}}">
+      <figcaption class="hds-placa">{{estadoTxt}}</figcaption>
+    </figure>
+    <div class="hds-identidad">
+      <p class="hds-sobretitulo"><span class="hds-cinta">{{textos.vehiculo}}</span> <span>{{lookup tipos system.tipo}}</span></p>
+      <input class="hds-nombre" type="text" name="name" value="{{actor.name}}" {{#unless editable}}disabled{{/unless}}>
+      <div class="hds-id-campos">
+        <label><span>Tipo</span><select name="system.tipo">{{#each tipos}}<option value="{{@key}}" {{hdsSel @key ../system.tipo}}>{{this}}</option>{{/each}}</select></label>
+        <label><span>Rasgos</span><input type="text" name="system.rasgos" value="{{system.rasgos}}" placeholder="Puede ser eléctrico, anclaje de arma pesada…"></label>
+      </div>
+    </div>
+    <div class="hds-sello" aria-hidden="true">{{amb.sello}}</div>
+  </header>
+
+  <div class="hds-cuerpo">
+    {{> hds-nav}}
+    <div class="hds-paneles">
+      <section class="hds-tab {{tab.ficha}}" data-group="primary" data-tab="ficha">
+        <div class="hds-stats-vehiculo">
+          <label data-tooltip="Velocidad (0-5) · {{velKmh}}"><span>VEL</span><input type="number" name="system.vel" value="{{system.vel}}" min="0" max="6"><small>efectiva {{system.velEf}}</small></label>
+          <label data-tooltip="Estructura: peso y tamaño (0-10)"><span>EST</span><input type="number" name="system.est" value="{{system.est}}" min="0" max="12"></label>
+          <label data-tooltip="Tripulación necesaria"><span>TRI</span><input type="number" name="system.tri" value="{{system.tri}}" min="0"></label>
+          <label data-tooltip="Pasajeros"><span>PAS</span><input type="number" name="system.pas" value="{{system.pas}}" min="0"></label>
+          <label data-tooltip="Blindaje (0-5)"><span>BLI</span><input type="number" name="system.bli" value="{{system.bli}}" min="0" max="8"><small>efectivo {{system.bliEf}}</small></label>
+        </div>
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Monitor del vehículo</span><small class="hds-estado-txt e-{{system.estado}}">{{estadoTxt}}</small></h2>
+          <div class="hds-monitor-etiquetas" style="grid-template-columns: repeat({{system.estructura.max}}, minmax(0, 1fr))">
+            <span style="grid-column: span {{system.casillasSin}}">Sin daños</span>{{#each casillasEstado}}<span class="c-{{estado.id}}" data-tooltip="{{estado.label}}: {{estado.desc}}">{{estado.corto}}</span>{{/each}}
+          </div>
+          <div class="hds-monitor hds-monitor-estructura" style="grid-template-columns: repeat({{system.estructura.max}}, minmax(0, 1fr))">
+            {{#each casillas}}
+            <button type="button" class="hds-casilla c-sano {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="estructura" data-tooltip="Sin daños"><span class="hds-tacha"></span></button>
+            {{/each}}
+            {{#each casillasEstado}}
+            <button type="button" class="hds-casilla c-{{estado.id}} inicio {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="estructura" data-tooltip="{{estado.label}}: {{estado.desc}}"><span class="hds-tacha"></span></button>
+            {{/each}}
+          </div>
+          <p class="hds-pie">Casillas sin daños = Estructura + 4. Mejoras: Blindaje {{hdsFmt system.mejoras.blindaje}}, Velocidad {{hdsFmt system.mejoras.potencia}}{{#if system.mejoras.chapuza}} · <b>chapuza</b>: aguanta hasta un fallo crítico o 3 puntos de daño{{/if}}.</p>
+          <div class="hds-barra-acciones">
+            <a class="hds-boton" data-action="taller" data-tipo="reparar"><i class="fa-solid fa-wrench"></i> Reparar</a>
+            <a class="hds-boton" data-action="taller" data-tipo="blindar"><i class="fa-solid fa-shield"></i> Blindar (12)</a>
+            <a class="hds-boton" data-action="taller" data-tipo="potencia"><i class="fa-solid fa-gauge-high"></i> Más potencia (14)</a>
+          </div>
+        </div>
+        <div class="hds-dos-col">
+          <div class="hds-bloque hds-tripulacion">
+            <h2 class="hds-titulo"><span>Tripulación</span><small>{{plazas}}</small></h2>
+            <ol>
+              <li class="rol">Piloto</li>
+              {{#if piloto}}<li class="hds-tripulante"><img src="{{piloto.img}}" alt=""><a data-action="abrirTripulante" data-uuid="{{piloto.uuid}}">{{piloto.name}}</a><a class="hds-x" data-action="quitarTripulante" data-uuid="{{piloto.uuid}}"><i class="fa-solid fa-xmark"></i></a></li>
+              {{else}}<li class="hds-vacio">Arrastra un actor: el primero será el piloto.</li>{{/if}}
+              {{#if artillero}}<li class="rol">Artillero</li><li class="hds-tripulante"><img src="{{artillero.img}}" alt=""><a data-action="abrirTripulante" data-uuid="{{artillero.uuid}}">{{artillero.name}}</a><a class="hds-x" data-action="quitarTripulante" data-uuid="{{artillero.uuid}}"><i class="fa-solid fa-xmark"></i></a></li>{{/if}}
+              <li class="rol">Ocupantes</li>
+              {{#each ocupantes}}<li class="hds-tripulante"><img src="{{img}}" alt=""><a data-action="abrirTripulante" data-uuid="{{uuid}}">{{name}}</a><a class="hds-x" data-action="quitarTripulante" data-uuid="{{uuid}}"><i class="fa-solid fa-xmark"></i></a></li>{{else}}<li class="hds-vacio">—</li>{{/each}}
+            </ol>
+            <p class="hds-pie">Mayús al soltar: artillero. Dentro de cabina cerrada: cobertura 3/4.</p>
+          </div>
+          <div class="hds-bloque">
+            <h2 class="hds-titulo"><span>Ajustes</span></h2>
+            <label class="hds-campo"><span>Velocidad actual (accidentes)</span><input type="number" name="system.velActual" value="{{hdsVal system.velActual}}" min="0" max="6" placeholder="{{system.velEf}}"></label>
+            <label class="hds-campo"><span>Reduce penalización de terreno</span><input type="number" name="system.terrenoReduce" value="{{system.terrenoReduce}}" min="0" max="3"></label>
+            {{#if aereo}}<label class="hds-check"><input type="checkbox" name="system.contramedidas" {{hdsCheck system.contramedidas}}> Contramedidas</label>{{/if}}
+          </div>
+        </div>
+      </section>
+
+      <section class="hds-tab {{tab.maniobras}}" data-group="primary" data-tab="maniobras">
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Maniobras</span><small>Operar del piloto vs. Operar del rival</small></h2>
+          <p class="hds-pie">Marca como objetivo el vehículo rival: se comparan Velocidad o Estructura automáticamente.</p>
+          <div class="hds-maniobras">
+            {{#each maniobras}}
+            <a class="hds-maniobra" data-action="maniobra" data-maniobra="{{k}}"><b>{{label}}</b><small>{{desc}}{{#if corta}} · Distancia Corta{{/if}}</small></a>
+            {{/each}}
+          </div>
+        </div>
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Incidentes</span></h2>
+          <div class="hds-maniobras">
+            <a class="hds-maniobra peligro" data-action="accidente"><b>Accidente</b><small>Vuelco: Velocidad + 1 · Choque: suma de Velocidades</small></a>
+            <a class="hds-maniobra peligro" data-action="atropellar"><b>Atropellar</b><small>Daño igual a la Estructura, sin Blindaje</small></a>
+            <a class="hds-maniobra peligro" data-action="saltar"><b>Saltar en marcha</b><small>Moverse 12 + Velocidad o 1D × Velocidad</small></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="hds-tab {{tab.armamento}}" data-group="primary" data-tab="armamento">
+        <div class="hds-bloque">
+          <h2 class="hds-titulo"><span>Armamento integrado</span>{{#if editable}}<a class="hds-titulo-accion" data-action="crear" data-type="arma" data-subtipo="vehiculo" data-nombre="Arma de vehículo"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+          <ol class="hds-armas">
+            {{#each armas}}
+            <li class="hds-arma" data-item-id="{{id}}" data-drag-item="{{id}}">
+              <a class="hds-arma-img" data-action="disparar" data-tooltip="Disparar con Operar del artillero o piloto"><img src="{{img}}" alt=""></a>
+              <div class="hds-arma-nombre"><a data-action="disparar">{{name}}</a><small>{{tipo}}{{#if efectos}} · {{efectos}}{{/if}}</small></div>
+              <dl class="hds-arma-stats"><div><dt>Daño</dt><dd>{{dano}}</dd></div><div><dt>AE</dt><dd>{{ae}}</dd></div><div><dt>Modo</dt><dd>{{modos}}</dd></div></dl>
+              <div class="hds-arma-extra">{{#if municion}}<a class="hds-municion" data-action="recargar"><b>{{municion.valor}}/{{municion.max}}</b></a>{{/if}}</div>
+              {{#if @root.editable}}<div class="hds-controles"><a data-action="editar"><i class="fa-solid fa-pen"></i></a><a data-action="borrar"><i class="fa-solid fa-trash"></i></a></div>{{/if}}
+            </li>
+            {{else}}<li class="hds-vacio">Sin armamento. Arrastra armas de vehículo, misiles o bombas.</li>{{/each}}
+          </ol>
+        </div>
+      </section>
+
+      <section class="hds-tab {{tab.notas}}" data-group="primary" data-tab="notas">
+        <div class="hds-bloque">
+          <prose-mirror name="system.notas" value="{{system.notas}}" toggled data-document-uuid="{{actor.uuid}}">{{{notas}}}</prose-mirror>
+        </div>
+        <label class="hds-campo"><span>Ambientación de la hoja</span>
+          <select name="system.ambientacion">{{#each ambientaciones}}<option value="{{k}}" {{hdsSel k @root.source.ambientacion}}>{{label}}</option>{{/each}}</select>
+        </label>
+      </section>
+    </div>
+  </div>
+</div>

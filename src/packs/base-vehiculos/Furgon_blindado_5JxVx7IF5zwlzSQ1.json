@@ -1,0 +1,56 @@
+{
+  "_id": "5JxVx7IF5zwlzSQ1",
+  "_key": "!actors!5JxVx7IF5zwlzSQ1",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-furgon.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Furgón blindado",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-furgon.svg"
+    }
+  },
+  "name": "Furgón blindado",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "terrestre",
+    "vel": 3,
+    "est": 5,
+    "tri": 1,
+    "pas": 2,
+    "bli": 3,
+    "velActual": null,
+    "estructura": {
+      "value": 13
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

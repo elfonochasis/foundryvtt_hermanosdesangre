@@ -1,0 +1,34 @@
+{
+  "_id": "GnXnjrjxjLtihPfb",
+  "_key": "!items!GnXnjrjxjLtihPfb",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-bomba.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Artificiero",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Apoyo",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "−2 para detectar o desactivar explosivos y tardas la mitad en desactivarlos.",
+    "situacionales": [
+      {
+        "capacidades": "detectar, construir",
+        "tipo": "dif",
+        "valor": -2,
+        "condicion": "encontrar o desactivar explosivos"
+      }
+    ],
+    "descripcion": "<p>−2 para detectar o desactivar explosivos y tardas la mitad en desactivarlos.</p><p><i>Aparece como modificador opcional en el diálogo de RlS.</i></p>"
+  }
+}

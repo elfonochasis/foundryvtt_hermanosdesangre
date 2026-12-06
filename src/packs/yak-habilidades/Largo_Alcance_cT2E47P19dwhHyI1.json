@@ -1,0 +1,27 @@
+{
+  "_id": "cT2E47P19dwhHyI1",
+  "_key": "!items!cT2E47P19dwhHyI1",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-mira.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Largo Alcance",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Heiho (へいほ)",
+    "ambientacion": "yakuza",
+    "clave": "",
+    "resumen": "Apuntando, dobla la distancia máxima del último rango de alcance de tu arma de fuego.",
+    "situacionales": [],
+    "descripcion": "<p>Apuntando, dobla la distancia máxima del último rango de alcance de tu arma de fuego.</p>"
+  }
+}

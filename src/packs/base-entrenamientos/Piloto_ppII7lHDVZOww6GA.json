@@ -1,0 +1,36 @@
+{
+  "_id": "ppII7lHDVZOww6GA",
+  "_key": "!items!ppII7lHDVZOww6GA",
+  "img": "systems/hermanos-de-sangre/icons/items/ent-piloto.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Piloto",
+  "type": "entrenamiento",
+  "system": {
+    "ambientacion": "base",
+    "capacidades": [
+      "conocer",
+      "detectar",
+      "operar"
+    ],
+    "habilidades": [
+      "Bueno en lo Suyo",
+      "Conducción de Combate",
+      "Contención",
+      "Grand Theft Auto",
+      "Sacar el Máximo Partido"
+    ],
+    "lema": "Si tiene motor, lo llevo.",
+    "descripcion": "<p>Capaces de conducir o pilotar casi cualquier cosa al límite.</p><p><b>Capacidades:</b> reparte 6 puntos de Avance entre ellas (máximo 5 por Capacidad). Elige una Habilidad Especial gratis de su lista.</p><p><i>Hermanos de Sangre</i></p>"
+  }
+}

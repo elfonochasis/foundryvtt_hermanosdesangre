@@ -1,0 +1,210 @@
+{
+  "_id": "UOylocAeA8bEfe10",
+  "_key": "!journal!UOylocAeA8bEfe10",
+  "name": "Blood of the Yakuza · El mundo de la Yakuza",
+  "pages": [
+    {
+      "_id": "byZcAeCArELSdwlS",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.byZcAeCArELSdwlS",
+      "name": "El camino extremo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>La Yakuza (gokudō) nace de samuráis desmovilizados en el periodo Edo y se convierte en una red de clanes con disciplina férrea, códigos de honor y negocios legales e ilegales. Se ven a sí mismos como una «organización caballerosa» (ninkyō dantai); la policía los llama bōryokudan, «grupo violento».</p><p>Cada clan es una familia: el <b>oyabun</b> (padre) y sus <b>kobun</b> (hijos), atados por el <b>giri</b>, la deuda de lealtad.</p>",
+        "format": 1
+      },
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "7XKgKv3qdZi3HmFR",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.7XKgKv3qdZi3HmFR",
+      "name": "Jerarquía",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Rango</th><th>Papel</th></tr></thead><tbody><tr><td>Kumichō / Oyabun</td><td>Jefe del clan</td></tr><tr><td>Wakagashira</td><td>Número dos; transmite las órdenes para proteger al jefe</td></tr><tr><td>Saikō-kanbu</td><td>Ejecutivos sénior con regiones a su cargo</td></tr><tr><td>Kanbu</td><td>Jefes de grupo, sargentos</td></tr><tr><td>Wakashu</td><td>Soldados (la gran mayoría)</td></tr><tr><td>Jiyunkouseiin</td><td>Hermanos menores, aspirantes</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "5Kh3eJtL88lepGKT",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.5Kh3eJtL88lepGKT",
+      "name": "Negocios",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Impuesto de protección (mikajime-ryō, cobrado por costumbre el día 3) y extorsión a grandes empresas.</li><li>Konbini y máquinas expendedoras «protegidas».</li><li>Metanfetamina, contrabando y tráfico de armas (muy escasas: los yakuza no las llevan encima).</li><li>Pachinko y apuestas que esquivan la ley con premios canjeables.</li><li>Clubes de hostess, prostitución y pornografía, con chantajes incluidos.</li><li>Préstamos usureros (yamikin, sara-kin) y tapaderas legales.</li></ul>",
+        "format": 1
+      },
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "F8T9vWjbCoQnnn6L",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.F8T9vWjbCoQnnn6L",
+      "name": "Rituales",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Ritual</th><th>Qué es</th></tr></thead><tbody><tr><td>Irezumi</td><td>Tatuaje tradicional de cuerpo completo, oculto bajo la ropa; se muestra al apostar</td></tr><tr><td>Sakazukigoto</td><td>Intercambio de copas de sake que sella el vínculo oyabun-kobun</td></tr><tr><td>Yubitsume</td><td>Cortarse una falange del meñique como disculpa</td></tr><tr><td>Hamonjo</td><td>Expulsión del clan</td></tr><tr><td>Zetsuenjo</td><td>Expulsión irreversible; entre clanes, declaración de guerra</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "XpQFupCcLOnuBcWZ",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.XpQFupCcLOnuBcWZ",
+      "name": "Clanes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Clan</th><th>Rasgos</th></tr></thead><tbody><tr><td>Yamaguchi-gumi</td><td>El mayor; Kobe; muy internacional; prohíbe la droga</td></tr><tr><td>Sumiyoshi-kai</td><td>Federación de Tokio con disputas internas</td></tr><tr><td>Inagawa-kai</td><td>Tokio; pirámide disciplinada; préstamos y construcción</td></tr><tr><td>Aizukotetsu-kai</td><td>Kioto; federación de Kansai, frente unido ante el exterior</td></tr><tr><td>Kokuryū-kai</td><td>Dragón Negro: ultranacionalista y violento</td></tr></tbody></table><p>Crea tus propios clanes: los sufijos -gumi, -kai, -ikka y -rengō indican grupo, asociación, familia o federación.</p>",
+        "format": 1
+      },
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "wWHhmIbVc4WWqqBP",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.wWHhmIbVc4WWqqBP",
+      "name": "Pronunciación",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Las vocales suenan como en castellano.</li><li>La «r» siempre suave (como en «amarillo»).</li><li>«sh» como en inglés; «j» parecida a «ll»; «z» como una «s» sonora; «h» ligeramente aspirada.</li></ul>",
+        "format": 1
+      },
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "RcXtjK9LB9r5jcQO",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.RcXtjK9LB9r5jcQO",
+      "name": "Reglas activas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<table><thead><tr><th>Regla</th><th>Efecto</th></tr></thead><tbody><tr><td>John Woo</td><td>Disparos SA hasta tu Disparar; +1 a la Dificultad tras el primero</td></tr><tr><td>«Beat» Takeshi</td><td>1 Drama cancela todo el daño menos 1, que el Blindaje no para</td></tr><tr><td>Takashi Miike</td><td>Recarga fuera de cámara; el DJ paga 1 Drama para dejarte sin balas</td></tr></tbody></table>",
+        "format": 1
+      },
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "ULlecNDmmqgKlwRe",
+      "_key": "!journal.pages!UOylocAeA8bEfe10.ULlecNDmmqgKlwRe",
+      "name": "Filmografía",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<ul><li>Outrage I-III · Sonatine · Brother (Takeshi Kitano)</li><li>Shinjuku Outlaw · Bodyguard Kiba · Full Metal Yakuza (Takashi Miike)</li><li>Onibi (Rokuro Mochizuki)</li><li>Drunken Angel (Akira Kurosawa)</li><li>Youth of the Beast (Seijun Suzuki)</li><li>Giri/Haji (serie)</li><li>La saga de videojuegos Yakuza / Like a Dragon</li></ul>",
+        "format": 1
+      },
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

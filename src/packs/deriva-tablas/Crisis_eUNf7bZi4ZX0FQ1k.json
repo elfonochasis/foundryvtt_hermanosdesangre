@@ -1,0 +1,149 @@
+{
+  "_id": "eUNf7bZi4ZX0FQ1k",
+  "_key": "!tables!eUNf7bZi4ZX0FQ1k",
+  "name": "Crisis",
+  "img": "systems/hermanos-de-sangre/icons/ui/psique.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "TfQIfeyoG8njiCmY",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.TfQIfeyoG8njiCmY",
+      "type": "text",
+      "text": "Catatonia: paralizado 1d6 minutos",
+      "name": "Catatonia: paralizado 1d6 minutos",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "IrPQHCB9iMbQck66",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.IrPQHCB9iMbQck66",
+      "type": "text",
+      "text": "Desmayo: 1d6 minutos; si la causa sigue, nueva crisis",
+      "name": "Desmayo: 1d6 minutos; si la causa sigue, nueva crisis",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "p9BT2p01cIpA0LA0",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.p9BT2p01cIpA0LA0",
+      "type": "text",
+      "text": "Histeria: 1d6 minutos sin poder hacer otra cosa",
+      "name": "Histeria: 1d6 minutos sin poder hacer otra cosa",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "ihCxkck3WgDG3v4q",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.ihCxkck3WgDG3v4q",
+      "type": "text",
+      "text": "Huida: escapa sin medir el peligro 1d6 minutos",
+      "name": "Huida: escapa sin medir el peligro 1d6 minutos",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "9umb00TJjYspWlnj",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.9umb00TJjYspWlnj",
+      "type": "text",
+      "text": "Furia: ataca la causa hasta que desaparezca o 1d6 minutos",
+      "name": "Furia: ataca la causa hasta que desaparezca o 1d6 minutos",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    },
+    {
+      "_id": "IwrpITHj4oGwTb0A",
+      "_key": "!tables.results!eUNf7bZi4ZX0FQ1k.IwrpITHj4oGwTb0A",
+      "type": "text",
+      "text": "Delirio: actúa como si la causa no existiera 1d6 minutos",
+      "name": "Delirio: actúa como si la causa no existiera 1d6 minutos",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": "hermanos-de-sangre",
+        "systemVersion": "1.0.0"
+      }
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  }
+}

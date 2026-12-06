@@ -1,0 +1,27 @@
+{
+  "_id": "3ZHDsoZ2yhAgg2BG",
+  "_key": "!items!3ZHDsoZ2yhAgg2BG",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-prismaticos.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Observador",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Tirador",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Si ves al enemigo y guías a tus compañeros, su Dificultad para dispararle baja 1.",
+    "situacionales": [],
+    "descripcion": "<p>Si ves al enemigo y guías a tus compañeros, su Dificultad para dispararle baja 1.</p>"
+  }
+}

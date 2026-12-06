@@ -1,0 +1,27 @@
+{
+  "_id": "3vB7ycAccBAGsHhh",
+  "_key": "!items!3vB7ycAccBAGsHhh",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-perro.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "K9: Ataque Coordinado",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Instructor K9",
+    "ambientacion": "base",
+    "clave": "",
+    "resumen": "Entrenamiento extra: tú y tu K9 podéis usar los puntos de Efecto del otro.",
+    "situacionales": [],
+    "descripcion": "<p>Entrenamiento extra: tú y tu K9 podéis usar los puntos de Efecto del otro.</p>"
+  }
+}

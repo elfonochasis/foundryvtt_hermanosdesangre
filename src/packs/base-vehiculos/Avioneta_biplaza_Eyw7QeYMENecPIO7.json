@@ -1,0 +1,56 @@
+{
+  "_id": "Eyw7QeYMENecPIO7",
+  "_key": "!actors!Eyw7QeYMENecPIO7",
+  "img": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "prototypeToken": {
+    "name": "Avioneta biplaza",
+    "actorLink": false,
+    "disposition": -1,
+    "bar1": {
+      "attribute": "estructura"
+    },
+    "texture": {
+      "src": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg"
+    }
+  },
+  "name": "Avioneta biplaza",
+  "type": "vehiculo",
+  "system": {
+    "ambientacion": "",
+    "tipo": "aereo",
+    "vel": 1,
+    "est": 6,
+    "tri": 1,
+    "pas": 3,
+    "bli": 1,
+    "velActual": null,
+    "estructura": {
+      "value": 14
+    },
+    "contramedidas": false,
+    "terrenoReduce": 0,
+    "mejoras": {
+      "blindaje": 0,
+      "potencia": 0,
+      "chapuza": false
+    },
+    "piloto": "",
+    "artillero": "",
+    "ocupantes": [],
+    "rasgos": "",
+    "notas": ""
+  }
+}

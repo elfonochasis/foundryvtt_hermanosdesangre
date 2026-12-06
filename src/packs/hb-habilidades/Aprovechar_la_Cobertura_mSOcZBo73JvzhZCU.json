@@ -1,0 +1,27 @@
+{
+  "_id": "mSOcZBo73JvzhZCU",
+  "_key": "!items!mSOcZBo73JvzhZCU",
+  "img": "systems/hermanos-de-sangre/icons/items/hab-cobertura.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "hermanos-de-sangre",
+    "systemVersion": "1.0.0"
+  },
+  "name": "Aprovechar la Cobertura",
+  "type": "habilidad",
+  "system": {
+    "entrenamiento": "Artista Marcial",
+    "ambientacion": "hardboiled",
+    "clave": "aprovecharCobertura",
+    "resumen": "A cubierto, los modificadores para atacarte o detectarte suben 2 puntos.",
+    "situacionales": [],
+    "descripcion": "<p>A cubierto, los modificadores para atacarte o detectarte suben 2 puntos.</p><p><i>Automatizada por el sistema.</i></p>"
+  }
+}
