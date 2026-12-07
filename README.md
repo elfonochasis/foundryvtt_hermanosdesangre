@@ -116,6 +116,14 @@ Monitor de Estrés (Tranquilo, Inquieto −1, Nervioso −2, Crisis −4), situa
 
 Las descripciones son resúmenes propios para consultar en mesa: **no sustituyen a los manuales**.
 
+## Soporte y otros sistemas
+
+¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → Hermanos de Sangre → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+
+- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/issues) con las versiones ya rellenadas.
+- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
+- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
+
 ## Desarrollo
 
 ```
