@@ -24,6 +24,9 @@ import { Persecucion } from "./apps/persecucion.mjs";
 import { pedirEstres, sumarEstres } from "./estres.mjs";
 import { generarContacto } from "./apps/kag.mjs";
 import { Reclutamiento } from "./apps/reclutamiento.mjs";
+import { registrarSoporte } from "./soporte.mjs";
+
+registrarSoporte({ id: "hermanos-de-sangre", tipo: "system", titulo: "Hermanos de Sangre", repo: "https://github.com/elfonochasis/foundryvtt_hermanosdesangre" });
 
 Hooks.once("init", () => {
   console.log(`${SYS} | Iniciando Hermanos de Sangre`);
