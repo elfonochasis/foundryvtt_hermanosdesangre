@@ -6,7 +6,7 @@ Sistema para jugar a **Hermanos de Sangre** (The Hills Press), el juego de rol d
 
 Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: la **hoja de personaje del manual** para el juego base (franja roja de portada, celdas rotuladas en rojo, Monitor de estado con corazones pixelados y la segunda página de Equipo de combate e inventario), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
 
-- **Foundry:** v13 · **Idioma:** español · **ID:** `hermanos-de-sangre`
+- **Foundry:** v13 y v14 (verificado en 14) · **Idioma:** español · **ID:** `hermanos-de-sangre`
 
 ## Instalación
 
@@ -105,6 +105,16 @@ Monitor de Estrés (Tranquilo, Inquieto −1, Nervioso −2, Crisis −4), situa
 
 <p align="center"><img src="docs/capturas/psique-expediente.webp" alt="Pestaña Psique de A la deriva" width="600"></p>
 
+## Compatibilidad con Foundry v14
+El mismo paquete funciona en v13 y v14; las diferencias se resuelven en `module/compat.mjs`:
+- **Visibilidad de las tiradas:** en v14 el diálogo de Resolver la Situación usa los nuevos modos de mensaje (público, DJ, a ciegas, solo yo, en personaje) y `ChatMessage.applyMode`; en v13, los modos de tirada clásicos.
+- **Estados de token** registrados con el formato de v14 (objeto por id).
+- **Ventanas separadas:** hojas, diálogos y chat conservan el tema de la ambientación cuando se sacan a otra ventana.
+- Soltar en las hojas lanza `dropActorSheetData`, como las hojas de core, para que los módulos puedan intervenir.
+- Iconos revisados con Font Awesome 7.
+
+Las pruebas (`npm run prueba`) se ejecutan dos veces, simulando la API de v13 y la de v14.
+
 ## Compendios
 
 | Carpeta | Contenido |
@@ -130,7 +140,7 @@ Las descripciones son resúmenes propios para consultar en mesa: **no sustituyen
 cd tools && npm install
 npm run datos       # regenera src/packs y la lista de compendios de system.json
 npm run comprobar   # sintaxis, plantillas, manifiesto, compendios y rutas
-npm run prueba      # ejecuta el código real del sistema en un Foundry simulado (~900 comprobaciones)
+npm run prueba      # ejecuta el código real en un Foundry simulado, con la API de v13 y la de v14
 npm run packs       # compila src/packs → packs (LevelDB)
 npm run capturas    # renderiza las plantillas reales y hace las capturas de docs/
 node iconos.mjs /ruta/a/game-icons   # regenera los iconos

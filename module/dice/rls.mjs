@@ -1,3 +1,4 @@
+import { modosMensaje, aplicarModo } from "../compat.mjs";
 import {
   SYS, CAPACIDADES, ENFRENTADA, ALCANCES, COBERTURAS, VISIBILIDAD, MOV_TIRADOR, TAMANOS, LOCALIZACIONES,
   ARMAS_DOS_MANOS, etiquetaDificultad, GRADOS
@@ -243,7 +244,7 @@ async function dialogo(ctx) {
     maxAtaques: Math.max(1, Math.ceil(ctx.capValor("luchar") / 2)),
     sigiloso: ctx.claves.has("matarEnSilencio"),
     objetivosTxt: ctx.objetivos.map(o => o.nombre).join(", "),
-    modosRoll: Object.entries(CONFIG.Dice.rollModes).map(([k, v]) => ({ k, label: game.i18n.localize(v.label ?? v), sel: k === game.settings.get("core", "rollMode") }))
+    modosRoll: modosMensaje()
   };
   const content = await renderizar("dialogs/rls.hbs", datos);
   return DialogV2().wait({
@@ -375,7 +376,7 @@ export async function rls(actor, opts = {}) {
     speaker: hablante(actor), content, rolls: [roll], sound: CONFIG.sounds.dice,
     flags: { [SYS]: datos }
   };
-  ChatMessage.applyRollMode(msg, f.rollMode ?? game.settings.get("core", "rollMode"));
+  aplicarModo(msg, f.rollMode);
   const mensaje = await ChatMessage.create(msg);
   return { mensaje, filas, datos, exito: filas[0]?.exito, clase: filas[0]?.clase, total: filas[0]?.total, dif: filas[0]?.dif, margen: filas[0]?.margen };
 }

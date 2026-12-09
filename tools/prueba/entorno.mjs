@@ -193,7 +193,23 @@ globalThis.ui = { notifications: { info: () => {}, warn: m => console.warn("AVIS
 globalThis.Hooks = { on() {}, once() {} };
 globalThis.fromUuidSync = u => registro.get(u) ?? null;
 globalThis.fromUuid = async u => registro.get(u) ?? null;
-globalThis.ChatMessage = { create: async d => d, getSpeaker: () => ({}), applyRollMode: () => {} };
+globalThis.ChatMessage = { create: async d => d, getSpeaker: () => ({}), applyRollMode: (d, m) => { d._modo = m; } };
+
+/* Simulación de la generación de Foundry: HDS_FOUNDRY=14 activa la API de v14 (modos de mensaje). */
+export const GENERACION = Number(process.env.HDS_FOUNDRY ?? 13);
+game.release = { generation: GENERACION };
+game.version = `${GENERACION}.0`;
+if (GENERACION >= 14) {
+  delete CONFIG.Dice.rollModes;
+  CONFIG.ChatMessage = { modes: { public: { label: "CHAT.MODES.public" }, gm: { label: "CHAT.MODES.gm" }, blind: { label: "CHAT.MODES.blind" }, self: { label: "CHAT.MODES.self" }, ic: { label: "CHAT.MODES.ic" } } };
+  ajustes.set("core.messageMode", "public");
+  ajustes.delete("core.rollMode");
+  ChatMessage.applyRollMode = () => { throw new Error("applyRollMode está obsoleto en v14"); };
+  ChatMessage.applyMode = (d, m) => {
+    if (!(m in CONFIG.ChatMessage.modes)) throw new Error(`modo desconocido: ${m}`);
+    return { ...d, _modo: m, whisper: m === "public" || m === "ic" ? [] : ["gm"], blind: m === "blind" };
+  };
+}
 
 /** Carga el sistema y registra sus modelos de datos. */
 export async function cargarSistema() {

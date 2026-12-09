@@ -138,5 +138,25 @@ for (const p of sys.packs.filter(p => p.type === "Item")) for (const d of compen
   }
 }
 
+// 7. Compatibilidad v13 / v14 (HDS_FOUNDRY=14 simula la API de v14)
+{
+  const { GENERACION } = await import("./entorno.mjs");
+  const c = await import(`${R}/module/compat.mjs`);
+  check(c.generacion() === GENERACION, `compat: generación ${c.generacion()} ≠ ${GENERACION}`);
+  const modos = c.modosMensaje();
+  check(modos.length >= 4 && modos.filter(m => m.sel).length === 1, `compat v${GENERACION}: selector de visibilidad (${modos.map(m => m.k)})`);
+  const esperado = GENERACION >= 14 ? { gmroll: "gm", blind: "blind", undefined: "public" } : { gm: "gmroll", blindroll: "blindroll", undefined: "publicroll" };
+  for (const [entrada, salida] of Object.entries(esperado)) {
+    const d = c.aplicarModo({ content: "x" }, entrada === "undefined" ? undefined : entrada);
+    check(d._modo === salida && d.content === "x", `compat v${GENERACION}: aplicarModo(${entrada}) → ${d._modo}, esperado ${salida}`);
+  }
+  const { ESTADOS } = await import(`${R}/module/config.mjs`);
+  c.configurarEstados(ESTADOS);
+  const lista = Array.isArray(CONFIG.statusEffects) ? CONFIG.statusEffects : Object.values(CONFIG.statusEffects);
+  check(lista.length === ESTADOS.length && (GENERACION >= 14 ? CONFIG.statusEffects.aturdido?.id === "aturdido" : Array.isArray(CONFIG.statusEffects)), `compat v${GENERACION}: CONFIG.statusEffects`);
+  const html = await (await import(`${R}/module/util.mjs`)).renderizar("dialogs/rls.hbs", { ...(dialogos[0]?.datos ?? {}), modosRoll: modos });
+  check(modos.every(m => html.includes(`value="${m.k}"`)), `compat v${GENERACION}: el diálogo RlS lista los modos`);
+}
+
 if (fallos.length) { console.error(fallos.map(f => `✗ ${f}`).join("\n")); console.error(`${fallos.length} fallos, ${ok} correctas.`); process.exit(1); }
 console.log(`✓ ${ok} comprobaciones del código real correctas.`);

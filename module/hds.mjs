@@ -3,6 +3,7 @@
  * Juego base (operaciones especiales) y hacks: Hard Boiled, Blood of the Yakuza y A la deriva.
  */
 import { SYS, RUTA, ESTADOS, CAPACIDADES } from "./config.mjs";
+import { configurarEstados } from "./compat.mjs";
 import { AMBIENTACIONES, ambientacionMundo, amb, reglaActiva } from "./ambientaciones.mjs";
 import { registrarAjustes } from "./settings.mjs";
 import { PersonajeData, PnjData, VehiculoData } from "./data/actor-models.mjs";
@@ -47,7 +48,7 @@ Hooks.once("init", () => {
   };
   CONFIG.Combat.initiative = { formula: "1d6 + @iniciativa", decimals: 0 };
 
-  CONFIG.statusEffects = ESTADOS.map(e => ({ ...e }));
+  configurarEstados(ESTADOS);
   CONFIG.specialStatusEffects.DEFEATED = "muerto";
 
   const DSC = foundry.applications?.apps?.DocumentSheetConfig ?? globalThis.DocumentSheetConfig;
@@ -78,10 +79,15 @@ Hooks.once("init", () => {
   };
 });
 
-Hooks.once("setup", () => {
+function marcarCuerpo(body) {
   if (!game.settings.get(SYS, "temaInterfaz")) return;
-  const a = amb(ambientacionMundo());
-  document.body.classList.add("hds-ui", `hds-tema-${a.tema}`);
+  body.classList.add("hds-ui", `hds-tema-${amb(ambientacionMundo()).tema}`);
+}
+Hooks.once("setup", () => marcarCuerpo(document.body));
+/* v14: las aplicaciones se pueden separar en ventanas propias; su <body> también lleva el tema */
+Hooks.on("renderApplicationV2", (_app, el) => {
+  const body = el?.ownerDocument?.body;
+  if (body && body !== document.body && !body.classList.contains("hds-ui")) marcarCuerpo(body);
 });
 
 Hooks.once("ready", () => {

@@ -167,6 +167,8 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     let data;
     try { data = JSON.parse(event.dataTransfer.getData("text/plain")); } catch { return; }
     if (!data?.type) return;
+    // Mismo gancho que la hoja de core, para que los módulos puedan vetar o gestionar el soltado
+    if (Hooks.call("dropActorSheetData", this.actor, this, data) === false) return;
     if (data.type === "Item") {
       const item = await Item.implementation.fromDropData(data);
       if (item) return this._soltarItem(item, event);

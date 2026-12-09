@@ -8,7 +8,7 @@
     "packs": "node build-packs.mjs",
     "unpack": "node build-packs.mjs --unpack",
     "comprobar": "node comprobar.mjs",
-    "prueba": "node prueba/pruebas.mjs",
+    "prueba": "node prueba/pruebas.mjs && HDS_FOUNDRY=14 node prueba/pruebas.mjs",
     "capturas": "node capturas/render.mjs && python3 capturas/capturar.py"
   },
   "dependencies": {

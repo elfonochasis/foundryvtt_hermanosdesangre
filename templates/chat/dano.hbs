@@ -12,7 +12,7 @@
   </div>
   <p class="hds-card-pie">{{#if agrupado}}Repetidos: {{grupo}} ×{{repes}} → {{bruto}}{{else}}Dado más alto: {{bruto}}{{/if}}{{#if mitad}} · Desarmado: mitad, redondeando abajo{{/if}}</p>
   {{#if area}}<p class="hds-card-pie hds-area"><i class="fa-solid fa-explosion"></i> Área: {{area}}</p>{{/if}}
-  {{#if ignorarBlindaje}}<p class="hds-card-pie"><i class="fa-solid fa-shield-slash"></i> Punto débil: ignora el Blindaje</p>{{/if}}
+  {{#if ignorarBlindaje}}<p class="hds-card-pie"><i class="fa-solid fa-crosshairs"></i> Punto débil: ignora el Blindaje</p>{{/if}}
   {{#if efectosTxt.length}}<p class="hds-card-pie">Efectos: {{#each efectosTxt}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
   {{#if narrativos.length}}<p class="hds-card-pie">{{#each narrativos}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
   {{#if drama}}<p class="hds-card-pie hds-drama-nota">Drama: {{drama}} dado(s) repetidos</p>{{/if}}
