@@ -1,6 +1,10 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 # Hermanos de Sangre · Foundry VTT
 
-[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_hermanosdesangre%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+[![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_hermanosdesangre?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases/latest)
+![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
+[![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases)
 
 <p align="center"><img src="docs/capturas/pj-expediente.webp" alt="Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado" width="900"></p>
 
