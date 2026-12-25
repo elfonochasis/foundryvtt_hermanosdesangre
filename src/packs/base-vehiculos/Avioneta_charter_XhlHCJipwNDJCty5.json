@@ -1,7 +1,7 @@
 {
   "_id": "XhlHCJipwNDJCty5",
   "_key": "!actors!XhlHCJipwNDJCty5",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/avioneta-charter.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/avioneta-charter.webp"
     }
   },
   "name": "Avioneta chárter",

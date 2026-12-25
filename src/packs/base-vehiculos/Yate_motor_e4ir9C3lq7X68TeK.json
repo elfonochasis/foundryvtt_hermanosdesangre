@@ -1,7 +1,7 @@
 {
   "_id": "e4ir9C3lq7X68TeK",
   "_key": "!actors!e4ir9C3lq7X68TeK",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-yate.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/yate-motor.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-yate.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/yate-motor.webp"
     }
   },
   "name": "Yate (motor)",

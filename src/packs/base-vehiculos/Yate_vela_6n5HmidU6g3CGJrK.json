@@ -1,7 +1,7 @@
 {
   "_id": "6n5HmidU6g3CGJrK",
   "_key": "!actors!6n5HmidU6g3CGJrK",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-velero.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/yate-vela.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-velero.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/yate-vela.webp"
     }
   },
   "name": "Yate (vela)",

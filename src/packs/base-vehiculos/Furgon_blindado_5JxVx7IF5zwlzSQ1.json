@@ -1,7 +1,7 @@
 {
   "_id": "5JxVx7IF5zwlzSQ1",
   "_key": "!actors!5JxVx7IF5zwlzSQ1",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-furgon.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/furgon-blindado.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-furgon.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/furgon-blindado.webp"
     }
   },
   "name": "Furgón blindado",

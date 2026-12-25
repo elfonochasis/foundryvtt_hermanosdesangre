@@ -1,12 +1,12 @@
 {
   "_id": "pbHL9susfzjCsCN0",
   "_key": "!actors!pbHL9susfzjCsCN0",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/bombardero.webp",
   "items": [
     {
       "_id": "XU7klUupSOeDF3aX",
       "_key": "!actors.items!pbHL9susfzjCsCN0.XU7klUupSOeDF3aX",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/ametralladora-pesada-de-vehiculo.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -63,7 +63,7 @@
     {
       "_id": "g6XPWpxzAiPwiVGe",
       "_key": "!actors.items!pbHL9susfzjCsCN0.g6XPWpxzAiPwiVGe",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-bomba.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/bomba.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -140,7 +140,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/bombardero.webp"
     }
   },
   "name": "Bombardero",

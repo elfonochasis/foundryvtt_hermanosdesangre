@@ -4,7 +4,7 @@
  *   cd tools && npm install --no-save @imgly/background-removal-node sharp
  *   node fotos.mjs [nombre…]     # sin nombres: todas las que falten
  *   npm run datos                # enlaza las fotos en los compendios
- * Entrada del catálogo ("buscar" es solo una pista): "Nombre del objeto": { "archivo": "Foto.jpg", "recorte": [x, y, ancho, alto] (0-1, opcional), "directo": true (ya es transparente) }
+ * Entrada del catálogo ("buscar" es solo una pista): "Nombre del objeto": { "archivo": "Foto.jpg", "recorte": [x, y, ancho, alto] (0-1, opcional), "directo": true (ya es transparente), "piezas": n (conserva solo las n manchas mayores; por defecto, todas las que pasen del 1 % de la mayor) }
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -22,6 +22,29 @@ const pedidos = process.argv.slice(2);
 for (const d of [DESTINO, CACHE]) fs.mkdirSync(d, { recursive: true });
 const limpio = t => (t ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 const espera = ms => new Promise(r => setTimeout(r, ms));
+
+/** Borra los restos tenues de fondo y las motas sueltas que deja el recorte. */
+async function limpiar(png, piezas) {
+  const { data: d, info: { width: w, height: h } } = await sharp(png).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  for (let i = 3; i < d.length; i += 4) d[i] = Math.max(0, Math.min(255, Math.round((d[i] - 70) * 255 / 150)));
+  const mancha = new Int32Array(w * h), areas = [0], pila = [];
+  for (let k = 0; k < w * h; k++) {
+    if (mancha[k] || !d[k * 4 + 3]) continue;
+    const n = areas.length;
+    let area = 0;
+    mancha[k] = n;
+    pila.push(k);
+    while (pila.length) {
+      const q = pila.pop(), x = q % w;
+      area++;
+      for (const v of [x ? q - 1 : -1, x < w - 1 ? q + 1 : -1, q - w, q + w]) if (v >= 0 && v < w * h && !mancha[v] && d[v * 4 + 3]) { mancha[v] = n; pila.push(v); }
+    }
+    areas.push(area);
+  }
+  const orden = [...areas].sort((a, b) => b - a), minimo = piezas ? orden[piezas - 1] : orden[0] / 100;
+  for (let k = 0; k < w * h; k++) if (areas[mancha[k]] < minimo) d[k * 4 + 3] = 0;
+  return sharp(d, { raw: { width: w, height: h, channels: 4 } }).png().toBuffer();
+}
 
 async function info(archivo) {
   const f = path.join(CACHE, `${slugFoto(archivo)}.json`);
@@ -57,7 +80,7 @@ for (const [nombre, e] of Object.entries(catalogo)) {
       img = sharp(data).extract({ left: Math.round(x * t.width), top: Math.round(y * t.height), width: Math.round(w * t.width), height: Math.round(h * t.height) });
     }
     let png = await img.png().toBuffer();
-    if (!e.directo) png = Buffer.from(await (await removeBackground(new Blob([png], { type: "image/png" }), { model: "medium" })).arrayBuffer());
+    if (!e.directo) png = await limpiar(Buffer.from(await (await removeBackground(new Blob([png], { type: "image/png" }), { model: "medium" })).arrayBuffer()), e.piezas);
     const objeto = await sharp(png).trim({ background: "#00000000", threshold: 12 }).resize(488, 488, { fit: "inside" }).png().toBuffer();
     await sharp({ create: { width: 512, height: 512, channels: 4, background: "#00000000" } }).composite([{ input: objeto, gravity: "centre" }]).webp({ quality: 86, alphaQuality: 95 }).toFile(salida);
     console.log(`✓ ${nombre}`);

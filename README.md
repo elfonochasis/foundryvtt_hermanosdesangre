@@ -50,6 +50,7 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 - **PNJ:** figurante, secundario o principal. Nivel + especialidades (vacío = usa el Nivel) o Capacidades completas con rango (importante, élite, superior). Notas confidenciales solo para el DJ.
 - **Vehículo:** VEL/EST/TRI/PAS/BLI con valores efectivos por daño, monitor de Estructura + 4 y estados, tripulación por arrastre, maniobras, incidentes, taller y armamento integrado.
 - **Objetos:** arma, blindaje, equipo, Habilidad Especial (con automatización configurable), entrenamiento, contacto, patología y patógeno.
+- **Fotos reales** de las 125 armas, equipos, blindajes y vehículos de los compendios, recortadas sobre fondo transparente (también sirven de token para los vehículos).
 - La navegación se pliega a iconos en ventanas estrechas. Arrastra Capacidades u objetos a la barra de macros.
 
 <p align="center">
@@ -61,6 +62,8 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
   <img src="docs/capturas/combate-kowloon.webp" alt="Pestaña Combate en Hard Boiled" width="440">
   <img src="docs/capturas/especial-irezumi.webp" alt="Pestaña Habilidades en Blood of the Yakuza" width="440">
 </p>
+
+<p align="center"><img src="docs/capturas/fotos.webp" alt="Muestra de las fotos de armas, equipo y vehículos de los compendios" width="900"></p>
 
 ### Resolver la Situación
 - 3d6 + Capacidad contra Dificultad; éxito parcial (falla por 1-3), fallo crítico (tres unos), puntos de Efecto por cada 6.
@@ -151,9 +154,10 @@ npm run prueba      # ejecuta el código real en un Foundry simulado, con la API
 npm run packs       # compila src/packs → packs (LevelDB)
 npm run capturas    # renderiza las plantillas reales y hace las capturas de docs/
 node iconos.mjs /ruta/a/game-icons   # regenera los iconos
+node fotos.mjs      # descarga y recorta las fotos de fotos.json que falten (instrucciones en su cabecera)
 ```
 
 Cada commit en `main` publica una release automáticamente (versión `1.0.<n.º de ejecución>`). Para saltarla, añade `[skip release]` al mensaje.
 
 ## Créditos y licencia
-Hermanos de Sangre © 2020 The Hills Press; hacks de José Manuel Palacios Rodrigo. Proyecto de aficionado sin ánimo de lucro. Iconos de [game-icons.net](https://game-icons.net) (CC BY 3.0), tipografías OFL; detalle en [CREDITS.md](CREDITS.md). Código bajo licencia MIT.
+Hermanos de Sangre © 2020 The Hills Press; hacks de José Manuel Palacios Rodrigo. Proyecto de aficionado sin ánimo de lucro. Iconos de [game-icons.net](https://game-icons.net) (CC BY 3.0), fotos de [Wikimedia Commons](https://commons.wikimedia.org) ([autores y licencias](icons/fotos/CREDITOS.md)), tipografías OFL; detalle en [CREDITS.md](CREDITS.md). Código bajo licencia MIT.

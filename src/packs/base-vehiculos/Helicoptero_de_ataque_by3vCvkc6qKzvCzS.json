@@ -1,12 +1,12 @@
 {
   "_id": "by3vCvkc6qKzvCzS",
   "_key": "!actors!by3vCvkc6qKzvCzS",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/helicoptero-de-ataque.webp",
   "items": [
     {
       "_id": "AoigzPliaq8ejOym",
       "_key": "!actors.items!by3vCvkc6qKzvCzS.AoigzPliaq8ejOym",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/canon-automatico.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -63,7 +63,7 @@
     {
       "_id": "zBqxnRWAMZAHn6Ga",
       "_key": "!actors.items!by3vCvkc6qKzvCzS.zBqxnRWAMZAHn6Ga",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-lanzacohetes.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/lanzacohetes-de-vehiculo.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -138,7 +138,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/helicoptero-de-ataque.webp"
     }
   },
   "name": "Helicóptero de ataque",

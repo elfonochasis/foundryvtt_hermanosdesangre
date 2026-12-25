@@ -1,7 +1,7 @@
 {
   "_id": "O4424OjtZbC21VDL",
   "_key": "!actors!O4424OjtZbC21VDL",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/avion-de-pasajeros.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-avion.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/avion-de-pasajeros.webp"
     }
   },
   "name": "Avión de pasajeros",

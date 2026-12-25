@@ -1,7 +1,7 @@
 {
   "_id": "XPijoVgQw3RGRzXV",
   "_key": "!actors!XPijoVgQw3RGRzXV",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-barco.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/barco-de-pesca-pequeno.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-barco.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/barco-de-pesca-pequeno.webp"
     }
   },
   "name": "Barco de pesca pequeño",

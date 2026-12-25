@@ -1,12 +1,12 @@
 {
   "_id": "eTOb7FHD8V19CDbp",
   "_key": "!actors!eTOb7FHD8V19CDbp",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/helicoptero-de-transporte.webp",
   "items": [
     {
       "_id": "Qvq5BHLCWDcOBQzm",
       "_key": "!actors.items!eTOb7FHD8V19CDbp.Qvq5BHLCWDcOBQzm",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/ametralladora-pesada-de-vehiculo.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -81,7 +81,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/helicoptero-de-transporte.webp"
     }
   },
   "name": "Helicóptero de transporte",

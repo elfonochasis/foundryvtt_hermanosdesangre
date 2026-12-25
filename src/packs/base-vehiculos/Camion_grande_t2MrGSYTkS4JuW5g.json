@@ -1,7 +1,7 @@
 {
   "_id": "t2MrGSYTkS4JuW5g",
   "_key": "!actors!t2MrGSYTkS4JuW5g",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/camion-grande.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/camion-grande.webp"
     }
   },
   "name": "Camión grande",

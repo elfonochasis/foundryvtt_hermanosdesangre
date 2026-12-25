@@ -1,7 +1,7 @@
 {
   "_id": "qu2DRn5Wr07RaCwo",
   "_key": "!actors!qu2DRn5Wr07RaCwo",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/motocicleta-alta-cilindrada.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/motocicleta-alta-cilindrada.webp"
     }
   },
   "name": "Motocicleta (alta cilindrada)",

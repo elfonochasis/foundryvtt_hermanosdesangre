@@ -1,7 +1,7 @@
 {
   "_id": "AQ2NtLXUzqEBF40D",
   "_key": "!actors!AQ2NtLXUzqEBF40D",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/ciclomotor.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/ciclomotor.webp"
     }
   },
   "name": "Ciclomotor",

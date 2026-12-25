@@ -1,7 +1,7 @@
 {
   "_id": "6KgClk1yD2uokCsm",
   "_key": "!actors!6KgClk1yD2uokCsm",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/humvee.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/humvee.webp"
     }
   },
   "name": "HUMVEE",

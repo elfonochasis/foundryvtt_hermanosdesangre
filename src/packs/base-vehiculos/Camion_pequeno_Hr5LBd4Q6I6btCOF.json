@@ -1,7 +1,7 @@
 {
   "_id": "Hr5LBd4Q6I6btCOF",
   "_key": "!actors!Hr5LBd4Q6I6btCOF",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/camion-pequeno.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-camion.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/camion-pequeno.webp"
     }
   },
   "name": "Camión pequeño",
