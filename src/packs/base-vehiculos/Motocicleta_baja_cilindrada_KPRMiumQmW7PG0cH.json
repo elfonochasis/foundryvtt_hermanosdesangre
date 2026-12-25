@@ -1,7 +1,7 @@
 {
   "_id": "KPRMiumQmW7PG0cH",
   "_key": "!actors!KPRMiumQmW7PG0cH",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/motocicleta-baja-cilindrada.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-moto.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/motocicleta-baja-cilindrada.webp"
     }
   },
   "name": "Motocicleta (baja cilindrada)",

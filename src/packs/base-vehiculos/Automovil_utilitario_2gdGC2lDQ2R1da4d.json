@@ -1,7 +1,7 @@
 {
   "_id": "2gdGC2lDQ2R1da4d",
   "_key": "!actors!2gdGC2lDQ2R1da4d",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/automovil-utilitario.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/automovil-utilitario.webp"
     }
   },
   "name": "Automóvil utilitario",

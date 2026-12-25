@@ -1,7 +1,7 @@
 {
   "_id": "4stNHfVQGe2EbwZd",
   "_key": "!actors!4stNHfVQGe2EbwZd",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/suv.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/suv.webp"
     }
   },
   "name": "SUV",

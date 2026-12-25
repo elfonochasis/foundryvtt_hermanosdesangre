@@ -1,7 +1,7 @@
 {
   "_id": "opIWwIOq9yPE3o4M",
   "_key": "!actors!opIWwIOq9yPE3o4M",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-camioneta.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/camioneta.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-camioneta.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/camioneta.webp"
     }
   },
   "name": "Camioneta",

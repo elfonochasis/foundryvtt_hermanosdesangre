@@ -21,3 +21,7 @@ body.hds-ui.hds-tema-expediente { --color-warm-1: #c61f26; }
 body.hds-ui.hds-tema-kowloon { --color-warm-1: #ff2f86; }
 body.hds-ui.hds-tema-irezumi { --color-warm-1: #b3261e; }
 body.hds-ui #combat .combatant.active { box-shadow: inset 3px 0 0 var(--hds-acento, #b3171f); }
+
+/* Fotos recortadas (icons/fotos, fondo transparente): enteras y sobre un papel claro,
+   para que las armas oscuras se vean también en los listados oscuros de Foundry. */
+img[src*="hermanos-de-sangre/icons/fotos/"] { object-fit: contain !important; object-position: center !important; background: radial-gradient(circle, #f4f0e6 35%, #cfc8b8) !important; }

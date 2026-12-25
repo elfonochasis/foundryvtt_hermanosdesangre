@@ -1,7 +1,7 @@
 {
   "_id": "L8mAwS2Yon9rXjMP",
   "_key": "!actors!L8mAwS2Yon9rXjMP",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/helicoptero-civil.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-helicoptero.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/helicoptero-civil.webp"
     }
   },
   "name": "Helicóptero civil",

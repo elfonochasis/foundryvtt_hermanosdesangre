@@ -1,0 +1,513 @@
+{
+  "Ametralladora ligera (7,62)": {
+    "buscar": "M240 machine gun",
+    "archivo": "FN MAG white background.jpg"
+  },
+  "Ametralladora pesada (12,7 mm)": {
+    "buscar": "Browning M2HB",
+    "archivo": "PEO M2E2-QCB HMG.jpg"
+  },
+  "Ametralladora pesada de vehículo": {
+    "buscar": "GAU-19 / M2 vehicle mount",
+    "archivo": "PEO Browning M2 HB Machine Gun.jpg"
+  },
+  "Arco de poleas": {
+    "buscar": "compound bow",
+    "archivo": "Compound Bow full.jpg"
+  },
+  "Ballesta automática": {
+    "buscar": "repeating crossbow",
+    "archivo": "Horton Hunter Supreme by IvE.jpg"
+  },
+  "Bastón largo / Bō": {
+    "buscar": "bo staff",
+    "archivo": "A red oak jō.png"
+  },
+  "Bayoneta": {
+    "buscar": "M9 bayonet",
+    "archivo": "Bayonet-Knife M9 w Scabbard.jpg"
+  },
+  "Bomba": {
+    "buscar": "Mark 82 bomb",
+    "archivo": "Mk-82 profile view picture.jpg"
+  },
+  "Cadena": {
+    "buscar": "steel chain",
+    "archivo": "Gliederkette 2.jpg"
+  },
+  "Cañón automático": {
+    "buscar": "M61 Vulcan cannon",
+    "archivo": "Air Zoo December 2019 010 (General Electric M61A1 20mm automatic cannon).jpg"
+  },
+  "Cuchillo de cocina": {
+    "buscar": "chef's knife",
+    "archivo": "Chef's Knife.jpg"
+  },
+  "Cuchillo de combate": {
+    "buscar": "Ka-Bar knife",
+    "archivo": "KA-BAR.jpg"
+  },
+  "Desarmado": {
+    "buscar": "clenched fist",
+    "archivo": "Nắm đấm2.jpg"
+  },
+  "Escopeta de asalto (corredera)": {
+    "buscar": "Mossberg 500 / Remington 870",
+    "archivo": "M870mcs noBG.png",
+    "directo": true
+  },
+  "Escopeta de caza": {
+    "buscar": "double-barreled shotgun",
+    "archivo": "Double-barreled Shotgun MET sfsb55.218 006.jpg"
+  },
+  "Espada": {
+    "buscar": "longsword",
+    "archivo": "Longsword from 16 to 19 elements-P5120145-white.jpg"
+  },
+  "Explosivo casero": {
+    "buscar": "pipe bomb inert training",
+    "archivo": "Voecklabruck-simple pipe bomb-01ASD.jpg"
+  },
+  "Explosivo plástico": {
+    "buscar": "M112 C-4 demolition charge",
+    "archivo": "L22A1 PE8 Slab Demolition Charge Sol18-154-015.jpg"
+  },
+  "Fusil de asalto (5,56)": {
+    "buscar": "M4 carbine",
+    "archivo": "PEO M4 Carbine RAS noBG.png",
+    "directo": true
+  },
+  "Fusil de asalto (7,62)": {
+    "buscar": "AKM / FN SCAR-H",
+    "archivo": "AK-47 type II Part DM-ST-89-01131.jpg"
+  },
+  "Fusil de caza": {
+    "buscar": "Remington 700 / Winchester Model 70",
+    "archivo": "Remington-700-SPS-Tactical.jpg"
+  },
+  "Fusil de francotirador (12,7 mm)": {
+    "buscar": "Barrett M82",
+    "archivo": "M107 1 (cropped).jpg"
+  },
+  "Granada aturdidora": {
+    "buscar": "M84 stun grenade",
+    "archivo": "Distraction device img 1621.jpg"
+  },
+  "Granada de gas lacrimógeno": {
+    "buscar": "CS gas grenade M7A3",
+    "archivo": "CS gas 1330189.JPG"
+  },
+  "Granada de humo": {
+    "buscar": "M18 smoke grenade",
+    "archivo": "Yellow M18 with Carboard Container.jpg",
+    "recorte": [0.52, 0, 0.48, 1]
+  },
+  "Granada explosiva": {
+    "buscar": "M67 grenade",
+    "archivo": "M67b.jpg"
+  },
+  "Granada incendiaria": {
+    "buscar": "AN-M14 thermite grenade",
+    "archivo": "Brännflaska m40 (centered).jpg"
+  },
+  "Hacha": {
+    "buscar": "axe tool",
+    "archivo": "Siekiera.png"
+  },
+  "Katana": {
+    "buscar": "katana sword",
+    "archivo": "Katana-Dresden.jpg"
+  },
+  "Lanzacohetes de vehículo": {
+    "buscar": "Hydra 70 rocket pod",
+    "archivo": "B-8.jpg",
+    "recorte": [0.06, 0.17, 0.86, 0.69]
+  },
+  "Lanzacohetes (fragmentación)": {
+    "buscar": "RPG-7 OG-7V",
+    "archivo": "Rpg-7.jpg"
+  },
+  "Lanzacohetes (ojiva HEAT)": {
+    "buscar": "AT4 / RPG-7",
+    "archivo": "Pansarskott m1986 AM.126306 (1).jpg"
+  },
+  "Lanzacohetes (termobárica)": {
+    "buscar": "RPO-A Shmel",
+    "archivo": "RPV-16, Kyiv 2019, 03.jpg"
+  },
+  "Lanzagranadas (40 mm)": {
+    "buscar": "Milkor MGL",
+    "archivo": "40 mm granatrevolver Armscor MGL (1) (cropped).jpg"
+  },
+  "Lanzagranadas acoplado (40 mm)": {
+    "buscar": "M203 / M320 grenade launcher",
+    "archivo": "PEO M203A2 Grenade Launcher.png",
+    "directo": true
+  },
+  "Látigo": {
+    "buscar": "bullwhip",
+    "archivo": "Stockwhip 2.jpg"
+  },
+  "Mina antipersona": {
+    "buscar": "M18A1 Claymore / M14 mine",
+    "archivo": "US M18a1 claymore mine.jpg"
+  },
+  "Mina antivehículo": {
+    "buscar": "M15 / TM-62 mine",
+    "archivo": "TM-46.jpg"
+  },
+  "Misil": {
+    "buscar": "AIM-9 Sidewinder",
+    "archivo": "Aim 9.jpg"
+  },
+  "Motosierra": {
+    "buscar": "chainsaw",
+    "archivo": "Chainsaw Husqvarna 135 near Třebíč, Třebíč District.jpg",
+    "recorte": [0, 0.25, 0.86, 0.5]
+  },
+  "Navaja": {
+    "buscar": "pocket knife",
+    "archivo": "Messer Herbertz 205012 schraegfrontal 2021.jpg"
+  },
+  "Nudillera": {
+    "buscar": "brass knuckles",
+    "archivo": "Brass knuckles late 20th century-Morges inv 1010754-P5120191-white.jpg"
+  },
+  "Nunchaku": {
+    "buscar": "nunchaku",
+    "archivo": "Nunckuku cropped.jpg"
+  },
+  "Palo / Jo / Tambo": {
+    "buscar": "jo staff aikido",
+    "archivo": "A walking-stick telescope (Science Museum).jpg"
+  },
+  "Pistola (alto calibre)": {
+    "buscar": "M1911A1 pistol",
+    "archivo": "Colt M1911 noBG.jpg"
+  },
+  "Pistola (bajo calibre)": {
+    "buscar": "Beretta 92 / Glock 17",
+    "archivo": "Beretta 92S (cropped).jpg"
+  },
+  "Pistola taser": {
+    "buscar": "TASER X26",
+    "archivo": "Police issue X26 TASER-white.jpg"
+  },
+  "Revólver (alto calibre)": {
+    "buscar": "Smith & Wesson Model 29",
+    "archivo": "S&W Model 29-2.png",
+    "directo": true
+  },
+  "Revólver (bajo calibre)": {
+    "buscar": "Smith & Wesson Model 10",
+    "archivo": "S&W M10 (M&P, Victory).jpg"
+  },
+  "Subfusil (alto calibre)": {
+    "buscar": "Heckler & Koch UMP45",
+    "archivo": "Mac 10 Sideimage.jpg"
+  },
+  "Subfusil (bajo calibre)": {
+    "buscar": "Heckler & Koch MP5",
+    "archivo": "MP-5K Egyptian HELWAN Manufacture.jpg",
+    "piezas": 1
+  },
+  "Taser": {
+    "buscar": "stun gun device",
+    "archivo": "Taser Stoper C-2 img 2867-b.jpg"
+  },
+  "Tonfa / Porra policial": {
+    "buscar": "police baton tonfa",
+    "archivo": "Tonfa.Kunststoff.JPG"
+  },
+  "Tanto": {
+    "buscar": "tanto blade",
+    "archivo": "Mounting for a tantō.jpg"
+  },
+  "Wakizashi": {
+    "buscar": "wakizashi",
+    "archivo": "Wakizashi, short sword (AM 1934.317-10) (croped).jpg"
+  },
+  "Agarre, bípode o trípode": {
+    "buscar": "rifle bipod Harris",
+    "archivo": "Gitzo 1541T Traveler Carbon Fiber Tripod Front Angled Opened.jpg"
+  },
+  "Armadura balística": {
+    "buscar": "Interceptor body armor / IOTV",
+    "archivo": "Swiss Army - Modular ballistic protection 18 (Ballistischer Körperschutz 18) (cropped).jpg"
+  },
+  "Botiquín de campaña": {
+    "buscar": "combat medic bag",
+    "archivo": "Finnish military physicians bag 1940s.JPG"
+  },
+  "Botiquín portátil": {
+    "buscar": "first aid kit",
+    "archivo": "First aid 1.jpg"
+  },
+  "Cámara de fibra óptica": {
+    "buscar": "fiberscope borescope",
+    "archivo": "Flexibles Endoskop.jpg"
+  },
+  "Chaleco de kevlar": {
+    "buscar": "bulletproof vest",
+    "archivo": "M55 2 whitBG.jpg"
+  },
+  "Comunicador militar": {
+    "buscar": "AN/PRC-148 radio",
+    "archivo": "AN PRC-148.jpg"
+  },
+  "Desfibrilador portátil": {
+    "buscar": "automated external defibrillator",
+    "archivo": "DAE PA-1.jpg"
+  },
+  "Dron de vigilancia": {
+    "buscar": "RQ-11 Raven / quadcopter",
+    "archivo": "ILA Berlin 2012 PD 248.JPG"
+  },
+  "Dron profesional": {
+    "buscar": "DJI Phantom / Inspire",
+    "archivo": "Quad-CopterPhantom 02.jpg"
+  },
+  "Equipo de escalada": {
+    "buscar": "climbing rope harness carabiner",
+    "archivo": "Sport Climbing Equipment.jpg"
+  },
+  "Equipo de supervivencia": {
+    "buscar": "survival kit",
+    "archivo": "Escape ^ Evasion Survival Kit - Flickr - The Central Intelligence Agency.jpg"
+  },
+  "Escudo antidisturbios": {
+    "buscar": "riot shield",
+    "archivo": "Щит полицейский.jpg"
+  },
+  "GPS": {
+    "buscar": "Garmin handheld GPS",
+    "archivo": "GPS60-1-Tripcomputer.jpg"
+  },
+  "Gas CS": {
+    "buscar": "CS gas canister",
+    "archivo": "CS-Gas-Patronen 1970s-BritishOccupationForces6counties UlsterMuseum-Belfast 20220531.jpg"
+  },
+  "Gas neurotóxico": {
+    "buscar": "sarin / nerve agent container",
+    "archivo": "Gas cylinder ammonia rotated 90o.jpg"
+  },
+  "Lanzador de bengalas": {
+    "buscar": "flare gun",
+    "archivo": "Heckler u Koch Signalpistole P2A2 noBG.jpg"
+  },
+  "Linterna táctica": {
+    "buscar": "SureFire flashlight",
+    "archivo": "Black flashlight.jpg"
+  },
+  "Manos libres": {
+    "buscar": "headset earpiece",
+    "archivo": "2020-08 Jabra Handsfree headset.jpg"
+  },
+  "Menaje de campaña": {
+    "buscar": "mess kit canteen",
+    "archivo": "2 Essgeschirr neu.jpg"
+  },
+  "Mira holográfica": {
+    "buscar": "EOTech holographic sight",
+    "archivo": "Red Dot Sight \"Docter Sight 3\".jpg"
+  },
+  "Mira telescópica": {
+    "buscar": "telescopic sight Leupold",
+    "archivo": "Airsoft Bushnell rifle scope.JPG"
+  },
+  "Ordenador portátil": {
+    "buscar": "laptop",
+    "archivo": "2019 ThinkPad T590 (15\").png"
+  },
+  "Ordenador portátil militar": {
+    "buscar": "Panasonic Toughbook",
+    "archivo": "Panasonic Toughbook, Ottobrunn (P1046276).jpg",
+    "recorte": [0, 0.21, 0.9, 0.78]
+  },
+  "Prismáticos": {
+    "buscar": "binoculars",
+    "archivo": "Binoculars (AM 1997.15.3-10).jpg"
+  },
+  "Puntero láser": {
+    "buscar": "AN/PEQ-2 / laser sight",
+    "archivo": "Laser pointer.jpeg"
+  },
+  "Ración MRE": {
+    "buscar": "Meal Ready-to-Eat pouch",
+    "archivo": "ABOMM.jpg"
+  },
+  "Rastreador GPS": {
+    "buscar": "GPS tracker",
+    "archivo": "GPSONE LM001.jpg"
+  },
+  "Silenciador / supresor": {
+    "buscar": "firearm suppressor",
+    "archivo": "Georgian made Suppressor 5,56 mm (145).png"
+  },
+  "Teléfono satélite": {
+    "buscar": "Iridium satellite phone",
+    "archivo": "QualComm SatPhone.jpg"
+  },
+  "Traje antiexplosivos": {
+    "buscar": "bomb suit EOD",
+    "archivo": "Bomb Disposal Suit - Kolkata Police - Kolkata 2016-02-02 0520.JPG"
+  },
+  "Tranquilizantes": {
+    "buscar": "diazepam tablets",
+    "archivo": "Diazepamum (blister pack front).jpg"
+  },
+  "Transceptor militar": {
+    "buscar": "AN/PRC-119 SINCGARS manpack",
+    "archivo": "SE-227 mit SVZ-B IMG 1400.JPG"
+  },
+  "Transceptor portátil": {
+    "buscar": "AN/PRC-152",
+    "archivo": "AN PRC-152.jpg"
+  },
+  "Veneno de serpiente cascabel": {
+    "buscar": "rattlesnake",
+    "archivo": "Carmen la cascabel.jpg"
+  },
+  "Visor nocturno": {
+    "buscar": "AN/PVS-14 / PVS-7",
+    "archivo": "Land Warrior PVS-14 Night Vision Device.jpg",
+    "recorte": [0, 0, 0.81, 1]
+  },
+  "Walkie talkie": {
+    "buscar": "walkie-talkie",
+    "archivo": "Motorola TLKR T40, front.jpg"
+  },
+  "Autobús": {
+    "buscar": "city bus",
+    "archivo": "Solaris Urbino 12, Toruń.jpg"
+  },
+  "Automóvil familiar": {
+    "buscar": "Volkswagen Passat estate",
+    "archivo": "2015 Volkswagen Passat (3G MY16) 132TSI station wagon (2015-11-11) 01.jpg"
+  },
+  "Automóvil utilitario": {
+    "buscar": "SEAT Ibiza",
+    "archivo": "2018 SEAT Ibiza SE Technology MPi 1.0 Front.jpg"
+  },
+  "Automóvil utilitario biplaza": {
+    "buscar": "Smart Fortwo",
+    "archivo": "Smart Fortwo coupe.jpg"
+  },
+  "Avión de ataque a tierra": {
+    "buscar": "A-10 Thunderbolt II",
+    "archivo": "A-10 with Pave Penny at RIAT 1998.jpg"
+  },
+  "Avión de pasajeros": {
+    "buscar": "Airbus A321 / Boeing 737",
+    "archivo": "Airbus A321-..., Lufthansa AN0620267.jpg"
+  },
+  "Avión de transporte militar": {
+    "buscar": "C-130 Hercules",
+    "archivo": "Jordanian Air Force (345) C-130H Hercules.jpg"
+  },
+  "Avioneta biplaza": {
+    "buscar": "Cessna 152",
+    "archivo": "Cessna1522.jpg"
+  },
+  "Avioneta chárter": {
+    "buscar": "DHC-6 Twin Otter",
+    "archivo": "DeHavilland DHC-6 Twin Otter - NASA.jpg"
+  },
+  "Barco de pesca pequeño": {
+    "buscar": "small fishing boat",
+    "archivo": "Fishing vessel Vesna near Budva.jpg"
+  },
+  "Bombardero": {
+    "buscar": "B-52 Stratofortress",
+    "archivo": "USAF Boeing B-52 Stratofortress flying in blue sky.jpg"
+  },
+  "Camión grande": {
+    "buscar": "semi-trailer truck",
+    "archivo": "Bakersfield, (CA) Truck Peterbilt at Flying J Travel Plaza (2).jpg"
+  },
+  "Camión pequeño": {
+    "buscar": "box truck",
+    "archivo": "2007 DongFeng DFAC Xiaobawang box truck front.jpg"
+  },
+  "Camioneta": {
+    "buscar": "pickup truck",
+    "archivo": "2018 Ford F-150 XLT front (2) 5.19.18.jpg"
+  },
+  "Caza de 4.ª generación": {
+    "buscar": "F-16 Fighting Falcon",
+    "archivo": "USAF F-16 without background.png",
+    "directo": true
+  },
+  "Caza de 5.ª generación": {
+    "buscar": "F-22 Raptor / F-35",
+    "archivo": "154th Wing Hawaii Air National Guard F-22 Raptor during the RIMPAC 2018.jpg"
+  },
+  "Ciclomotor": {
+    "buscar": "moped / Vespino",
+    "archivo": "Tomos A35 50cc moped (black, with high-rise handlebars) - right side view.jpg"
+  },
+  "Furgón blindado": {
+    "buscar": "armored cash transport van",
+    "archivo": "2014 Prosegur ARSecurity armoured car on Sprinter-basis, front.jpg"
+  },
+  "HUMVEE": {
+    "buscar": "HMMWV",
+    "archivo": "Army vehicle 01, Ashburn 2014 (cropped).JPG"
+  },
+  "Helicóptero civil": {
+    "buscar": "Bell 206 / Airbus H125",
+    "archivo": "Citic General Aviation Eurocopter AS-350B-3 Ecureuil Jordan.jpg"
+  },
+  "Helicóptero de ataque": {
+    "buscar": "AH-64 Apache",
+    "archivo": "AH-64 Apache front quarter.jpg"
+  },
+  "Helicóptero de transporte": {
+    "buscar": "UH-60 Black Hawk",
+    "archivo": "007 UH-60 Black Hawk wmgf230.jpg"
+  },
+  "Monovolumen": {
+    "buscar": "Renault Espace minivan",
+    "archivo": "2009 Renault Grand Espace Dynamic DCi 150 Automatic 2.0 Front.jpg"
+  },
+  "Motocicleta (alta cilindrada)": {
+    "buscar": "Suzuki Hayabusa / Yamaha R1",
+    "archivo": "2005Model-Black-LeftSide.jpg"
+  },
+  "Motocicleta (baja cilindrada)": {
+    "buscar": "Honda CB125",
+    "archivo": "Honda CB125.jpg"
+  },
+  "Motocicleta (todoterreno)": {
+    "buscar": "KTM EXC enduro",
+    "archivo": "KTM 350 EXC-F.JPG"
+  },
+  "Planeadora": {
+    "buscar": "speedboat / go-fast boat",
+    "archivo": "Performance, Interboot 2020, Friedrichshafen (IB200029).jpg"
+  },
+  "SUV": {
+    "buscar": "BMW X5",
+    "archivo": "2007 BMW X5 SE 7S Automatic 3.0 Front.jpg"
+  },
+  "Todoterreno": {
+    "buscar": "Land Rover Defender",
+    "archivo": "1997 Land Rover Defender bio-diesel, right side.jpg"
+  },
+  "Transporte de contenedores": {
+    "buscar": "container ship",
+    "archivo": "Elbsummer (IMO 9429194).jpg"
+  },
+  "Yate (motor)": {
+    "buscar": "motor yacht",
+    "archivo": "Sassoon Dock Rd, Azad Nagar, Colaba, Mumbai, Maharashtra 400005, India - panoramio.jpg"
+  },
+  "Yate (vela)": {
+    "buscar": "sailing yacht",
+    "archivo": "Dragon Maud Barren.jpg"
+  },
+  "Zódiac": {
+    "buscar": "rigid inflatable boat Zodiac",
+    "archivo": "Zodiac Inflatable Boat.jpg"
+  }
+}

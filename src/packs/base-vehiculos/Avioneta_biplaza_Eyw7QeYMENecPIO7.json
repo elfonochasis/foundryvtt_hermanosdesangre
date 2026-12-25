@@ -1,7 +1,7 @@
 {
   "_id": "Eyw7QeYMENecPIO7",
   "_key": "!actors!Eyw7QeYMENecPIO7",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/avioneta-biplaza.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-avioneta.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/avioneta-biplaza.webp"
     }
   },
   "name": "Avioneta biplaza",

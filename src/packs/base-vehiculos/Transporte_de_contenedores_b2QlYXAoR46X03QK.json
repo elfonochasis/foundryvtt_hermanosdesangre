@@ -1,7 +1,7 @@
 {
   "_id": "b2QlYXAoR46X03QK",
   "_key": "!actors!b2QlYXAoR46X03QK",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-carguero.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/transporte-de-contenedores.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-carguero.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/transporte-de-contenedores.webp"
     }
   },
   "name": "Transporte de contenedores",

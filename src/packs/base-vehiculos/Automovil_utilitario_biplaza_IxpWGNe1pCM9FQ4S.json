@@ -1,7 +1,7 @@
 {
   "_id": "IxpWGNe1pCM9FQ4S",
   "_key": "!actors!IxpWGNe1pCM9FQ4S",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/automovil-utilitario-biplaza.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-coche.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/automovil-utilitario-biplaza.webp"
     }
   },
   "name": "Automóvil utilitario biplaza",

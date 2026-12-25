@@ -1,12 +1,12 @@
 {
   "_id": "GEbPlLZlJcvn1kbn",
   "_key": "!actors!GEbPlLZlJcvn1kbn",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-caza.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/caza-de-4-generacion.webp",
   "items": [
     {
       "_id": "CqGeGN0m9m2uYobs",
       "_key": "!actors.items!GEbPlLZlJcvn1kbn.CqGeGN0m9m2uYobs",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-ametralladora.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/canon-automatico.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -63,7 +63,7 @@
     {
       "_id": "gdDDjf185YNs38TC",
       "_key": "!actors.items!GEbPlLZlJcvn1kbn.gdDDjf185YNs38TC",
-      "img": "systems/hermanos-de-sangre/icons/items/arma-misil.svg",
+      "img": "systems/hermanos-de-sangre/icons/fotos/misil.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
@@ -138,7 +138,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-caza.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/caza-de-4-generacion.webp"
     }
   },
   "name": "Caza de 4.ª generación",

@@ -1,7 +1,7 @@
 {
   "_id": "GF5aVUkyLpZGiJHf",
   "_key": "!actors!GF5aVUkyLpZGiJHf",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/todoterreno.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-jeep.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/todoterreno.webp"
     }
   },
   "name": "Todoterreno",

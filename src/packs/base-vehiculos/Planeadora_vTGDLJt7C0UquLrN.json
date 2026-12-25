@@ -1,7 +1,7 @@
 {
   "_id": "vTGDLJt7C0UquLrN",
   "_key": "!actors!vTGDLJt7C0UquLrN",
-  "img": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg",
+  "img": "systems/hermanos-de-sangre/icons/fotos/planeadora.webp",
   "items": [],
   "effects": [],
   "folder": null,
@@ -23,7 +23,7 @@
       "attribute": "estructura"
     },
     "texture": {
-      "src": "systems/hermanos-de-sangre/icons/actores/veh-lancha.svg"
+      "src": "systems/hermanos-de-sangre/icons/fotos/planeadora.webp"
     }
   },
   "name": "Planeadora",
