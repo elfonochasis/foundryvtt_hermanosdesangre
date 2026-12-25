@@ -1,0 +1,502 @@
+{
+  "Ametralladora ligera (7,62)": {
+    "buscar": "M240 machine gun",
+    "archivo": ""
+  },
+  "Ametralladora pesada (12,7 mm)": {
+    "buscar": "Browning M2HB",
+    "archivo": ""
+  },
+  "Ametralladora pesada de vehículo": {
+    "buscar": "GAU-19 / M2 vehicle mount",
+    "archivo": ""
+  },
+  "Arco de poleas": {
+    "buscar": "compound bow",
+    "archivo": ""
+  },
+  "Ballesta automática": {
+    "buscar": "repeating crossbow",
+    "archivo": ""
+  },
+  "Bastón largo / Bō": {
+    "buscar": "bo staff",
+    "archivo": ""
+  },
+  "Bayoneta": {
+    "buscar": "M9 bayonet",
+    "archivo": ""
+  },
+  "Bomba": {
+    "buscar": "Mark 82 bomb",
+    "archivo": ""
+  },
+  "Cadena": {
+    "buscar": "steel chain",
+    "archivo": ""
+  },
+  "Cañón automático": {
+    "buscar": "M61 Vulcan cannon",
+    "archivo": ""
+  },
+  "Cuchillo de cocina": {
+    "buscar": "chef's knife",
+    "archivo": ""
+  },
+  "Cuchillo de combate": {
+    "buscar": "Ka-Bar knife",
+    "archivo": ""
+  },
+  "Desarmado": {
+    "buscar": "clenched fist",
+    "archivo": ""
+  },
+  "Escopeta de asalto (corredera)": {
+    "buscar": "Mossberg 500 / Remington 870",
+    "archivo": ""
+  },
+  "Escopeta de caza": {
+    "buscar": "double-barreled shotgun",
+    "archivo": ""
+  },
+  "Espada": {
+    "buscar": "longsword",
+    "archivo": ""
+  },
+  "Explosivo casero": {
+    "buscar": "pipe bomb inert training",
+    "archivo": ""
+  },
+  "Explosivo plástico": {
+    "buscar": "M112 C-4 demolition charge",
+    "archivo": ""
+  },
+  "Fusil de asalto (5,56)": {
+    "buscar": "M4 carbine",
+    "archivo": ""
+  },
+  "Fusil de asalto (7,62)": {
+    "buscar": "AKM / FN SCAR-H",
+    "archivo": ""
+  },
+  "Fusil de caza": {
+    "buscar": "Remington 700 / Winchester Model 70",
+    "archivo": ""
+  },
+  "Fusil de francotirador (12,7 mm)": {
+    "buscar": "Barrett M82",
+    "archivo": ""
+  },
+  "Granada aturdidora": {
+    "buscar": "M84 stun grenade",
+    "archivo": ""
+  },
+  "Granada de gas lacrimógeno": {
+    "buscar": "CS gas grenade M7A3",
+    "archivo": ""
+  },
+  "Granada de humo": {
+    "buscar": "M18 smoke grenade",
+    "archivo": ""
+  },
+  "Granada explosiva": {
+    "buscar": "M67 grenade",
+    "archivo": ""
+  },
+  "Granada incendiaria": {
+    "buscar": "AN-M14 thermite grenade",
+    "archivo": ""
+  },
+  "Hacha": {
+    "buscar": "axe tool",
+    "archivo": ""
+  },
+  "Katana": {
+    "buscar": "katana sword",
+    "archivo": ""
+  },
+  "Lanzacohetes de vehículo": {
+    "buscar": "Hydra 70 rocket pod",
+    "archivo": ""
+  },
+  "Lanzacohetes (fragmentación)": {
+    "buscar": "RPG-7 OG-7V",
+    "archivo": ""
+  },
+  "Lanzacohetes (ojiva HEAT)": {
+    "buscar": "AT4 / RPG-7",
+    "archivo": ""
+  },
+  "Lanzacohetes (termobárica)": {
+    "buscar": "RPO-A Shmel",
+    "archivo": ""
+  },
+  "Lanzagranadas (40 mm)": {
+    "buscar": "Milkor MGL",
+    "archivo": ""
+  },
+  "Lanzagranadas acoplado (40 mm)": {
+    "buscar": "M203 / M320 grenade launcher",
+    "archivo": ""
+  },
+  "Látigo": {
+    "buscar": "bullwhip",
+    "archivo": ""
+  },
+  "Mina antipersona": {
+    "buscar": "M18A1 Claymore / M14 mine",
+    "archivo": ""
+  },
+  "Mina antivehículo": {
+    "buscar": "M15 / TM-62 mine",
+    "archivo": ""
+  },
+  "Misil": {
+    "buscar": "AIM-9 Sidewinder",
+    "archivo": ""
+  },
+  "Motosierra": {
+    "buscar": "chainsaw",
+    "archivo": ""
+  },
+  "Navaja": {
+    "buscar": "pocket knife",
+    "archivo": ""
+  },
+  "Nudillera": {
+    "buscar": "brass knuckles",
+    "archivo": ""
+  },
+  "Nunchaku": {
+    "buscar": "nunchaku",
+    "archivo": ""
+  },
+  "Palo / Jo / Tambo": {
+    "buscar": "jo staff aikido",
+    "archivo": ""
+  },
+  "Pistola (alto calibre)": {
+    "buscar": "M1911A1 pistol",
+    "archivo": ""
+  },
+  "Pistola (bajo calibre)": {
+    "buscar": "Beretta 92 / Glock 17",
+    "archivo": ""
+  },
+  "Pistola taser": {
+    "buscar": "TASER X26",
+    "archivo": ""
+  },
+  "Revólver (alto calibre)": {
+    "buscar": "Smith & Wesson Model 29",
+    "archivo": ""
+  },
+  "Revólver (bajo calibre)": {
+    "buscar": "Smith & Wesson Model 10",
+    "archivo": ""
+  },
+  "Subfusil (alto calibre)": {
+    "buscar": "Heckler & Koch UMP45",
+    "archivo": ""
+  },
+  "Subfusil (bajo calibre)": {
+    "buscar": "Heckler & Koch MP5",
+    "archivo": ""
+  },
+  "Taser": {
+    "buscar": "stun gun device",
+    "archivo": ""
+  },
+  "Tonfa / Porra policial": {
+    "buscar": "police baton tonfa",
+    "archivo": ""
+  },
+  "Tanto": {
+    "buscar": "tanto blade",
+    "archivo": ""
+  },
+  "Wakizashi": {
+    "buscar": "wakizashi",
+    "archivo": ""
+  },
+  "Agarre, bípode o trípode": {
+    "buscar": "rifle bipod Harris",
+    "archivo": ""
+  },
+  "Armadura balística": {
+    "buscar": "Interceptor body armor / IOTV",
+    "archivo": ""
+  },
+  "Botiquín de campaña": {
+    "buscar": "combat medic bag",
+    "archivo": ""
+  },
+  "Botiquín portátil": {
+    "buscar": "first aid kit",
+    "archivo": ""
+  },
+  "Cámara de fibra óptica": {
+    "buscar": "fiberscope borescope",
+    "archivo": ""
+  },
+  "Chaleco de kevlar": {
+    "buscar": "bulletproof vest",
+    "archivo": ""
+  },
+  "Comunicador militar": {
+    "buscar": "AN/PRC-148 radio",
+    "archivo": ""
+  },
+  "Desfibrilador portátil": {
+    "buscar": "automated external defibrillator",
+    "archivo": ""
+  },
+  "Dron de vigilancia": {
+    "buscar": "RQ-11 Raven / quadcopter",
+    "archivo": ""
+  },
+  "Dron profesional": {
+    "buscar": "DJI Phantom / Inspire",
+    "archivo": ""
+  },
+  "Equipo de escalada": {
+    "buscar": "climbing rope harness carabiner",
+    "archivo": ""
+  },
+  "Equipo de supervivencia": {
+    "buscar": "survival kit",
+    "archivo": ""
+  },
+  "Escudo antidisturbios": {
+    "buscar": "riot shield",
+    "archivo": ""
+  },
+  "GPS": {
+    "buscar": "Garmin handheld GPS",
+    "archivo": ""
+  },
+  "Gas CS": {
+    "buscar": "CS gas canister",
+    "archivo": ""
+  },
+  "Gas neurotóxico": {
+    "buscar": "sarin / nerve agent container",
+    "archivo": ""
+  },
+  "Lanzador de bengalas": {
+    "buscar": "flare gun",
+    "archivo": ""
+  },
+  "Linterna táctica": {
+    "buscar": "SureFire flashlight",
+    "archivo": ""
+  },
+  "Manos libres": {
+    "buscar": "headset earpiece",
+    "archivo": ""
+  },
+  "Menaje de campaña": {
+    "buscar": "mess kit canteen",
+    "archivo": ""
+  },
+  "Mira holográfica": {
+    "buscar": "EOTech holographic sight",
+    "archivo": ""
+  },
+  "Mira telescópica": {
+    "buscar": "telescopic sight Leupold",
+    "archivo": ""
+  },
+  "Ordenador portátil": {
+    "buscar": "laptop",
+    "archivo": ""
+  },
+  "Ordenador portátil militar": {
+    "buscar": "Panasonic Toughbook",
+    "archivo": ""
+  },
+  "Prismáticos": {
+    "buscar": "binoculars",
+    "archivo": ""
+  },
+  "Puntero láser": {
+    "buscar": "AN/PEQ-2 / laser sight",
+    "archivo": ""
+  },
+  "Ración MRE": {
+    "buscar": "Meal Ready-to-Eat pouch",
+    "archivo": ""
+  },
+  "Rastreador GPS": {
+    "buscar": "GPS tracker",
+    "archivo": ""
+  },
+  "Silenciador / supresor": {
+    "buscar": "firearm suppressor",
+    "archivo": ""
+  },
+  "Teléfono satélite": {
+    "buscar": "Iridium satellite phone",
+    "archivo": ""
+  },
+  "Traje antiexplosivos": {
+    "buscar": "bomb suit EOD",
+    "archivo": ""
+  },
+  "Tranquilizantes": {
+    "buscar": "diazepam tablets",
+    "archivo": ""
+  },
+  "Transceptor militar": {
+    "buscar": "AN/PRC-119 SINCGARS manpack",
+    "archivo": ""
+  },
+  "Transceptor portátil": {
+    "buscar": "AN/PRC-152",
+    "archivo": ""
+  },
+  "Veneno de serpiente cascabel": {
+    "buscar": "rattlesnake",
+    "archivo": ""
+  },
+  "Visor nocturno": {
+    "buscar": "AN/PVS-14 / PVS-7",
+    "archivo": ""
+  },
+  "Walkie talkie": {
+    "buscar": "walkie-talkie",
+    "archivo": ""
+  },
+  "Autobús": {
+    "buscar": "city bus",
+    "archivo": ""
+  },
+  "Automóvil familiar": {
+    "buscar": "Volkswagen Passat estate",
+    "archivo": ""
+  },
+  "Automóvil utilitario": {
+    "buscar": "SEAT Ibiza",
+    "archivo": ""
+  },
+  "Automóvil utilitario biplaza": {
+    "buscar": "Smart Fortwo",
+    "archivo": ""
+  },
+  "Avión de ataque a tierra": {
+    "buscar": "A-10 Thunderbolt II",
+    "archivo": ""
+  },
+  "Avión de pasajeros": {
+    "buscar": "Airbus A321 / Boeing 737",
+    "archivo": ""
+  },
+  "Avión de transporte militar": {
+    "buscar": "C-130 Hercules",
+    "archivo": ""
+  },
+  "Avioneta biplaza": {
+    "buscar": "Cessna 152",
+    "archivo": ""
+  },
+  "Avioneta chárter": {
+    "buscar": "DHC-6 Twin Otter",
+    "archivo": ""
+  },
+  "Barco de pesca pequeño": {
+    "buscar": "small fishing boat",
+    "archivo": ""
+  },
+  "Bombardero": {
+    "buscar": "B-52 Stratofortress",
+    "archivo": ""
+  },
+  "Camión grande": {
+    "buscar": "semi-trailer truck",
+    "archivo": ""
+  },
+  "Camión pequeño": {
+    "buscar": "box truck",
+    "archivo": ""
+  },
+  "Camioneta": {
+    "buscar": "pickup truck",
+    "archivo": ""
+  },
+  "Caza de 4.ª generación": {
+    "buscar": "F-16 Fighting Falcon",
+    "archivo": ""
+  },
+  "Caza de 5.ª generación": {
+    "buscar": "F-22 Raptor / F-35",
+    "archivo": ""
+  },
+  "Ciclomotor": {
+    "buscar": "moped / Vespino",
+    "archivo": ""
+  },
+  "Furgón blindado": {
+    "buscar": "armored cash transport van",
+    "archivo": ""
+  },
+  "HUMVEE": {
+    "buscar": "HMMWV",
+    "archivo": ""
+  },
+  "Helicóptero civil": {
+    "buscar": "Bell 206 / Airbus H125",
+    "archivo": ""
+  },
+  "Helicóptero de ataque": {
+    "buscar": "AH-64 Apache",
+    "archivo": ""
+  },
+  "Helicóptero de transporte": {
+    "buscar": "UH-60 Black Hawk",
+    "archivo": ""
+  },
+  "Monovolumen": {
+    "buscar": "Renault Espace minivan",
+    "archivo": ""
+  },
+  "Motocicleta (alta cilindrada)": {
+    "buscar": "Suzuki Hayabusa / Yamaha R1",
+    "archivo": ""
+  },
+  "Motocicleta (baja cilindrada)": {
+    "buscar": "Honda CB125",
+    "archivo": ""
+  },
+  "Motocicleta (todoterreno)": {
+    "buscar": "KTM EXC enduro",
+    "archivo": ""
+  },
+  "Planeadora": {
+    "buscar": "speedboat / go-fast boat",
+    "archivo": ""
+  },
+  "SUV": {
+    "buscar": "BMW X5",
+    "archivo": ""
+  },
+  "Todoterreno": {
+    "buscar": "Land Rover Defender",
+    "archivo": ""
+  },
+  "Transporte de contenedores": {
+    "buscar": "container ship",
+    "archivo": ""
+  },
+  "Yate (motor)": {
+    "buscar": "motor yacht",
+    "archivo": ""
+  },
+  "Yate (vela)": {
+    "buscar": "sailing yacht",
+    "archivo": ""
+  },
+  "Zódiac": {
+    "buscar": "rigid inflatable boat Zodiac",
+    "archivo": ""
+  }
+}

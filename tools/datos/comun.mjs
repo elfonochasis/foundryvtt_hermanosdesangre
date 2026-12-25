@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 export const SYS = "hermanos-de-sangre";
 export const RUTA = `systems/${SYS}`;
@@ -18,14 +19,24 @@ export const p = t => `<p>${t}</p>`;
 export const icono = n => `${RUTA}/icons/items/${n}.svg`;
 export const iconoActor = n => `${RUTA}/icons/actores/${n}.svg`;
 
+const FOTOS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "icons", "fotos");
+export const slugFoto = n => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** Foto recortada de un objeto o vehículo (icons/fotos/<nombre>.webp); si no hay, el icono de siempre. */
+const conFoto = (tipo, nombre, img) => {
+  const s = slugFoto(nombre);
+  return ["arma", "blindaje", "equipo", "patogeno", "vehiculo"].includes(tipo) && fs.existsSync(path.join(FOTOS, `${s}.webp`)) ? `${RUTA}/icons/fotos/${s}.webp` : img;
+};
+
 const STATS = { coreVersion: "13.351", systemId: SYS, systemVersion: "1.0.0" };
 
 export function item(pack, data) {
+  data = { ...data, img: conFoto(data.type, data.name, data.img ?? icono("mochila")) };
   const _id = id(`${pack}:${data.type}:${data.system?.entrenamiento ?? ""}:${data.name}`);
   return { _id, _key: `!items!${_id}`, img: icono("mochila"), effects: [], folder: null, sort: 0, ownership: { default: 0 }, flags: {}, _stats: STATS, ...data };
 }
 
 export function actor(pack, data, items = []) {
+  data = { ...data, img: conFoto(data.type, data.name, data.img ?? iconoActor("pnj")) };
   const _id = id(`${pack}:actor:${data.name}`);
   const its = items.map((i, n) => {
     const iid = id(`${pack}:${data.name}:${i.type}:${i.name}:${n}`);
