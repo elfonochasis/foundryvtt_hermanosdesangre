@@ -89,7 +89,7 @@
 .hds-placa { position: absolute; left: 0; right: 0; bottom: -6px; text-align: center; font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 1px 4px; }
 .hds-identidad { min-width: 0; }
 .hds-sobretitulo { display: flex; gap: 8px; align-items: center; font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--hds-tinta-suave); margin: 0 0 4px; }
-.hds-cinta { padding: 2px 10px 2px 8px; }
+.hds-cinta { padding: 2px 10px 2px 8px; white-space: nowrap; }
 .hds input.hds-nombre { width: 100%; font-family: var(--f-titulo); font-size: 30px; line-height: 1.05; border: 0; border-bottom: 2px solid var(--hds-linea); background: transparent; padding: 0 2px; min-height: 40px; }
 .hds input.hds-nombre:focus { box-shadow: none; border-bottom-color: var(--hds-acento); }
 .hds-id-campos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 10px; margin-top: 8px; }
@@ -250,6 +250,7 @@
 .hds-barra i { display: block; height: 100%; background: #b08a2e; }
 .hds-cantidad { font-family: var(--f-dato); }
 .hds-controles { display: flex; gap: 8px; opacity: .55; }
+.hds-controles:focus-within { opacity: 1; }
 .hds-controles a:hover { color: var(--hds-acento); }
 :is(.hds-arma, .hds-fila-item, .hds-habilidad, .hds-contacto, .hds-patologia):hover .hds-controles { opacity: 1; }
 .hds-armas-mini li { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; border-bottom: 1px dotted var(--hds-linea-suave); }
@@ -331,7 +332,7 @@
 .hds-maniobra { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid var(--hds-linea); background: var(--hds-panel); }
 .hds-maniobra b { font-family: var(--f-etiqueta); text-transform: uppercase; letter-spacing: .05em; font-weight: normal; font-size: 14px; }
 .hds-maniobra small { font-size: 11px; color: var(--hds-tinta-suave); }
-.hds-maniobra:hover { border-color: var(--hds-acento); box-shadow: inset 4px 0 0 var(--hds-acento); }
+.hds-maniobra:hover { border-color: var(--hds-acento); background: color-mix(in srgb, var(--hds-acento) 8%, var(--hds-panel)); }
 .hds-maniobra.peligro b { color: var(--hds-ko); }
 
 /* Objetos */
@@ -347,3 +348,25 @@
 .hds-drop.sobre::after { content: ""; position: absolute; inset: 4px; border: 3px dashed var(--hds-acento); pointer-events: none; z-index: 10; }
 [data-drag-item], [data-drag-cap] { cursor: grab; }
 .hds-cap-nombre[data-drag-cap] { cursor: pointer; }
+
+/* ---------- Estados de interacción comunes a los tres temas ---------- */
+/* Foco visible con teclado (el ratón no lo enseña) */
+.hds :is(a, button, [role="button"], summary, [tabindex]):focus-visible,
+.hds-mensaje :is(a, button, [role="button"], summary):focus-visible {
+  outline: 2px solid var(--hds-acento);
+  outline-offset: 2px;
+}
+.hds :is(input, select, textarea):focus-visible { outline: none; }
+/* Nombres largos en japonés: no partir las palabras en kana a mitad */
+.hds :is(h1, h2, h3, b, strong) { word-break: keep-all; }
+/* Cuadros de texto de una ficha: solo crecen hacia abajo */
+.hds textarea { resize: vertical; }
+/* Respuesta al pulsar en botones de uso ocasional */
+@media (prefers-reduced-motion: no-preference) {
+  .hds-boton, .hds-boton-grande, .hds-card button, .hds-dialogo footer.form-footer button { transition: scale 150ms ease-out, background-color 120ms ease-out, border-color 120ms ease-out; }
+  :is(.hds-boton, .hds-boton-grande, .hds-card button, .hds-dialogo footer.form-footer button):not(:disabled):active { scale: .96; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hds *, .hds-mensaje * { animation: none !important; }
+  .hds-dado.seleccionable:hover, .hds-dado.elegido { transform: none; }
+}

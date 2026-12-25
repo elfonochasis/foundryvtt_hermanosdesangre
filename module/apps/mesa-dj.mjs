@@ -22,7 +22,7 @@ export class MesaDJ extends HandlebarsApplicationMixin(ApplicationV2) {
   };
   static PARTS = { main: { template: plantilla("apps/mesa-dj.hbs") } };
 
-  static abrir() { return (foundry.applications.instances.get("hds-mesa-dj") ?? new MesaDJ()).render(true); }
+  static abrir() { return (foundry.applications.instances.get("hds-mesa-dj") ?? new MesaDJ()).render({ force: true }); }
 
   async _prepareContext() {
     const a = amb(ambientacionMundo());

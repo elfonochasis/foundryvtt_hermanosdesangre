@@ -5,7 +5,10 @@
 .hds-dialogo .window-content { font-size: 13px; }
 .hds-dialogo .dialog-content, .hds-dialogo form { gap: 8px; }
 .hds-dialogo footer.form-footer button, .hds-app button { font-family: var(--f-etiqueta); text-transform: uppercase; letter-spacing: .05em; border-radius: 0; }
-.hds-dialogo footer.form-footer button[data-action="tirar"], .hds-dialogo footer.form-footer button[data-action="ok"] { background: var(--hds-acento); color: var(--hds-acento-tinta); border-color: var(--hds-acento); }
+.hds-dialogo footer.form-footer { display: flex; gap: 6px; }
+.hds-dialogo footer.form-footer button { flex: 1 1 0; min-height: 32px; background: transparent; color: var(--hds-tinta); border: 1px solid var(--hds-linea); }
+.hds-dialogo footer.form-footer button:hover { border-color: var(--hds-acento); color: var(--hds-acento); }
+.hds-dialogo footer.form-footer button[data-action="tirar"], .hds-dialogo footer.form-footer button[data-action="ok"], .hds-dialogo footer.form-footer button.default { flex-grow: 2; background: var(--hds-acento); color: var(--hds-acento-tinta); border-color: var(--hds-acento); }
 .hds-dialogo label { display: flex; flex-direction: column; gap: 2px; font-size: 12px; }
 .hds-dialogo label.hds-check, .hds-dialogo label.hds-opcion { flex-direction: row; align-items: center; gap: 6px; }
 .hds-dialogo fieldset { border: 1px solid var(--hds-linea-suave); padding: 6px 8px 8px; margin: 0 0 8px; }

@@ -3,7 +3,7 @@ import { flags, obtenerActorSync } from "../dice/motor.mjs";
 import { tirarDanoDesde, usarEfectosDesde, repetirConDrama, aplicarDanoDesde, aplicarDanoSeleccionados, interponerse, deshacer, noEsTanGrave } from "../dice/dano.mjs";
 import { resistirEstres, controlEpisodio, controlEpisodioDesde, arribaSoldado, rollTrauma } from "../estres.mjs";
 import { rls } from "../dice/rls.mjs";
-import { aviso } from "../util.mjs";
+import { aviso, teclado } from "../util.mjs";
 
 function puede(actor) { return game.user.isGM || !!actor?.isOwner; }
 
@@ -27,9 +27,10 @@ export function registrarChat() {
     el.querySelectorAll(".hds-dado[data-fila]").forEach(dado => {
       if (!puede(actor) || actor?.type !== "personaje") return;
       dado.classList.add("seleccionable");
+      dado.setAttribute("aria-pressed", "false");
       dado.addEventListener("click", ev => {
         ev.preventDefault();
-        dado.classList.toggle("elegido");
+        dado.setAttribute("aria-pressed", dado.classList.toggle("elegido"));
         const fila = dado.closest("[data-fila-wrap]") ?? root;
         const n = fila.querySelectorAll(".hds-dado.elegido").length;
         const b = fila.querySelector("[data-accion=drama] .n");
@@ -37,11 +38,15 @@ export function registrarChat() {
       });
     });
 
+    teclado(el);
+
     // Resaltar token al pasar por el nombre del objetivo
     el.querySelectorAll("[data-token]").forEach(n => {
       const tok = () => fromUuidSync(n.dataset.token)?.object;
       n.addEventListener("mouseenter", () => tok()?._onHoverIn?.(new Event("mouseenter"), { hoverOutOthers: true }));
       n.addEventListener("mouseleave", () => tok()?._onHoverOut?.(new Event("mouseleave")));
+      n.addEventListener("focus", () => tok()?._onHoverIn?.(new Event("mouseenter"), { hoverOutOthers: true }));
+      n.addEventListener("blur", () => tok()?._onHoverOut?.(new Event("mouseleave")));
     });
 
     el.querySelectorAll("[data-accion]").forEach(btn => btn.addEventListener("click", async ev => {

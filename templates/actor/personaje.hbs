@@ -6,7 +6,7 @@
       <figcaption class="hds-placa">{{#if system.bio.alias}}«{{system.bio.alias}}»{{else}}{{textos.hoja}}{{/if}}</figcaption>
     </figure>
     <div class="hds-identidad">
-      <p class="hds-sobretitulo"><span class="hds-cinta">{{amb.label}}</span> <span>{{textos.hoja}}</span></p>
+      <p class="hds-sobretitulo"><span class="hds-cinta">{{amb.label}}</span></p>
       <input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" {{#unless editable}}disabled{{/unless}} aria-label="Nombre">
       <div class="hds-id-campos">
         <label><span>Alias</span><input type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="—"></label>

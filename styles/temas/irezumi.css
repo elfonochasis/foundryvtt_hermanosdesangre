@@ -80,7 +80,7 @@
 
 /* Navegación: kakejiku (rollo colgante) */
 .tema-irezumi .hds-nav { background: linear-gradient(90deg, #14110e, #2a241d 50%, #14110e); border-right: 4px solid #8a6a3a; padding: 16px 0; }
-.tema-irezumi .hds-nav-item { font-family: var(--f-titulo); letter-spacing: .14em; text-transform: none; font-size: 14px; border-left: 0; padding-left: 18px; }
+.tema-irezumi .hds-nav-item { font-family: var(--f-titulo); letter-spacing: .06em; min-width: 0; overflow: hidden; text-transform: none; font-size: 14px; border-left: 0; padding-left: 18px; }
 .tema-irezumi .hds-nav-item.active { color: #f6f0e3; background: transparent; }
 .tema-irezumi .hds-nav-item.active::before { content: ""; position: absolute; left: 6px; top: 50%; width: 6px; height: 22px; margin-top: -11px; background: #b3261e; border-radius: 1px; }
 .tema-irezumi .hds-nav-item.active .hds-icono { background: #b3261e; }

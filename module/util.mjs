@@ -55,3 +55,21 @@ export async function tirar2d6(tabla) {
   const n = r.total;
   return { n, texto: tabla.find(([a, b]) => n >= a && n <= b)?.[2] ?? "", roll: r };
 }
+
+/* Controles que no son <button> (enlaces con data-action, dados elegibles…): alcanzables con Tab
+ * y activables con Intro o Espacio, como un botón. */
+const SIN_TECLADO = "a[data-action]:not([href]), a[data-accion], .hds-dado.seleccionable, .hds-retrato[data-action], [data-action]:is(span, div, li, figure, label, b)";
+export function teclado(raiz) {
+  for (const n of raiz.querySelectorAll(SIN_TECLADO)) {
+    if (!n.hasAttribute("tabindex")) n.tabIndex = 0;
+    if (!n.hasAttribute("role")) n.setAttribute("role", "button");
+    if (!n.hasAttribute("aria-label") && !n.textContent.trim() && n.dataset.tooltip) n.setAttribute("aria-label", n.dataset.tooltip);
+  }
+  if (raiz.dataset.hdsTeclado) return; // el elemento raíz sobrevive a los re-render: un solo oyente
+  raiz.dataset.hdsTeclado = "1";
+  raiz.addEventListener("keydown", ev => {
+    if ((ev.key !== "Enter" && ev.key !== " ") || ev.repeat || !ev.target.matches?.(SIN_TECLADO)) return;
+    ev.preventDefault();
+    ev.target.click();
+  });
+}

@@ -19,7 +19,7 @@ import { registrarChat } from "./hooks/chat.mjs";
 import { registrarHelpers, PARCIALES } from "./helpers.mjs";
 import { rls } from "./dice/rls.mjs";
 import { valorDano } from "./dice/motor.mjs";
-import { registrarSocket, aviso } from "./util.mjs";
+import { registrarSocket, aviso, teclado } from "./util.mjs";
 import { MesaDJ } from "./apps/mesa-dj.mjs";
 import { Persecucion } from "./apps/persecucion.mjs";
 import { pedirEstres, sumarEstres } from "./estres.mjs";
@@ -86,6 +86,7 @@ function marcarCuerpo(body) {
 Hooks.once("setup", () => marcarCuerpo(document.body));
 /* v14: las aplicaciones se pueden separar en ventanas propias; su <body> también lleva el tema */
 Hooks.on("renderApplicationV2", (_app, el) => {
+  if (el?.classList?.contains("hds")) teclado(el);
   const body = el?.ownerDocument?.body;
   if (body && body !== document.body && !body.classList.contains("hds-ui")) marcarCuerpo(body);
 });

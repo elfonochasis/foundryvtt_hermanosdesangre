@@ -87,6 +87,7 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 <p align="center"><img src="docs/capturas/vehiculo-expediente.webp" alt="Hoja de vehículo y seguimiento de persecución" width="900"></p>
 
 ### QoL para jugadores y DJ
+- **Manejo con teclado:** todos los controles de hojas, diálogos y tarjetas de chat se alcanzan con Tab y se activan con Intro o Espacio, con foco visible en los tres temas; se respeta *reducir movimiento* del sistema operativo.
 - **Importar bloque de PNJ:** pega el bloque de estadísticas de un manual o PDF (Capacidades, Nivel, Reacción, Blindaje, armas…) y la hoja se rellena sola; botón de Iniciativa en la misma barra.
 - **Reclutamiento:** asistente paso a paso (Básico 8 · Avanzado 6 · Vida civil 10) con límites, entrenamientos de la ambientación, Habilidad gratuita, segunda Habilidad de pago, idiomas y rasgos.
 - **Modo Avance:** mejora Capacidades con los costes del manual y compra Habilidades al soltarlas.

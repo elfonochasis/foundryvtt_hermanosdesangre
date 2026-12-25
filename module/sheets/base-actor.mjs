@@ -156,7 +156,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     // Clic derecho en un objeto: editar
     el.querySelectorAll("[data-item-id]").forEach(n => n.addEventListener("contextmenu", ev => {
       ev.preventDefault();
-      this.actor.items.get(n.dataset.itemId)?.sheet.render(true);
+      this.actor.items.get(n.dataset.itemId)?.sheet.render({ force: true });
     }));
   }
 
@@ -227,7 +227,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
   static #editar(event, el) {
     const id = el.closest("[data-item-id]")?.dataset.itemId;
-    this.actor.items.get(id)?.sheet.render(true);
+    this.actor.items.get(id)?.sheet.render({ force: true });
   }
   static async #borrar(event, el) {
     const id = el.closest("[data-item-id]")?.dataset.itemId;
@@ -239,7 +239,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     const type = el.dataset.type;
     const extra = el.dataset.subtipo ? { system: { tipo: el.dataset.subtipo } } : {};
     const [it] = await this.actor.createEmbeddedDocuments("Item", [{ name: el.dataset.nombre ?? `Nuevo: ${game.i18n.localize(`TYPES.Item.${type}`)}`, type, ...extra }]);
-    it?.sheet.render(true);
+    it?.sheet.render({ force: true });
   }
   static async #equipar(event, el) {
     const it = this.actor.items.get(el.closest("[data-item-id]")?.dataset.itemId);

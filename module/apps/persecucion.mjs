@@ -26,7 +26,7 @@ export class Persecucion extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static abrir() {
     const app = foundry.applications.instances.get("hds-persecucion") ?? new Persecucion();
-    return app.render(true);
+    return app.render({ force: true });
   }
 
   get estado() { return foundry.utils.mergeObject(VACIA(), game.settings.get(SYS, "persecucion") ?? {}, { inplace: false }); }
@@ -126,7 +126,7 @@ export class Persecucion extends HandlebarsApplicationMixin(ApplicationV2) {
   static #quitar(event, el) { const e = this.estado; for (const l of ["perseguidores", "perseguidos"]) e[l] = e[l].filter(x => x !== el.dataset.uuid); return this.guardar(e); }
   static #perseguir(event, el) { return this._accion(el.dataset.uuid, "perseguir"); }
   static #evadir(event, el) { return this._accion(el.dataset.uuid, "evadir"); }
-  static #abrir(event, el) { obtenerActorSync(el.dataset.uuid)?.sheet.render(true); }
+  static #abrir(event, el) { obtenerActorSync(el.dataset.uuid)?.sheet.render({ force: true }); }
 
   /** Parkour: el perseguido elige la dificultad de la ruta (competición). */
   static async #parkour(event, el) {

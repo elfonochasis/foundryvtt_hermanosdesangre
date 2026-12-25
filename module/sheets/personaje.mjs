@@ -135,7 +135,7 @@ export class HojaPersonaje extends HojaActorHdS {
 
   /* ---------------- Acciones ---------------- */
 
-  static #reclutar() { new Reclutamiento({ actor: this.actor }).render(true); }
+  static #reclutar() { new Reclutamiento({ actor: this.actor }).render({ force: true }); }
 
   static #modoAvance() { this.modoAvance = !this.modoAvance; this.render(); }
 

@@ -74,7 +74,7 @@ export class HojaVehiculo extends HojaActorHdS {
     if (s.artillero === u) return this.actor.update({ "system.artillero": "" });
     return this.actor.update({ "system.ocupantes": s.ocupantes.filter(x => x !== u) });
   }
-  static #abrir(event, el) { obtenerActorSync(el.dataset.uuid)?.sheet.render(true); }
+  static #abrir(event, el) { obtenerActorSync(el.dataset.uuid)?.sheet.render({ force: true }); }
   /** Armas integradas: se usan con Operar del artillero (o del piloto). */
   static #disparar(event, el) {
     const arma = this.actor.items.get(el.closest("[data-item-id]")?.dataset.itemId);
