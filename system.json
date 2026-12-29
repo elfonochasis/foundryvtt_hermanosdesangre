@@ -1,7 +1,7 @@
 {
   "id": "hermanos-de-sangre",
   "title": "Hermanos de Sangre",
-  "description": "Sistema para Hermanos de Sangre (The Hills Press), el juego de rol de operaciones especiales, y sus hacks Hard Boiled (cine de acción de Hong Kong), Blood of the Yakuza y A la deriva (estrés y trauma). Hojas tematizadas por ambientación con navegación vertical, Resolver la Situación con 3d6, Efectos, daño agrupado, Drama, KAG, persecuciones, vehículos, estrés y compendios.",
+  "description": "Operaciones especiales con Hermanos de Sangre y sus hacks Hard Boiled, Blood of the Yakuza y A la deriva: Resolver la Situación, Drama, persecuciones y 23 compendios.",
   "version": "1.0.0",
   "authors": [
     {
@@ -435,5 +435,40 @@
   "primaryTokenAttribute": "salud",
   "secondaryTokenAttribute": "drama",
   "background": "systems/hermanos-de-sangre/icons/marca/fondo.webp",
-  "flags": {}
+  "flags": {},
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
+      "caption": "Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-kowloon.webp",
+      "caption": "Hard Boiled: hoja neón y tarjetas con la regla de John Woo"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-irezumi.webp",
+      "caption": "Blood of the Yakuza: hoja washi con sellos hanko"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/combate-expediente.webp",
+      "caption": "Equipo de combate del juego base, como en la hoja del manual"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/equipo-expediente.webp",
+      "caption": "Inventario a dos columnas del juego base"
+    }
+  ]
 }
