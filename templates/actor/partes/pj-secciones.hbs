@@ -22,8 +22,8 @@
       <p class="hds-pie">Dos protecciones no se suman: cuenta la mayor.</p>
     </div>
     <div class="hds-bloque">
-      <h2 class="hds-titulo"><span>{{#if mando}}{{textos.monitor}}{{else}}Estados{{/if}}</span>{{#if mando}}<small class="hds-estado-txt e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</small>{{/if}}</h2>
-      {{#if mando}}{{> hds-monitor casillas=monitor ruta="salud" titulo="Monitor de estado"}}{{/if}}
+      <h2 class="hds-titulo"><span>{{textos.monitor}}</span><small class="hds-estado-txt e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</small></h2>
+      {{> hds-monitor casillas=monitor ruta="salud" titulo="Monitor de estado"}}
       {{> hds-estados}}
       {{#unless estados.length}}<p class="hds-vacio">Ningún efecto activo.</p>{{/unless}}
       <p class="hds-pie">Hemorragia: 1 punto cada 5 asaltos · Fuego: cada 2 · Aturdido: 1d6 asaltos.</p>

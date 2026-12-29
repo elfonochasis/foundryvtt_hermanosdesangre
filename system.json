@@ -26,10 +26,14 @@
   "styles": [
     "styles/fuentes.css",
     "styles/base.css",
+    "styles/temas/comun.css",
+    "styles/temas/ficha.css",
     "styles/temas/expediente.css",
     "styles/temas/mando.css",
     "styles/temas/kowloon.css",
+    "styles/temas/cartel.css",
     "styles/temas/irezumi.css",
+    "styles/temas/tatuaje.css",
     "styles/chat.css",
     "styles/apps.css",
     "styles/interfaz.css"

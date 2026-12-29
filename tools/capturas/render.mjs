@@ -47,7 +47,7 @@ async function hoja(Clase, doc, tab, clases, ancho, alto) {
   return ventana(doc.name, `hds-hoja ${clases} tema-${app.tema}`, ancho, alto, `<form>${plantillaFS(Clase.PARTS.hoja.template)(ctx)}</form>`);
 }
 
-async function pj(ambId, tab = "ficha", { estres = false, ancho = 880, alto = 820, avance = false } = {}) {
+async function pj(ambId, tab = "ficha", { estres = false, ancho = 980, alto = 840, avance = false } = {}) {
   ajustes.set("ambientacion", ambId);
   ajustes.set("regla-estres", estres ? "si" : "no");
   const a = crearPJ(ambId, { patologia: estres });
@@ -101,7 +101,7 @@ async function dialogo(ambId) {
   const r = calcular(ctx, { alcance: arma.system.ae, apuntar: actor.system.apuntar, cobertura: 2, modo: "sa" });
   const desg = r.desglose.map(x => `<li class="${x.base ? "base" : ""}${x.rls ? " rls" : ""}"><span>${x.label}</span><b>${x.base ? x.valor : (x.valor > 0 ? "+" : "") + x.valor}</b></li>`).join("");
   const resumen = `<script>document.currentScript.parentElement.querySelectorAll('.hds-resumen').forEach(o=>{o.querySelector('.r-dif').textContent='${r.dif}';o.querySelector('.r-mod').textContent='${r.capValor + r.bono >= 0 ? "+" : ""}${r.capValor + r.bono}';o.querySelector('.r-prob').textContent='${r.prob}%';o.querySelector('.r-desglose').innerHTML=${JSON.stringify(desg)};});document.currentScript.parentElement.querySelectorAll('[data-solo-modo]').forEach(e=>e.hidden=!e.dataset.soloModo.includes('sa'));document.currentScript.parentElement.querySelectorAll('select[name=cobertura]').forEach(s=>s.value='2')</script>`;
-  return ventana(d.window.title, `hds-dialogo tema-${amb(ambId).tema}`, 590, ambId === "base" ? 800 : 720, `<form class="dialog-form"><div class="dialog-content">${d.content}</div><footer class="form-footer"><button data-action="tirar"><i class="fa-solid fa-dice-d6"></i> Resolver</button><button><i class="fa-solid fa-xmark"></i> Cancelar</button></footer></form>${resumen}`, "fa-dice");
+  return ventana(d.window.title, `hds-dialogo tema-${amb(ambId).tema}`, 590, ambId === "base" ? 800 : 850, `<form class="dialog-form"><div class="dialog-content">${d.content}</div><footer class="form-footer"><button data-action="tirar"><i class="fa-solid fa-dice-d6"></i> Resolver</button><button><i class="fa-solid fa-xmark"></i> Cancelar</button></footer></form>${resumen}`, "fa-dice");
 }
 
 async function objeto(ambId, pack, nombre, tab = "datos") {
@@ -136,19 +136,21 @@ async function persecucion(ambId) {
   return ventana("Persecución", `hds-app hds-persecucion tema-${amb(ambId).tema}`, 640, 520, plantillaFS("templates/apps/persecucion.hbs")(ctx), "fa-person-running");
 }
 
+// Los ajustes son globales: las hojas se generan de una en una
+const enSerie = async (l, f) => { const r = []; for (const x of l) r.push(await f(x)); return r; };
 const conAmb = async (id, fn) => { ajustes.set("ambientacion", id); return fn(); };
 
 /* ---------- Páginas ---------- */
 const paginas = {
   "pj-expediente": pagina(await pj("base", "ficha", { ancho: 980, alto: 840 }) + await chat("base"), { ancho: 1366 }),
-  "pj-kowloon": pagina(await pj("hardboiled") + await chat("hardboiled"), { ancho: 1270, fondo: "#121318" }),
-  "pj-irezumi": pagina(await pj("yakuza") + await chat("yakuza"), { ancho: 1270, fondo: "#2b2822" }),
+  "pj-kowloon": pagina(await pj("hardboiled") + await chat("hardboiled"), { ancho: 1366, fondo: "#121318" }),
+  "pj-irezumi": pagina(await pj("yakuza") + await chat("yakuza"), { ancho: 1366, fondo: "#2b2822" }),
   "combate-expediente": pagina(await pj("base", "combate", { ancho: 980, alto: 720 }), { ancho: 1028 }),
   "equipo-expediente": pagina(await pj("base", "equipo", { ancho: 980, alto: 640 }), { ancho: 1028 }),
-  "combate-kowloon": pagina(await pj("hardboiled", "combate", { ancho: 820, alto: 620 }), { ancho: 868, fondo: "#121318" }),
-  "especial-irezumi": pagina(await pj("yakuza", "especial", { ancho: 820, alto: 620 }), { ancho: 868, fondo: "#2b2822" }),
+  "combate-kowloon": pagina(await pj("hardboiled", "combate", { ancho: 980, alto: 700 }), { ancho: 1028, fondo: "#121318" }),
+  "especial-irezumi": pagina(await pj("yakuza", "especial", { ancho: 980, alto: 700 }), { ancho: 1028, fondo: "#2b2822" }),
   "psique-expediente": pagina(await pj("base", "psique", { estres: true, ancho: 980, alto: 700 }), { ancho: 1028 }),
-  "contactos-irezumi": pagina(await pj("yakuza", "contactos", { ancho: 820, alto: 560 }), { ancho: 868, fondo: "#2b2822" }),
+  "contactos-irezumi": pagina(await pj("yakuza", "contactos", { ancho: 980, alto: 700 }), { ancho: 1028, fondo: "#2b2822" }),
   "pnj": pagina(await conAmb("yakuza", () => hoja(HojaPnj, crearPNJ("yak-pnj", "Oyabun"), "ficha", "hds-pnj", 720, 640))
     + await conAmb("hardboiled", () => hoja(HojaPnj, crearPNJ("hb-pnj", "Jefe de la tríada"), "ficha", "hds-pnj", 720, 640)), { ancho: 1490, fondo: "#2b2822" }),
   "pnj-expediente": pagina(await conAmb("base", () => hoja(HojaPnj, crearPNJ("base-pnj", "Soldado"), "ficha", "hds-pnj", 720, 600))
@@ -171,6 +173,16 @@ if (process.env.REVISION) {
     "rev-estres": pagina(await larga({ ancho: 980, alto: 840, estres: true }), { ancho: 1028 }),
     "rev-pestanas": pagina(await pj("base", "especial", { ancho: 780, alto: 620 }) + await pj("base", "contactos", { ancho: 780, alto: 620 }) + await pj("base", "historia", { ancho: 780, alto: 620 }) + await pj("base", "combate", { ancho: 600, alto: 620 }), { ancho: 1610 }),
     "rev-apps": pagina(await persecucion("base") + ventana("Mesa del DJ", "hds-app hds-mesa tema-expediente", 640, 640, plantillaFS("templates/apps/mesa-dj.hbs")(await mesa._prepareContext())), { ancho: 1330 }),
+    ...Object.fromEntries((await enSerie(["hardboiled", "yakuza"], async a => {
+      const largo = async o => (await pj(a, "ficha", o)).replaceAll(/Tequila Yuen|Kazuma Himura/g, "Maximiliano Fernández de Córdoba").replace(/--letras:1[23]/, a === "yakuza" ? "--letras:33" : "--letras:13").replace(/--letras:7/, "--letras:13");
+      return [
+        [`rev-estrecha-${a}`, pagina(await largo({ ancho: 780, alto: 780, avance: true }) + await largo({ ancho: 620, alto: 900 }) + await largo({ ancho: 450, alto: 900 }), { ancho: 1920 })],
+        [`rev-estres-${a}`, pagina(await largo({ estres: true }), { ancho: 1028 })],
+        [`rev-pestanas-${a}`, pagina((await enSerie(["combate", "especial", "equipo", "contactos", "historia"], t => pj(a, t, { ancho: 980, alto: 600 }))).join("") + await pj(a, "psique", { ancho: 980, alto: 600, estres: true }), { ancho: 2010 })],
+        [`rev-apps-${a}`, pagina(await persecucion(a) + await reclutamiento(a) + ventana("Mesa del DJ", `hds-app hds-mesa tema-${amb(a).tema}`, 640, 640, plantillaFS("templates/apps/mesa-dj.hbs")(await mesa._prepareContext())), { ancho: 2250 })],
+        [`rev-otros-${a}`, pagina(await conAmb(a, () => hoja(HojaPnj, crearPNJ(a === "yakuza" ? "yak-pnj" : "hb-pnj", a === "yakuza" ? "Oyabun" : "Jefe de la tríada"), "ficha", "hds-pnj", 720, 640)) + await conAmb(a, () => hoja(HojaVehiculo, crearVehiculo("HUMVEE"), "ficha", "hds-vehiculo", 760, 640)) + await objeto(a, a === "yakuza" ? "yak-armas" : "base-armas", a === "yakuza" ? "Katana" : "Pistola (alto calibre)"), { ancho: 2100 })]
+      ];
+    })).flat()),
     "rev-objetos": pagina(await objeto("base", "base-habilidades", process.env.HAB ?? "Artes Marciales", "auto") + await objeto("base", "base-armas", "Pistola (alto calibre)", "descripcion"), { ancho: 1190 })
   });
 }

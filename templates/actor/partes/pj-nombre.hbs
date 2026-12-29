@@ -1,0 +1,5 @@
+{{!-- Nombre y alias --}}
+<div class="pj-nombre">
+  <input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" aria-label="Nombre" style="--letras:{{nombreLargo}}" {{#unless editable}}disabled{{/unless}}>
+  <input class="pj-alias" type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="Alias" aria-label="Alias" {{#unless editable}}disabled{{/unless}}>
+</div>

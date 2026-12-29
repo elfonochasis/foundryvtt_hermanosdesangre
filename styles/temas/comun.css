@@ -1,0 +1,237 @@
+/* ==========================================================================
+   Estructura común de los tres temas: pestañas en línea, celdas rectas de
+   bordes compartidos y vídeo inverso para lo activo. Cada tema pone sus
+   colores, su letra (--f-etiqueta, --k = escala, --ks = espaciado, --caja) y
+   sus formas en su propio archivo. Ver DESIGN.md.
+   ========================================================================== */
+
+/* Fotos del inventario: sin el papel de los listados de Foundry */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) img[src*="/icons/fotos/"] { background: none !important; }
+
+.hds.application:is(.tema-expediente, .tema-kowloon, .tema-irezumi) { background: var(--hds-papel); border: 1px solid var(--hds-linea); border-radius: 0; color-scheme: var(--esquema); }
+.hds.application:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .window-content { background: var(--hds-papel); font-size: 14px; scrollbar-color: var(--hds-linea) transparent; }
+.hds.application:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .window-header { background: var(--hds-papel); color: var(--hds-tinta); border-bottom: 1px solid var(--hds-linea); border-radius: 0; font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.05em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) select option { background: var(--hds-panel); color: var(--hds-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(input, textarea)::placeholder { color: var(--hds-apagado); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(input, select, textarea):disabled { color: inherit; opacity: 1; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(input[type="text"], input[type="number"], select, textarea) { font-size: 14px; min-height: 28px; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(input, select, textarea):focus { box-shadow: 0 0 0 2px var(--foco); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(a, button, summary, [tabindex]):focus-visible, .hds-mensaje:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(a, button, summary):focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+
+
+/* Navegación: pestañas en línea sobre los paneles */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cuerpo { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav { flex-direction: row; flex-wrap: wrap; gap: 0; padding: 0; overflow: visible; border-bottom: 1px solid var(--hds-linea); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item { padding: 0 16px; height: 38px; justify-content: center; border: 0; border-right: 1px solid var(--hds-linea); font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.06em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item .hds-icono { display: none; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item span { display: inline; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item:hover { background: var(--hds-papel-2); color: var(--fuerte); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item.active { background: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-tab { padding: 18px 20px 20px; }
+
+/* Cabecera de PNJ, vehículos y objetos */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera { background: var(--hds-papel); border-bottom: 1px solid var(--hds-linea); padding: 0 20px 0 0; gap: 20px; align-items: stretch; grid-template-columns: 148px minmax(0, 1fr) auto; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-retrato { width: 148px; min-height: 148px; background: var(--fondo-retrato); border-right: 1px solid var(--hds-linea); display: flex; flex-direction: column; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-retrato img { width: 100%; height: 124px; flex: 1; object-position: 50% 15%; background: none; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-retrato img[src$=".svg"] { object-fit: contain; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-placa { position: static; background: var(--inv); color: var(--inv-tinta); font: var(--peso) calc(13px * var(--k))/22px var(--f-etiqueta); letter-spacing: calc(.06em * var(--ks)); padding: 0 4px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-identidad { padding: 14px 0; align-self: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-sobretitulo { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.08em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cinta { padding: 0; color: var(--alarma); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) input.hds-nombre { font: var(--peso-t) calc(32px * var(--k))/1.1 var(--f-etiqueta); text-transform: var(--caja); color: var(--fuerte); border: 0; border-bottom: 1px solid transparent; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) input.hds-nombre:hover:not(:disabled) { border-bottom-color: var(--hds-linea); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-id-campos label > span { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-sello { display: none; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcadores { height: auto; gap: 0; align-self: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcador { border: 1px solid var(--hds-linea); margin-left: -1px; min-width: 82px; height: 84px; background: var(--hds-panel); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcador > span:first-child { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.08em * var(--ks)); color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcador b { font: var(--peso-t) calc(34px * var(--k))/1 var(--f-etiqueta); font-variant-numeric: tabular-nums; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcador input { border: 0; background: none; font: var(--peso-t) calc(32px * var(--k))/1 var(--f-etiqueta); width: 60px; min-height: 36px; padding: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) a.hds-marcador:hover { background: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) a.hds-marcador:hover > span:first-child { color: var(--inv-tinta); }
+
+/* Títulos y acciones */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-titulo { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.1em * var(--ks)); color: var(--hds-tinta-suave); border-bottom: 1px solid var(--hds-linea); padding-bottom: 5px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-titulo small { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-titulo-accion { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.05em * var(--ks)); color: var(--hds-tinta); border: 0; padding: 0 4px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-titulo-accion:hover { background: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-pie { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-boton { background: var(--hds-panel); font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); padding: 6px 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-boton small { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-boton-mini { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-sello-mini { transform: none; font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-barra-acciones { gap: 8px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-aviso-crear { background: var(--hds-acento); color: var(--hds-acento-tinta); font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-aviso-crear button { background: var(--inv); color: var(--inv-tinta); border: 0; font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-campo > span, .hds-datos-personales label > span, .hds-rasgos label > span, .hds-recurso > span:first-child) { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.05em * var(--ks)); color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-check small { font-size: 13px; }
+.hds-dialogo:is(.tema-expediente, .tema-kowloon, .tema-irezumi) label.hds-check { flex-wrap: nowrap; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) textarea { box-sizing: border-box; max-width: 100%; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-monitor + .hds-barra-acciones { margin-top: 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-bloque .hds-monitor ~ .hds-estados { margin: 8px 0 4px; }
+
+/* Capacidades de PNJ */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-caps { gap: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap { grid-template-columns: 38px minmax(0, 1fr) auto; min-height: 33px; border-bottom: 1px solid var(--hds-linea-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-valor { order: -1; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) input.hds-cap-valor { width: 38px; height: 28px; border: 0; background: none; font: var(--peso-t) calc(20px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-nombre { padding: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-nombre:hover { color: var(--fuerte); text-decoration: underline; text-underline-offset: 4px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-label { font: var(--peso) calc(15px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.03em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-pips i { width: 13px; height: 6px; border: 0; background: var(--hds-linea-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cap-pips i.on { background: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-pnj .hds-cap { grid-template-columns: 38px minmax(0, 1fr) auto; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-pnj .hds-cap.especialidad .hds-cap-valor { background: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-pnj .hds-cap:not(.especialidad) .hds-cap-valor { opacity: 1; color: var(--hds-tinta-suave); }
+
+/* Monitores: segmentos; el daño los apaga y los raya en rojo */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-monitor { gap: 3px; margin-top: 3px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-casilla { aspect-ratio: auto; height: 32px; min-height: 32px; border: 1px solid var(--hds-tinta-suave); background: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-casilla:hover:not(:disabled) { border-color: var(--foco); box-shadow: 0 0 0 1px var(--foco); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-casilla.marcada { background: var(--hds-papel); border-color: var(--alarma); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-tacha { inset: 0; background: var(--trama); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-monitor-etiquetas { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); letter-spacing: 0; gap: 3px; color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-monitor-etiquetas span { border: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-estado-txt { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-estado-txt:is(.e-grave, .e-incapacitado, .e-muerto, .e-nervioso, .e-crisis, .e-inmovilizado, .e-destruido) { color: var(--alarma); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-estado { background: var(--hds-acento); color: var(--hds-acento-tinta); font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); padding: 2px 6px 2px 3px; }
+
+/* Armas */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-armas { gap: 0; border-top: 1px solid var(--hds-linea-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma { grid-template-columns: 96px minmax(0, 1fr) auto auto auto; background: none; border: 0; border-bottom: 1px solid var(--hds-linea-suave); padding: 6px 4px; gap: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma.guardada { opacity: 1; color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma.guardada .hds-arma-img { opacity: .45; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma:hover { background: var(--hds-panel); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-img img { width: 96px; height: 60px; object-fit: contain; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-nombre a { font: var(--peso) calc(17px * var(--k))/1.2 var(--f-etiqueta); letter-spacing: calc(.02em * var(--ks)); white-space: normal; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-nombre small { font-size: 13px; white-space: normal; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-stats { display: grid; grid-template-columns: 48px 64px 84px; gap: 8px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-extra { min-width: 104px; justify-content: flex-end; text-align: right; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-stats dt { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.06em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-stats dd { font-size: 15px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-stats div:first-child dd { font: var(--peso-t) calc(24px * var(--k))/1 var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-municion { font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-municion.vacia b { color: var(--alarma); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-balas i.llena, .hds-barra i) { background: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-controles { opacity: .8; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-controles a:hover { color: var(--fuerte); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-armas-mini li { font-size: 14px; padding: 5px 0; border-bottom: 1px solid var(--hds-linea-suave); align-items: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-armas-mini img { width: 42px; height: 28px; object-fit: contain; margin-right: 6px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-armas-mini span { font-size: 13px; }
+
+/* Listas, habilidades, contactos */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila-item { grid-template-columns: 56px minmax(0, 1fr) auto auto; padding: 5px 2px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila-item img { width: 56px; height: 40px; object-fit: contain; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila-nombre { font-size: 15px; white-space: normal; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila-info { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-tarjeta { border: 1px solid var(--hds-linea); background: var(--hds-panel); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-tarjeta h3 { font: var(--peso-t) calc(23px * var(--k))/1.15 var(--f-etiqueta); text-transform: var(--caja); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-caps { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-lema { font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-habilidades { gap: 0 24px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-habilidad { background: none; border: 0; border-bottom: 1px solid var(--hds-linea-suave); padding: 10px 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-hab-nombre { font: var(--peso) calc(16px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-habilidad p { font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-habilidad small { font-size: 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-auto { color: var(--hds-tinta-suave); font-size: 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-barra { background: var(--hds-panel); border-color: var(--hds-linea); font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-barra > span:first-child, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-manual { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-pips i { border-radius: 0; border-color: var(--inv); background: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-pips i.usado { background: var(--trama); border-color: var(--alarma); opacity: 1; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto { background: none; border-color: var(--hds-linea); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto.en-escena { outline: 0; border-color: var(--inv); box-shadow: inset 5px 0 0 var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto h3 { font: var(--peso) calc(17px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto h3 small, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto-nivel { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto dl { font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-contacto dt { font: var(--peso) calc(12px * var(--k))/20px var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-patologias small { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-patologia.episodio { background: color-mix(in srgb, var(--hds-acento) 22%, transparent); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) prose-mirror { background: var(--hds-papel); border-color: var(--hds-linea-suave); font-size: 14px; }
+
+/* PNJ, vehículos y objetos */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-categoria { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-categoria.sel, .hds-chip.on, .hds-modos a.sel) { background: var(--inv); border-color: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-chip { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-stats-vehiculo { gap: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-stats-vehiculo label { border: 1px solid var(--hds-linea); margin-left: -1px; background: var(--hds-panel); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-stats-vehiculo span { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); color: var(--hds-tinta-suave); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-stats-vehiculo input { border: 0; background: none; font: var(--peso-t) calc(32px * var(--k))/1 var(--f-etiqueta); min-height: 38px; padding: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-stats-vehiculo small { font-size: 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-tripulacion li.rol { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-maniobra b { font: var(--peso) calc(16px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-maniobra small { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-maniobra:hover { background: var(--hds-papel-2); border-color: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-maniobra.peligro b { color: var(--alarma); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera-item input.hds-nombre { font-size: 24px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-objeto .hds-cuerpo { grid-template-columns: minmax(0, 1fr); }
+
+/* Diálogos y aplicaciones */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo label { font-size: 14px; color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo label :is(select, input) { color: var(--hds-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo fieldset { border: 0; border-top: 1px solid var(--hds-linea); padding: 6px 0 8px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo legend { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); color: var(--hds-tinta); padding: 0 10px 0 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo footer.form-footer { gap: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo footer.form-footer button { min-height: 42px; margin-left: -1px; font: var(--peso) calc(15px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.06em * var(--ks)); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-dialogo footer.form-footer button:hover { background: var(--inv); border-color: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-rls-objetivo { color: var(--alarma); font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-rls-dialogo { grid-template-columns: minmax(0, 1fr) 190px; gap: 18px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen { border: 1px solid var(--hds-linea); padding: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras { gap: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras div { padding: 8px 12px; border-bottom: 1px solid var(--hds-linea); align-items: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras span { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras b { font: var(--peso-t) calc(34px * var(--k))/1 var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras div:last-child { background: var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras div:last-child > * { color: var(--inv-tinta); font-size: 30px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resumen-cifras div:last-child > span { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .r-desglose { font-size: 13px; padding: 4px 12px 8px !important; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .r-avisos p { color: var(--alarma); font-size: 13px; padding: 0 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-auto label b, .hds-auto small, .hds-efectos-lista span, .hds-opcion-hab small, .hds-nota-dialogo) { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-puntos b { color: var(--hds-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-puntos b.excedido, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-errores, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-tabla-reparto td.excede, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-presupuesto .exceso { color: var(--alarma); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-opcion-hab.sel, .hds-opcion-hab:has(input:checked)) { border-color: var(--inv); box-shadow: inset 4px 0 0 var(--inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-asistente-cabecera { border-bottom: 1px solid var(--hds-linea); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-asistente-cabecera h2 { font: var(--peso-t) calc(26px * var(--k)) var(--f-etiqueta); text-transform: var(--caja); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-pasos .hds-nav-item b { font: var(--peso-t) calc(15px * var(--k)) var(--f-etiqueta); width: auto; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-pasos .hds-nav-item i { margin-left: 4px; color: inherit; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-presupuesto { gap: 0; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-presupuesto div { margin-left: -1px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-presupuesto span { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-presupuesto b { font: var(--peso-t) calc(22px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-tabla-reparto, .hds-tabla-pjs) th { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); color: var(--hds-tinta-suave); border-bottom: 1px solid var(--hds-linea); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-tabla-reparto, .hds-tabla-pjs) td { font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-opcion { background: var(--hds-panel); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-opcion b { font: var(--peso) calc(15px * var(--k)) var(--f-etiqueta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-opcion small { font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-opcion.sel { background: var(--inv); border: 1px solid var(--hds-tinta); box-shadow: none; color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-ent-opcion.sel small { color: var(--inv-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-app button { background: var(--hds-panel); color: var(--hds-tinta); border: 1px solid var(--hds-linea); font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); min-height: 34px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-app button:hover:not(:disabled) { background: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi).hds-app .hds-boton-grande { background: var(--hds-acento); color: var(--hds-acento-tinta); border: 0; min-height: 44px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-fin, .hds-ventaja) { color: var(--inv-tinta); font-size: 14px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-distancia li a { border: 1px solid var(--hds-linea); margin-left: -1px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-distancia li.actual a { background: var(--inv); border-color: var(--inv); color: var(--inv-tinta); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-distancia li a small, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-bando small { font-size: 12px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-log { border-top: 1px solid var(--hds-linea); font-size: 13px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-log li span { color: var(--hds-tinta-suave); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-reglas-activas li.on i { color: var(--hds-tinta); }
+
+@container hds (max-width: 620px) {
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dos-col { grid-template-columns: minmax(0, 1fr); }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera { grid-template-columns: 96px minmax(0, 1fr); padding-right: 14px; gap: 14px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-retrato, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-retrato img { width: 96px; min-height: 96px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcadores { grid-column: 1 / -1; padding: 0 0 12px 14px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-marcador { height: 66px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-nav-item { padding: 0 11px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma { grid-template-columns: 72px minmax(0, 1fr) auto; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma-img img { width: 72px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma { gap: 2px 14px; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma .hds-controles { grid-column: 2; grid-row: 2; justify-self: start; }
+  :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-arma .hds-arma-extra { grid-column: 3; grid-row: 2; }
+}
+
+/* Cabecera de objeto: igual a cualquier ancho */
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera.hds-cabecera-item { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 16px; padding-right: 16px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera-item .hds-retrato, :is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera-item .hds-retrato img { width: 132px; height: 104px; min-height: 0; object-fit: contain; object-position: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera-item .hds-marcador { grid-column: auto; padding: 0; height: 74px; align-self: center; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-cabecera-item .hds-marcador b { font-size: 26px; }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-mesa-app .hds-rejilla3 label { display: flex; flex-direction: column; gap: 2px; }

@@ -1,0 +1,125 @@
+/* ==========================================================================
+   Ficha de personaje de Hard Boiled: cartel a la izquierda y ficha técnica a
+   la derecha. En las demás pestañas el cartel se estrecha y sigue a la vista.
+   ========================================================================== */
+
+.hds.tema-kowloon .hds-cartel .hds-cuerpo { grid-template-columns: 372px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+.hds.tema-kowloon .hds-cartel .hds-cuerpo:not(:has(.pj-ficha.active)) { grid-template-columns: 190px minmax(0, 1fr); }
+.ctl-lado { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.hds.tema-kowloon .hds-cartel .hds-nav-item { flex: 1 1 auto; padding: 0 9px; height: 44px; }
+
+/* ---------- Cartel ---------- */
+.ctl-cartel { position: relative; min-width: 0; overflow: hidden; background: #c8171c; color: #efe6d2; container-type: inline-size; }
+.ctl-cartel figure { position: absolute; inset: 0; margin: 0; cursor: pointer; }
+/* La imagen se multiplica sobre el rojo: cualquier retrato queda a dos tintas */
+.ctl-cartel figure img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; border: 0; filter: grayscale(1) contrast(1.25); mix-blend-mode: multiply; -webkit-mask: linear-gradient(#000 52%, transparent 80%); mask: linear-gradient(#000 52%, transparent 80%); }
+.ctl-cartel figure img[src$="/cartel.webp"] { filter: none; -webkit-mask: none; mask: none; }
+.ctl-cartel figure.icono img { object-fit: contain; object-position: 50% 30%; padding: 40px; }
+.ctl-titulo { position: absolute; right: 5cqi; top: 16px; font: 900 27cqw/1 var(--f-kanji); writing-mode: vertical-rl; pointer-events: none; }
+.ctl-pie { position: absolute; left: 6cqi; right: 5cqi; bottom: 20px; }
+.ctl-nombre { display: block; position: relative; cursor: text; }
+.ctl-nombre span { display: block; font: 400 min(29cqi, calc(212cqi / var(--letras)))/.84 "Bebas Neue", Impact, sans-serif; text-transform: uppercase; overflow-wrap: anywhere; padding-top: .08em; }
+.hds.tema-kowloon .ctl-nombre input.hds-nombre { position: absolute; left: -6px; right: 0; bottom: 0; opacity: 0; width: 100%; height: 48px; font: 400 30px/1 "Bebas Neue", sans-serif; color: #16110f; background: #efe6d2; border: 0; padding: 0 8px; }
+.hds.tema-kowloon .ctl-nombre input.hds-nombre:focus { opacity: 1; box-shadow: 0 0 0 2px #16110f; }
+.ctl-nombre:has(input:focus) span { visibility: hidden; }
+.ctl-nombre:has(input:not(:disabled)):hover span { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.hds .ctl-papel { font: 400 21px/1.1 "Bebas Neue", sans-serif; letter-spacing: .04em; margin: 12px 0 0; }
+.hds.tema-kowloon .ctl-pie input.pj-alias { font: 400 21px/1 "Bebas Neue", sans-serif; letter-spacing: .04em; color: #efe6d2; background: none; border: 0; border-bottom: 1px solid transparent; padding: 0; min-height: 26px; }
+.hds.tema-kowloon .ctl-pie input.pj-alias::placeholder { color: #ffd2c4; }
+.hds.tema-kowloon .ctl-pie input.pj-alias:hover:not(:disabled) { border-bottom-color: #efe6d2; }
+
+/* ---------- Ficha técnica ---------- */
+.hds.tema-kowloon .hds-cartel .hds-tab.pj-ficha { padding: 0; }
+.hds .hds-cartel .hds-tab.pj-ficha.active { display: grid; grid-template-rows: auto minmax(max-content, 1fr) auto; }
+.hds-cartel .pj-vida { border: 0; padding: 14px 22px 0; }
+.hds-cartel .pj-titulo { color: #16110f; }
+.hds-cartel .pj-titulo > a { font-size: 16px; }
+.hds-cartel .pj-titulo b { font-weight: 400; color: #b51217; }
+.hds-cartel .pj-titulo b:is(.e-sano, .e-tranquilo) { color: #16110f; }
+.hds-cartel .pj-segmentos { grid-template-columns: repeat(8, 1fr); gap: 4px; }
+.hds.tema-kowloon .hds-cartel .pj-seg { height: 78px; border: 0; background: url("../../icons/ui/paloma.svg") 50% 0 / 56px no-repeat; color: #16110f; font-size: 18px; padding: 58px 0 0; overflow: visible; }
+.hds.tema-kowloon .hds-cartel .pj-seg.marcada { background-image: url("../../icons/ui/paloma-perdida.svg"); color: #b51217; text-shadow: none; }
+.hds.tema-kowloon .hds-cartel .pj-seg:hover:not(:disabled) { box-shadow: 0 3px 0 #c8171c; }
+/* El estrés no son palomas: tira corta de segmentos */
+.hds.tema-kowloon .hds-cartel .pj-estres .pj-seg { height: 26px; padding: 0; background: #16110f; color: #efe6d2; font-size: 16px; overflow: hidden; }
+.hds.tema-kowloon .hds-cartel .pj-estres .pj-seg.marcada { background: var(--trama) #efe6d2; box-shadow: inset 0 0 0 2px #c8171c; color: #16110f; }
+/* Con estrés, todo más junto para que quepa sin desplazar */
+.hds-cartel .pj-ficha:has(.pj-estres) .pj-cap { height: 31px; }
+.hds-cartel .pj-ficha:has(.pj-estres) .pj-cap-nombre { font-size: 24px; padding-block: 3px 0; }
+.hds.tema-kowloon .hds-cartel .pj-ficha:has(.pj-estres) .pj-cap input { height: 31px; line-height: 31px; font-size: 35px; }
+.hds.tema-kowloon .hds-cartel .pj-ficha:has(.pj-estres) .pj-segmentos:not(.pj-estres) .pj-seg { height: 66px; background-size: 46px; padding-top: 47px; }
+.hds-cartel .pj-ficha:has(.pj-estres) .pj-vida { padding-top: 8px; }
+.hds-cartel .pj-ficha:has(.pj-estres) .pj-vida .pj-segmentos + .pj-titulo { margin-top: 4px; }
+.hds-cartel .pj-ficha:has(.pj-estres) .ctl-medio { padding-block: 6px 8px; }
+.ctl-medio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr); gap: 0 30px; padding: 12px 22px 14px; }
+
+/* Capacidades como títulos de crédito: nombre a la derecha, valor en rojo */
+.hds-cartel .pj-cap { grid-template-columns: minmax(0, 1fr) 46px; height: 35px; gap: 12px; border: 0; }
+.hds-cartel .pj-cap-nombre { justify-self: end; font-size: 26px; line-height: 1; padding: 4px 0 1px; }
+.hds.tema-kowloon .hds-cartel .pj-cap input { grid-column: 2; grid-row: 1; width: 46px; height: 35px; font-size: 40px; line-height: 35px; color: #c8171c; text-align: left; padding: 2px 0 0; }
+.hds.tema-kowloon .hds-cartel .pj-cap.v0 input { color: #6c6253; }
+.hds.tema-kowloon .hds-cartel .pj-cap.de-entrenamiento input { background: none; color: #c8171c; }
+.hds-cartel .pj-cap.de-entrenamiento .pj-cap-nombre { background: #16110f; color: #efe6d2; padding: 4px 9px 1px; }
+.hds-cartel .pj-pips { display: none; }
+.hds-cartel .en-avance .pj-cap { grid-template-columns: minmax(0, 1fr) 30px 34px; }
+.hds.tema-kowloon .hds-cartel .en-avance .pj-cap input { width: 30px; }
+
+.hds-cartel .pj-cifras { border: 0; gap: 4px 14px; }
+.hds-cartel .pj-cifras > * { border: 0; padding: 0; }
+.hds-cartel .pj-cifras > * > span { font-size: 19px; line-height: 1; }
+.hds-cartel .pj-cifras b { font-size: 62px; line-height: .88; }
+.hds-cartel .pj-cifras > a:hover { background: none; color: #c8171c; }
+.hds-cartel .pj-cifras > a:hover span { color: #c8171c; }
+.hds-cartel .pj-avance { grid-column: 1 / -1; justify-content: flex-start; gap: 12px; }
+.hds.tema-kowloon .hds-cartel .pj-avance input { font-size: 34px; width: 64px; }
+.hds-cartel .pj-especial .pj-titulo { font-size: 18px !important; margin-top: 8px; color: #65463a; }
+.hds-cartel .pj-ent { font-weight: 600; }
+.hds-cartel .pj-especial li a { font: 600 14px/1.4 var(--f-cuerpo); text-transform: none; }
+.hds-cartel .pj-rasgos { gap: 3px; margin-top: 8px; }
+.hds-cartel .pj-rasgos label { grid-template-columns: 88px minmax(0, 1fr) 24px; }
+.hds-cartel .pj-rasgos span { grid-column: auto; font-size: 17px; }
+.hds.tema-kowloon .hds-cartel .pj-rasgos input { font-size: 15px; font-weight: 600; }
+
+/* ---------- Armas: franja negra ---------- */
+.hds-cartel .pj-armas { border: 0; background: #16110f; color: #efe6d2; grid-auto-columns: minmax(142px, 1fr); }
+.hds-cartel .pj-armas li { background: none; border-left-color: #4a3f37; padding: 10px 12px; }
+.hds-cartel .pj-arma span { line-height: 1; min-height: 2em; font-size: 19px; }
+.hds-cartel .pj-arma img { height: 66px; }
+.hds.tema-kowloon .hds-cartel .pj-arma img[src*="/icons/"] { filter: grayscale(1) contrast(1.15) brightness(1.7); }
+.hds-cartel .pj-armas footer { font-size: 13px; }
+.hds-cartel .pj-armas footer b { font-size: 36px; line-height: .85; color: #ff5a50; }
+.hds-cartel .pj-armas footer a.vacia { color: #ff8b80; }
+.hds-cartel .pj-armas li:not(.hds-vacio):is(:hover, :focus-within) { background: #c8171c; color: #fff8ea; }
+.hds-cartel .pj-armas li:is(:hover, :focus-within) footer :is(b, a.vacia) { color: #fff8ea; }
+.hds-cartel .pj-armas li.hds-vacio { color: #cbbfa8; }
+
+/* ---------- Ventanas estrechas ---------- */
+@container hds (max-width: 900px) {
+  .hds.tema-kowloon .hds-cartel .hds-cuerpo { grid-template-columns: 270px minmax(0, 1fr); }
+  .hds.tema-kowloon .hds-cartel .hds-cuerpo:not(:has(.pj-ficha.active)) { grid-template-columns: 130px minmax(0, 1fr); }
+  .hds.tema-kowloon .hds-cartel .hds-nav-item { height: 36px; font-size: 16px; }
+  .ctl-medio { gap: 0 18px; padding-inline: 16px; }
+  .hds-cartel .pj-vida { padding-inline: 16px; }
+  .hds-cartel .pj-cap-nombre { font-size: 23px; }
+  .hds-cartel .pj-cifras b { font-size: 50px; }
+}
+@container hds (max-width: 700px) {
+  .hds.tema-kowloon .hds-cartel .hds-cuerpo, .hds.tema-kowloon .hds-cartel .hds-cuerpo:not(:has(.pj-ficha.active)) { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  .ctl-cartel { height: 128px; }
+  .hds-cuerpo:not(:has(.pj-ficha.active)) .ctl-cartel { height: 64px; }
+  .ctl-cartel figure { left: 45%; }
+  .ctl-cartel figure img { object-position: 50% 22%; }
+  .ctl-cartel figure img[src$="/cartel.webp"] { object-position: 50% 44%; -webkit-mask: linear-gradient(90deg, transparent, #000 40%); mask: linear-gradient(90deg, transparent, #000 40%); }
+  .ctl-titulo { display: none; }
+  .ctl-pie { left: 16px; right: 40%; bottom: 10px; }
+  .ctl-nombre span { font-size: min(36px, calc(80cqi / var(--letras))); }
+  .ctl-cartel figure img { -webkit-mask: linear-gradient(90deg, transparent, #000 40%); mask: linear-gradient(90deg, transparent, #000 40%); }
+  .hds .ctl-papel { font-size: 17px; margin-top: 4px; }
+  .hds.tema-kowloon .ctl-pie input.pj-alias { font-size: 17px; min-height: 20px; height: 20px; }
+  .hds-cuerpo:not(:has(.pj-ficha.active)) :is(.ctl-papel, .ctl-pie input.pj-alias) { display: none; }
+}
+@container hds (max-width: 480px) {
+  .ctl-medio { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .hds-cartel .pj-cap { grid-template-columns: minmax(0, 1fr) 40px; }
+  .hds.tema-kowloon .hds-cartel .pj-seg { background-size: 38px; padding-top: 40px; height: 60px; font-size: 14px; }
+}

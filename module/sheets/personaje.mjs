@@ -9,10 +9,13 @@ import { generarContacto } from "../apps/kag.mjs";
 import { Reclutamiento } from "../apps/reclutamiento.mjs";
 import { primerosAuxilios, quedateConmigo } from "../apps/curacion.mjs";
 
+/** Imagen de cada tema para personajes sin retrato propio. */
+const SIN_RETRATO = { expediente: "silueta", kowloon: "cartel", irezumi: "tatuaje" };
+
 export class HojaPersonaje extends HojaActorHdS {
   static DEFAULT_OPTIONS = {
     classes: ["hds-personaje"],
-    position: { width: 860, height: 780 },
+    position: { width: 980, height: 840 },
     actions: {
       reclutar: HojaPersonaje.#reclutar,
       mejorar: HojaPersonaje.#mejorar,
@@ -34,13 +37,6 @@ export class HojaPersonaje extends HojaActorHdS {
   };
 
   static PARTS = { hoja: { template: plantilla("actor/personaje.hbs"), scrollable: [".hds-tab"] } };
-
-  /** La ficha del juego base es apaisada; el resto conserva el tamaño común. */
-  _initializeApplicationOptions(options) {
-    const actor = options.document;
-    if (actor && amb(ambientacionDe(actor)).tema === "expediente") options = { ...options, position: { width: 980, height: 840, ...options.position } };
-    return super._initializeApplicationOptions(options);
-  }
 
   modoAvance = false;
 
@@ -85,12 +81,13 @@ export class HojaPersonaje extends HojaActorHdS {
         estresTratado: s.estres.value ? tiempoRecuperacion(s.estres.value, true) : null
       },
       sinCrear: !s.creado && s.puntosCapacidad === 0,
-      mando: ctx.tema === "expediente",
       armasEnMano: this._armas().filter(x => x.s.equipada),
-      // Los iconos por defecto no son retratos: en la cámara se ve una silueta
-      retrato: /\/icons\/actores\/.+\.svg$/.test(a.img ?? "") || /mystery-man/.test(a.img ?? "") ? `${ctx.ruta}/icons/actores/silueta.webp` : a.img,
+      // Los iconos por defecto no son retratos: se ve la imagen del tema
+      retrato: /\/icons\/actores\/.+\.svg$/.test(a.img ?? "") || /mystery-man/.test(a.img ?? "") ? `${ctx.ruta}/icons/actores/${SIN_RETRATO[ctx.tema] ?? "silueta"}.webp` : a.img,
       retratoIcono: /\.svg$/.test(a.img ?? "") && !/\/icons\/actores\//.test(a.img) && !/mystery-man/.test(a.img),
       nombreLargo: Math.max(12, a.name.length),
+      // En el cartel el nombre ocupa varias líneas: manda la palabra más larga y no más de tres líneas
+      letrasCartel: Math.max(6, Math.ceil(a.name.length / 2.6), ...a.name.split(/\s+/).map(p => p.length)),
       kagTxt: `${s.kag.libres}/${s.kag.max}`,
       kagPips: Array.from({ length: s.kag.max }, (_, i) => ({ n: i, usado: i < s.kag.usados })),
       reglaNoGrave: reglaActiva("noEsTanGrave") ? nombreRegla("noEsTanGrave") : null,

@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Ficha de personaje de Blood of the Yakuza: el retrato ocupa todo el alto a
+   la derecha y los datos van a su izquierda. En las demás pestañas queda como
+   una franja al borde.
+   ========================================================================== */
+
+.hds.tema-irezumi .hds-tatuaje .hds-cuerpo { position: relative; grid-template-columns: minmax(0, 1fr) 38px; grid-template-rows: minmax(0, 1fr); }
+.tat-figura { position: absolute; right: 0; top: 0; bottom: 0; width: 54%; margin: 0; cursor: pointer; }
+.tat-figura img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; border: 0; filter: contrast(1.04) saturate(1.05); -webkit-mask: linear-gradient(90deg, transparent, #000 32%); mask: linear-gradient(90deg, transparent, #000 32%); }
+.tat-figura.icono img { object-fit: contain; padding: 60px 80px 200px; }
+.hds-tatuaje .hds-paneles { position: relative; z-index: 1; pointer-events: none; }
+.hds-tatuaje .hds-tab > * { pointer-events: auto; }
+.hds-cuerpo:not(:has(.pj-ficha.active)) .tat-figura { width: 210px; opacity: .8; }
+.hds.tema-irezumi .hds-tatuaje .hds-tab:not(.pj-ficha) { pointer-events: auto; padding-right: 150px; }
+
+/* Pestañas: tiras verticales de papel al borde */
+.hds.tema-irezumi .hds-tatuaje .hds-nav { position: relative; z-index: 2; flex-direction: row; flex-wrap: nowrap; border: 0; background: none; padding: 14px 0; gap: 3px; writing-mode: vertical-rl; }
+.hds.tema-irezumi .hds-tatuaje .hds-nav-item { width: 38px; height: auto; flex: 1 1 auto; max-height: 112px; min-width: 0; min-height: 0; padding: 4px 0; font-size: 15px; border: 0; background: #efe5cf; color: #1d2130; letter-spacing: 0; }
+.hds.tema-irezumi .hds-tatuaje .hds-nav-item:hover { background: #fff6e2; color: #9c1a12; }
+.hds.tema-irezumi .hds-tatuaje .hds-nav-item.active { background: #b8261c; color: #fbf1dc; }
+
+/* ---------- Ficha ---------- */
+.hds.tema-irezumi .hds-tatuaje .hds-tab.pj-ficha { padding: 18px 0 14px 28px; box-sizing: border-box; }
+.hds .hds-tatuaje .hds-tab.pj-ficha.active { display: flex; flex-direction: column; gap: 10px; position: relative; }
+.hds-tatuaje .pj-ficha > * { width: 474px; flex: 0 0 auto; }
+.hds-tatuaje .pj-ficha > .pj-titulo { margin-bottom: -10px; }
+.hds-tatuaje .pj-titulo { color: var(--hds-tinta); font-size: 17px !important; }
+.hds-tatuaje .pj-titulo > a { font-size: 14px; }
+.hds-tatuaje .pj-titulo b { font-weight: 700; }
+
+.hds-tatuaje .tat-cabecera { width: 560px; display: grid; grid-template-columns: 474px auto; gap: 20px; align-items: start; }
+.hds-tatuaje .pj-nombre { container-type: inline-size; }
+.hds.tema-irezumi .hds-tatuaje input.hds-nombre { font: 700 min(48px, calc(172cqi / var(--letras)))/1.15 "Shippori Mincho", serif; text-transform: none; color: #fff6e2; padding: 0; border: 0; border-bottom: 1px solid transparent; }
+.hds.tema-irezumi .hds-tatuaje input.pj-alias { font: 700 18px "Shippori Mincho", serif; color: #d0c19c; background: none; border: 0; border-bottom: 1px solid transparent; padding: 0; }
+.hds.tema-irezumi .hds-tatuaje :is(input.hds-nombre, input.pj-alias):hover:not(:disabled) { border-bottom-color: #6a6d7c; }
+.tat-sello { background: #b8261c; color: #fbf1dc; font: 38px/1 var(--f-kanji); writing-mode: vertical-rl; padding: 9px 5px; justify-self: start; }
+
+/* Capacidades: kanji, nombre y valor en dos columnas */
+.hds-tatuaje .pj-caps { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); grid-auto-flow: column; column-gap: 26px; }
+.hds-tatuaje .pj-cap { grid-template-columns: 32px minmax(0, 1fr) 38px; height: 39px; border-bottom-color: #6a6d7c; }
+.hds-tatuaje .pj-kanji { display: grid; place-items: center; grid-column: 1; grid-row: 1; width: 32px; height: 32px; font: 24px/1 var(--f-kanji); color: #d0c19c; }
+.hds-tatuaje .de-entrenamiento .pj-kanji { background: #b8261c; color: #fbf1dc; }
+.hds-tatuaje .pj-cap-nombre { font-size: 18px; }
+.hds.tema-irezumi .hds-tatuaje .pj-cap input, .hds.tema-irezumi .hds-tatuaje .pj-cap.de-entrenamiento input { grid-column: 3; grid-row: 1; width: 38px; font-size: 28px; text-align: right; background: none; color: inherit; }
+.hds-tatuaje .pj-pips { display: none; }
+.hds-tatuaje .en-avance .pj-cap { grid-template-columns: 32px minmax(0, 1fr) 24px 30px; gap: 7px; }
+.hds.tema-irezumi .hds-tatuaje .en-avance .pj-cap input { width: 24px; }
+.hds-tatuaje .en-avance .pj-mejorar { width: 30px; }
+
+/* Monitor: escamas solapadas */
+.hds-tatuaje .pj-vida { background: none; border: 0; padding: 0; }
+.hds-tatuaje .pj-vida .pj-titulo { flex-wrap: wrap; gap: 2px 12px; }
+.hds-tatuaje .pj-vida .pj-titulo > span:first-child { white-space: nowrap; }
+.hds-tatuaje .pj-efectos { order: 3; flex-basis: 100%; justify-content: flex-start; font-size: 14px; }
+.hds-tatuaje .pj-efectos:not(:has(em, .hds-estado)) { display: none; }
+.hds-tatuaje .pj-titulo > .pj-efectos + a { margin-left: auto; }
+.hds-tatuaje .pj-segmentos { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0; }
+.hds.tema-irezumi .hds-tatuaje .pj-seg { height: 86px; padding: 66px 0 0; border: 0; background: url("../../icons/ui/escama.svg") 50% 0 / 100% 64px no-repeat; color: var(--hds-tinta); font-size: 12px; letter-spacing: 0; overflow: visible; }
+.hds.tema-irezumi .hds-tatuaje .pj-seg.marcada { background-image: url("../../icons/ui/escama-herida.svg"); }
+.hds.tema-irezumi .hds-tatuaje .pj-seg:hover:not(:disabled) { box-shadow: 0 -3px 0 #fff6e2; }
+.hds.tema-irezumi .hds-tatuaje .pj-estres .pj-seg { height: 24px; padding: 0; border: 1px solid #efe5cf; margin-left: -1px; background: #2f5570; font-size: 11.5px; letter-spacing: 0; }
+.hds.tema-irezumi .hds-tatuaje .pj-estres .pj-seg.marcada { background: var(--trama) #1d2130; }
+
+/* Cifras en línea */
+.hds-tatuaje .pj-cifras { grid-template-columns: 1fr 1fr 1.3fr 1fr .9fr; border: 0; }
+.hds-tatuaje .pj-cifras > * { border: 0; padding: 0; }
+.hds-tatuaje .pj-cifras span { font-size: 15px; }
+.hds-tatuaje .pj-cifras b { font-size: 35px; }
+.hds-tatuaje .pj-cifras > a:hover { background: none; color: #ff8a76; }
+.hds-tatuaje .pj-cifras > a:hover span { color: #ff8a76; }
+.hds-tatuaje .pj-contador { justify-content: flex-start; gap: 9px; }
+.hds-tatuaje .pj-avance { grid-column: auto; flex-direction: column; align-items: flex-start; justify-content: flex-start; }
+.hds.tema-irezumi .hds-tatuaje .pj-avance input { font-size: 35px; min-height: 0; height: 37px; width: 70px; text-align: left; }
+
+/* Armas */
+.hds-tatuaje .pj-armas { border: 0; background: none; gap: 14px; grid-auto-columns: minmax(136px, 1fr); margin-top: auto; }
+.hds-tatuaje .pj-armas li { background: none; border: 0; border-top: 1px solid #d0c19c; padding: 7px 0 0; }
+.hds-tatuaje .pj-arma img { height: 56px; }
+.hds-tatuaje .pj-arma span { font-size: 16px; }
+.hds-tatuaje .pj-armas li:not(.hds-vacio):is(:hover, :focus-within) { background: #1d2130; color: #ff8a76; }
+.hds-tatuaje .pj-armas li:is(:hover, :focus-within) footer a.vacia { color: #ff8a76; }
+
+/* Rasgos y especialización, sobre el grabado */
+.hds-tatuaje .pj-ficha > .tat-rasgos { position: absolute; right: 14px; bottom: 14px; width: 226px; background: rgba(29, 33, 48, .93); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+.tat-rasgos .pj-rasgos { gap: 2px; }
+.hds.tema-irezumi .hds-tatuaje .pj-rasgos input { font: 700 17px "Shippori Mincho", serif; min-height: 24px; border-bottom-color: transparent; }
+.hds.tema-irezumi .hds-tatuaje .pj-rasgos input:hover { border-bottom-color: #6a6d7c; }
+.tat-rasgos .pj-especial .pj-titulo { font-size: 14px !important; color: #d0c19c; min-height: 0; }
+
+/* Con estrés, todo un poco más junto para que quepa sin desplazar */
+.hds-tatuaje .pj-ficha:has(.pj-estres) { gap: 7px; }
+.hds-tatuaje .pj-ficha:has(.pj-estres) .pj-cap { height: 37px; }
+.hds.tema-irezumi .hds-tatuaje .pj-ficha:has(.pj-estres) .pj-segmentos:not(.pj-estres) .pj-seg { height: 68px; padding-top: 48px; background-size: 100% 48px; }
+
+/* ---------- Ventanas estrechas ---------- */
+@container hds (max-width: 880px) {
+  .hds-tatuaje .pj-ficha > .tat-rasgos { position: static; width: 474px; padding: 0; background: none; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .hds-tatuaje .pj-armas { margin-top: 0; }
+  .tat-figura { width: calc(100% - 420px); }
+  .hds-tatuaje .tat-cabecera { grid-template-columns: minmax(0, 1fr) auto; width: 474px; }
+  .hds-cuerpo:not(:has(.pj-ficha.active)) .tat-figura { width: 130px; }
+  .hds.tema-irezumi .hds-tatuaje .hds-tab:not(.pj-ficha) { padding-right: 70px; }
+}
+@container hds (max-width: 700px) {
+  .hds.tema-irezumi .hds-tatuaje .hds-tab.pj-ficha { padding: 14px 14px 14px 18px; }
+  .hds-tatuaje .pj-ficha > *, .hds-tatuaje .pj-ficha > .tat-rasgos { width: auto; }
+  .hds-tatuaje .tat-cabecera { grid-template-columns: minmax(0, 1fr) auto; }
+  .tat-figura { width: 70%; }
+  .tat-figura img, .hds-cuerpo:not(:has(.pj-ficha.active)) .tat-figura img { opacity: .22; }
+  .hds.tema-irezumi .hds-tatuaje .hds-tab:not(.pj-ficha) { padding-right: 16px; }
+}
+@container hds (max-width: 480px) {
+  .hds-tatuaje .pj-caps { grid-template-columns: 1fr; grid-auto-flow: row; }
+  .hds-tatuaje .pj-cifras { grid-template-columns: repeat(3, 1fr); }
+  .hds.tema-irezumi .hds-tatuaje .pj-seg { white-space: normal; line-height: 1.05; height: 94px; }
+  .hds-tatuaje .pj-ficha > .tat-rasgos { grid-template-columns: 1fr; }
+}

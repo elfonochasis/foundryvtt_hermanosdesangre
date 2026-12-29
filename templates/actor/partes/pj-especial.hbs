@@ -1,0 +1,7 @@
+{{!-- Entrenamiento avanzado y Habilidades --}}
+<div class="pj-especial">
+  <h2 class="pj-titulo"><span>Especialización</span></h2>
+  {{#if entrenamiento}}<p class="pj-ent" data-item-id="{{entrenamiento.id}}"><a data-action="mostrar">{{entrenamiento.name}}</a></p>
+  {{else}}<p class="hds-vacio">Suelta aquí un Entrenamiento avanzado.</p>{{/if}}
+  <ul>{{#each habilidades}}<li data-item-id="{{id}}" data-drag-item="{{id}}"><a data-action="mostrar" data-tooltip="{{resumen}}">{{name}}</a></li>{{/each}}</ul>
+</div>

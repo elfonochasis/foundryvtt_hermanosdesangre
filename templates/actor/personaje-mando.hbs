@@ -4,76 +4,27 @@
   <aside class="hds-aviso-crear"><p>Personaje sin alistar.</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Reclutamiento</button></aside>
   {{/if}}
   <div class="hds-cuerpo">
-    <div class="mnd-barra">{{> hds-nav}}<span class="mnd-marca">{{amb.label}}</span></div>
+    <div class="pj-barra">{{> hds-nav}}<span class="pj-marca">{{amb.label}}</span></div>
     <div class="hds-paneles">
-      <section class="hds-tab mnd-ficha {{tab.ficha}}" data-group="primary" data-tab="ficha">
-        <div class="mnd-alto">
-          <figure class="mnd-camara {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="Cambiar retrato"><img src="{{retrato}}" alt="{{actor.name}}"><span class="mnd-visor" aria-hidden="true"></span></figure>
+      <section class="hds-tab pj-ficha {{tab.ficha}}" data-group="primary" data-tab="ficha">
+        <div class="pj-alto">
+          <figure class="pj-camara {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="Cambiar retrato"><img src="{{retrato}}" alt="{{actor.name}}"><span class="pj-visor" aria-hidden="true"></span></figure>
 
-          <div class="mnd-izquierda">
-            <h2 class="mnd-titulo"><span>Capacidades</span><a class="{{#if modoAvance}}on{{/if}}" data-action="modoAvance" data-tooltip="Gasta puntos de Avance para mejorar Capacidades">{{#if modoAvance}}Terminar{{else}}Mejorar{{/if}}</a></h2>
-            <ol class="mnd-caps {{#if modoAvance}}en-avance{{/if}}">
-              {{#each capacidades}}
-              <li class="mnd-cap {{#if entrenamiento}}de-entrenamiento{{/if}} v{{valor}}">
-                <input type="number" name="system.capacidades.{{k}}.value" value="{{valor}}" min="0" max="5" aria-label="{{label}}" {{#unless @root.editable}}disabled{{/unless}}>
-                <a class="mnd-cap-nombre" data-action="tirar" data-cap="{{k}}" data-drag-cap="{{k}}" data-tooltip="{{estimacion}}{{#if entrenamiento}}, de tu entrenamiento{{/if}}. Clic: tirar · Mayús: Dificultad 12 sin diálogo">{{label}}</a>
-                {{#if @root.modoAvance}}<a class="mnd-mejorar" data-action="mejorar" data-cap="{{k}}" data-tooltip="+1 por {{#if (hdsGt valor 3)}}2{{else}}1{{/if}} de Avance" aria-label="Mejorar {{label}}"><i class="fa-solid fa-plus"></i></a>
-                {{else}}<span class="mnd-pips" aria-hidden="true">{{#each pips}}<i class="{{#if this}}on{{/if}}"></i>{{/each}}</span>{{/if}}
-              </li>
-              {{/each}}
-            </ol>
+          <div class="pj-izquierda">
+            {{> hds-pj-capacidades}}
           </div>
 
-          <div class="mnd-derecha">
-            <div class="mnd-cifras">
-              <a data-action="iniciativa" data-tooltip="Detectar + Disparar + Luchar. Clic: tirar iniciativa"><span>Reacción</span><b>{{system.reaccion}}</b></a>
-              <div data-tooltip="{{#if system.llevaBlindaje}}Blindaje que llevas{{else}}Sin blindaje{{/if}}"><span>Blindaje</span><b>{{system.blindaje}}</b></div>
-              <div data-tooltip="Repite dados o cancela daño (máx. 3)"><span>Drama</span><div class="mnd-contador"><b>{{system.drama.value}}</b><span class="mnd-mm"><a data-action="contador" data-ruta="system.drama.value" data-delta="1" data-min="0" data-max="3" aria-label="Sumar Drama"><i class="fa-solid fa-plus"></i></a><a data-action="contador" data-ruta="system.drama.value" data-delta="-1" data-min="0" data-max="3" aria-label="Quitar Drama"><i class="fa-solid fa-minus"></i></a></span></div></div>
-              <div data-tooltip="Contactos disponibles en esta sesión"><span>KAG</span><b>{{kagTxt}}</b></div>
-              <label class="mnd-avance" data-tooltip="Puntos para mejorar Capacidades y comprar Habilidades"><span>Avance</span><input type="number" name="system.avance.value" value="{{system.avance.value}}" min="0" {{#unless editable}}disabled{{/unless}}></label>
-            </div>
-            <div class="mnd-rasgos">
-              <label><span>Motivación</span><input type="text" name="system.personalidad.motivacion" value="{{system.personalidad.motivacion}}" placeholder="—"><a data-action="rasgo" data-rasgo="motivacion" data-tooltip="Tirar 2d6" aria-label="Tirar motivación"><i class="fa-solid fa-dice"></i></a></label>
-              <label><span>Virtud</span><input type="text" name="system.personalidad.virtud" value="{{system.personalidad.virtud}}" placeholder="—"><a data-action="rasgo" data-rasgo="virtud" data-tooltip="Tirar 2d6" aria-label="Tirar virtud"><i class="fa-solid fa-dice"></i></a></label>
-              <label><span>Defecto</span><input type="text" name="system.personalidad.defecto" value="{{system.personalidad.defecto}}" placeholder="—"><a data-action="rasgo" data-rasgo="defecto" data-tooltip="Tirar 2d6" aria-label="Tirar defecto"><i class="fa-solid fa-dice"></i></a></label>
-            </div>
-            <div class="mnd-especial">
-              <h2 class="mnd-titulo"><span>Especialización</span></h2>
-              {{#if entrenamiento}}<p class="mnd-ent" data-item-id="{{entrenamiento.id}}"><a data-action="mostrar">{{entrenamiento.name}}</a></p>
-              {{else}}<p class="hds-vacio">Suelta aquí un Entrenamiento avanzado.</p>{{/if}}
-              <ul>{{#each habilidades}}<li data-item-id="{{id}}" data-drag-item="{{id}}"><a data-action="mostrar" data-tooltip="{{resumen}}">{{name}}</a></li>{{/each}}</ul>
-            </div>
+          <div class="pj-derecha">
+            {{> hds-pj-cifras}}
+            {{> hds-pj-rasgos}}
+            {{> hds-pj-especial}}
           </div>
 
-          <div class="mnd-nombre">
-            <input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" aria-label="Nombre" style="--letras:{{nombreLargo}}" {{#unless editable}}disabled{{/unless}}>
-            <input class="mnd-alias" type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="Alias" aria-label="Alias" {{#unless editable}}disabled{{/unless}}>
-          </div>
+          {{> hds-pj-nombre}}
         </div>
 
-        <div class="mnd-vida">
-          <h2 class="mnd-titulo"><span>{{textos.monitor}}</span><b class="hds-estado-txt e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</b>
-            <span class="mnd-efectos">{{> hds-estados}}{{#if system.impulso}}<em data-tooltip="Resta a la Dificultad de tu próxima tirada">Impulso −{{system.impulso}}</em>{{/if}}{{#if system.apuntar}}<em>Apuntando {{system.apuntar}}</em>{{/if}}{{#if system.furia}}<em>Furia +2</em>{{/if}}</span>
-            {{#if recuperacion.salud}}<a data-action="descanso" data-tooltip="Curación total: {{recuperacion.salud.normal}} de reposo">Recuperar</a>{{/if}}</h2>
-          <div class="mnd-segmentos" role="group" aria-label="Monitor de estado">
-            {{#each monitor}}<button type="button" class="mnd-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="salud" data-tooltip="{{label}}{{#if dif}}: +{{dif}} a la Dificultad{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "sano")}}{{corto}}{{#if dif}} +{{dif}}{{/if}}{{/unless}}</button>{{/each}}
-          </div>
-          {{#if estres}}
-          <h2 class="mnd-titulo"><span>Monitor de estrés</span><b class="hds-estado-txt e-{{system.estres.estado.id}}">{{system.estres.estado.label}}</b></h2>
-          <div class="mnd-segmentos mnd-estres" role="group" aria-label="Monitor de estrés">
-            {{#each monitorEstres}}<button type="button" class="mnd-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="estres" data-tooltip="{{label}}{{#if pen}}: −{{pen}} a la tirada{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "tranquilo")}}{{#if primeraEstado}}{{corto}}{{#if pen}} −{{pen}}{{/if}}{{/if}}{{/unless}}</button>{{/each}}
-          </div>
-          {{/if}}
-        </div>
-
-        <ol class="mnd-armas">
-          {{#each armasEnMano}}
-          <li data-item-id="{{id}}" data-drag-item="{{id}}">
-            <a class="mnd-arma" data-action="usar" data-tooltip="{{#if explosivo}}Detonar{{else}}Atacar (Mayús: sin diálogo){{/if}}"><span>{{name}}</span><img src="{{img}}" alt=""></a>
-            <footer><span>{{ae}}{{#unless (hdsEq modos "—")}} · {{modos}}{{/unless}}{{#if municion}}<a class="{{#if municion.vacia}}vacia{{/if}}" data-action="recargar" data-tooltip="Recargar">{{municion.valor}}/{{municion.max}} balas</a>{{else}}{{#if cantidad}}<br>Quedan {{cantidad}}{{/if}}{{/if}}</span><b>{{dano}}</b></footer>
-          </li>
-          {{else}}<li class="hds-vacio">Sin armas en la mano. Arrástralas desde los compendios de Logística.</li>{{/each}}
-        </ol>
+        {{> hds-pj-vida}}
+        {{> hds-pj-armas}}
       </section>
 
       {{> hds-pj-secciones}}

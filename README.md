@@ -10,7 +10,7 @@
 
 Sistema para jugar a **Hermanos de Sangre** (The Hills Press), el juego de rol de operaciones especiales, y a sus hacks **Hard Boiled** (cine de acción de Hong Kong), **Blood of the Yakuza** y **A la deriva** (estrés y trauma) en [Foundry Virtual Tabletop](https://foundryvtt.com).
 
-Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: un **puesto de mando** para el juego base (tu personaje en la cámara de seguimiento, monitor de estado por segmentos y las armas empuñadas a mano), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
+Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: un **puesto de mando** para el juego base (tu personaje en la cámara de seguimiento, monitor de estado por segmentos y las armas empuñadas a mano), un **cartel de cine** a tres tintas para Hard Boiled (tu retrato en rojo y negro, las Capacidades como títulos de crédito y palomas que se van con cada herida) y un **grabado de irezumi** para Blood of the Yakuza (el retrato a todo el alto, kanji en cada Capacidad y escamas que se tiñen de bermellón).
 
 - **Foundry:** v13 y v14 (verificado en 14) · **Idioma:** español · **ID:** `hermanos-de-sangre`
 
@@ -30,7 +30,7 @@ Después, en *Configuración del juego → Hermanos de Sangre*, elige la **ambie
 
 | | Juego base | Hard Boiled | Blood of the Yakuza |
 |---|---|---|---|
-| Tema | Hoja de servicio | Neón de Kowloon | Washi e irezumi |
+| Tema | Puesto de mando | Cartel de cine | Irezumi y grabado |
 | Entrenamientos | Tirador, CQC, Reconocimiento, Inteligencia, Apoyo, Piloto, Instructor K9 | Policía, Agente Encubierto, Pandillero, Gángster, Ejecutor, Artista Marcial | Chimpira, Heiho, Ijime, Kuromaku, Yojimbo |
 | Motivaciones | Tabla base | Lealtad, honor… | Lealtad, honor… |
 | Reglas activas por defecto | ninguna | John Woo, Jackie Chan, Chow Yun Fat, Johnny Wong, Tsui Hark, Ringo Lam | John Woo, «Beat» Takeshi, Takashi Miike |
@@ -38,8 +38,8 @@ Después, en *Configuración del juego → Hermanos de Sangre*, elige la **ambie
 Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los ajustes. **A la deriva** se activa aparte y funciona con cualquier ambientación. Cada actor puede usar una ambientación distinta a la del mundo (desde su pestaña Historia/Notas), útil para crossovers.
 
 <p align="center">
-  <img src="docs/capturas/pj-kowloon.webp" alt="Hard Boiled: hoja neón y tarjetas con la regla de John Woo" width="440">
-  <img src="docs/capturas/pj-irezumi.webp" alt="Blood of the Yakuza: hoja washi con sellos hanko" width="440">
+  <img src="docs/capturas/pj-kowloon.webp" alt="Hard Boiled: ficha de cartel de cine y tarjetas con la regla de John Woo" width="440">
+  <img src="docs/capturas/pj-irezumi.webp" alt="Blood of the Yakuza: ficha con grabado de Kuniyoshi" width="440">
 </p>
 
 ## Qué incluye
@@ -72,7 +72,7 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 - Disparos: alcance limitado al AE del arma, cobertura, movimiento, visibilidad (visión nocturna y linterna), tamaño, disparo localizado, apuntar (Paciencia hasta 5), miras, láser, agarre, R3, rociada, zona mortal (una fila por blanco) y munición.
 - Mayúsculas + clic: tirada directa con Dificultad 12.
 
-<p align="center"><img src="docs/capturas/dialogo-rls.webp" alt="Diálogo de Resolver la Situación en los temas expediente y Kowloon" width="900"></p>
+<p align="center"><img src="docs/capturas/dialogo-rls.webp" alt="Diálogo de Resolver la Situación en el juego base y en Hard Boiled" width="900"></p>
 
 ### Efectos, daño y Drama
 - Gasta los puntos de Efecto en un diálogo (Daño crítico, Punto vital, Punto débil, Aturdir, Hemorragia…) con los Efectos del arma y los de la localización.

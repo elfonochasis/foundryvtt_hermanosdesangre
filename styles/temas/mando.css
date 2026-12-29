@@ -4,25 +4,21 @@
    especialización a la derecha; monitor de estado y armas en la franja baja.
    ========================================================================== */
 
-.hds-mando .mnd-barra { display: flex; border-bottom: 1px solid #4a504c; }
-.hds-mando .mnd-barra .hds-nav { flex: 1; border: 0; }
-.mnd-marca { font: 900 15px/38px "Cinzel", Georgia, serif; color: var(--mnd-alarma); padding: 0 20px; white-space: nowrap; }
+.hds-mando .pj-barra { display: flex; border-bottom: 1px solid #4a504c; }
+.hds-mando .pj-barra .hds-nav { flex: 1; border: 0; }
+.pj-marca { font: 900 15px/38px "Cinzel", Georgia, serif; color: var(--alarma); padding: 0 20px; white-space: nowrap; }
 
-.hds.tema-expediente .hds-tab.mnd-ficha { padding: 0; }
-.hds .hds-tab.mnd-ficha.active { display: grid; grid-template-rows: minmax(max-content, 1fr) auto auto; }
-
-.mnd-titulo { display: flex; align-items: center; gap: 12px; min-height: 24px; font: 500 14px "Oswald", sans-serif !important; text-transform: uppercase; letter-spacing: .1em; color: #a7ada8; }
-.mnd-titulo > a { margin-left: auto; font-size: 13px; letter-spacing: .05em; color: #d9ddd8; padding: 0 6px; border: 1px solid #4a504c; }
-.mnd-titulo > a:hover, .mnd-titulo > a.on { background: #d9ddd8; color: #0b0d0d; }
+.hds.tema-expediente .hds-tab.pj-ficha { padding: 0; }
+.hds .hds-tab.pj-ficha.active { display: grid; grid-template-rows: minmax(max-content, 1fr) auto auto; }
 
 /* ---------- Cámara ---------- */
-.mnd-alto { position: relative; display: grid; grid-template-columns: 276px minmax(0, 1fr) 276px; grid-template-rows: minmax(0, 1fr) auto; gap: 0 16px; padding: 16px 20px 12px; min-height: 470px; box-sizing: border-box; }
-.mnd-camara { position: absolute; inset: 0; margin: 0; cursor: pointer; overflow: hidden; display: flex; justify-content: center; }
-.mnd-camara img { height: 100%; width: min(56%, 620px); object-fit: cover; object-position: 50% 12%; border: 0; filter: grayscale(1) contrast(1.12) !important; -webkit-mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent), linear-gradient(#000 60%, transparent 96%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent) intersect, linear-gradient(#000 60%, transparent 96%); }
-.mnd-camara.icono img { object-fit: contain; padding: 50px 90px 130px; }
-.mnd-camara::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(transparent 0 2px, rgba(0, 0, 0, .22) 2px 3px); pointer-events: none; }
+.pj-alto { position: relative; display: grid; grid-template-columns: 276px minmax(0, 1fr) 276px; grid-template-rows: minmax(0, 1fr) auto; gap: 0 16px; padding: 16px 20px 12px; min-height: 470px; box-sizing: border-box; }
+.pj-camara { position: absolute; inset: 0; margin: 0; cursor: pointer; overflow: hidden; display: flex; justify-content: center; }
+.pj-camara img { height: 100%; width: min(56%, 620px); object-fit: cover; object-position: 50% 12%; border: 0; filter: grayscale(1) contrast(1.12) !important; -webkit-mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent), linear-gradient(#000 60%, transparent 96%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent) intersect, linear-gradient(#000 60%, transparent 96%); }
+.pj-camara.icono img { object-fit: contain; padding: 50px 90px 130px; }
+.pj-camara::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(transparent 0 2px, rgba(0, 0, 0, .22) 2px 3px); pointer-events: none; }
 /* Retícula: cuatro esquinas y cuatro marcas */
-.mnd-visor { --c: #d9ddd8; --r: #ff6167; position: absolute; z-index: 1; top: 34px; bottom: 112px; left: 50%; width: min(300px, 32%); translate: -50% 0; pointer-events: none;
+.pj-visor { --c: #d9ddd8; --r: #ff6167; position: absolute; z-index: 1; top: 34px; bottom: 112px; left: 50%; width: min(300px, 32%); translate: -50% 0; pointer-events: none;
   background:
     linear-gradient(var(--c), var(--c)) 0 0 / 32px 2px, linear-gradient(var(--c), var(--c)) 0 0 / 2px 32px,
     linear-gradient(var(--c), var(--c)) 100% 0 / 32px 2px, linear-gradient(var(--c), var(--c)) 100% 0 / 2px 32px,
@@ -31,109 +27,36 @@
     linear-gradient(var(--r), var(--r)) 50% 0 / 2px 14px, linear-gradient(var(--r), var(--r)) 50% 100% / 2px 14px,
     linear-gradient(var(--r), var(--r)) 0 50% / 14px 2px, linear-gradient(var(--r), var(--r)) 100% 50% / 14px 2px;
   background-repeat: no-repeat; }
-.mnd-izquierda, .mnd-derecha { position: relative; z-index: 2; grid-row: 1 / 3; }
-.mnd-izquierda { grid-column: 1; }
-.mnd-derecha { grid-column: 3; display: flex; flex-direction: column; gap: 14px; }
-.mnd-nombre { position: relative; z-index: 2; grid-column: 2; grid-row: 2; text-align: center; display: flex; flex-direction: column; container-type: inline-size; }
-.hds.tema-expediente .mnd-nombre input.hds-nombre { text-align: center; background: none; font: 700 clamp(22px, calc(190cqi / var(--letras)), 46px)/1.1 "Oswald", sans-serif; height: auto; padding: 0; text-shadow: 0 2px 14px #000, 0 0 4px #000; }
-.hds.tema-expediente .mnd-nombre input.mnd-alias { text-align: center; background: none; border: 0; border-bottom: 1px solid transparent; font: 500 16px "Oswald", sans-serif; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 6px #000; }
-.hds.tema-expediente .mnd-nombre input.mnd-alias:hover:not(:disabled) { border-bottom-color: #4a504c; }
-
-/* ---------- Capacidades ---------- */
-.mnd-cap { display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px; gap: 10px; align-items: center; height: 34px; border-bottom: 1px solid #2c312e; }
-.hds.tema-expediente .mnd-cap input { width: 34px; height: 29px; min-height: 0; padding: 0; border: 0; background: none; font: 600 21px/1 "Oswald", sans-serif; appearance: textfield; -moz-appearance: textfield; }
-.hds .mnd-cap input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.hds.tema-expediente .mnd-cap.de-entrenamiento input { background: #d9ddd8; color: #0b0d0d; }
-.mnd-cap-nombre { font: 500 16px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .03em; }
-.mnd-cap-nombre:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-.mnd-cap.v0 { color: #8b928d; }
-.hds.tema-expediente .mnd-cap.v0 input { color: #8b928d; }
-.mnd-pips { display: flex; gap: 3px; }
-.mnd-pips i { flex: 1; height: 7px; background: #2c312e; }
-.mnd-pips i.on { background: #d9ddd8; }
-.hds .mnd-mejorar { justify-self: end; width: 34px; height: 26px; display: grid; place-items: center; background: #cf2a31; color: #fff; }
-.hds .mnd-mejorar:hover { background: #d9ddd8; color: #0b0d0d; }
-
-/* ---------- Cifras y rasgos ---------- */
-.mnd-cifras { display: grid; grid-template-columns: 1fr 1fr; border: solid #4a504c; border-width: 1px 0 0 1px; background: rgba(11, 13, 13, .72); }
-.mnd-cifras > * { padding: 7px 12px 8px; border: solid #4a504c; border-width: 0 1px 1px 0; }
-.mnd-cifras span { font: 500 13px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em; color: #a7ada8; }
-.mnd-cifras b { display: block; font: 600 34px/1.05 "Oswald", sans-serif; font-variant-numeric: tabular-nums; }
-.mnd-cifras > a:hover { background: #d9ddd8; color: #0b0d0d; }
-.mnd-cifras > a:hover span { color: #0b0d0d; }
-.mnd-contador { display: flex; justify-content: space-between; align-items: center; }
-.mnd-mm { display: flex; gap: 4px; }
-.mnd-mm a { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid #4a504c; font-size: 11px; color: #d9ddd8; }
-.mnd-mm a:hover { background: #d9ddd8; color: #0b0d0d; }
-.mnd-avance { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
-.hds.tema-expediente .mnd-avance input { width: 54px; border: 0; background: none; font: 600 22px/1 "Oswald", sans-serif; min-height: 26px; padding: 0; }
-.mnd-rasgos { display: flex; flex-direction: column; gap: 6px; }
-.mnd-rasgos label { display: grid; grid-template-columns: minmax(0, 1fr) 26px; align-items: center; }
-.mnd-rasgos span { grid-column: 1 / -1; font: 500 13px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .08em; color: #a7ada8; }
-.hds.tema-expediente .mnd-rasgos input { border: 0; border-bottom: 1px solid #2c312e; background: none; font-size: 16px; padding: 0; min-height: 26px; }
-.mnd-rasgos a { text-align: center; color: #a7ada8; }
-.mnd-rasgos a:hover { color: #fff; }
-.mnd-ent { font-size: 15px; line-height: 1.25; margin: 2px 0 5px !important; }
-.mnd-especial ul { display: flex; flex-wrap: wrap; gap: 5px; }
-.mnd-especial li a { display: block; font: 500 13px/1.4 "Oswald", sans-serif; padding: 2px 8px; border: 1px solid #4a504c; background: #0b0d0d; }
-.mnd-especial li a:hover { background: #d9ddd8; color: #0b0d0d; }
-
-/* ---------- Monitor de estado ---------- */
-.mnd-vida { padding: 8px 20px 14px; border-top: 1px solid #2c312e; background: #0b0d0d; position: relative; z-index: 2; }
-.mnd-vida .mnd-titulo { margin-bottom: 6px; }
-.mnd-vida .mnd-segmentos + .mnd-titulo { margin-top: 10px; }
-.mnd-titulo b { color: #d9ddd8; font-weight: 500; }
-.mnd-efectos { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px 14px; letter-spacing: .04em; }
-.mnd-efectos + a { margin-left: 0; }
-.mnd-efectos .hds-estados { margin: 0; }
-.mnd-efectos em { font-style: normal; color: #d9ddd8; }
-.mnd-segmentos { display: grid; grid-template-columns: repeat(4, 1fr) 1.4fr 1.4fr 1.1fr 1.1fr; gap: 4px; }
-.mnd-segmentos.mnd-estres { grid-template-columns: repeat(8, 1fr); }
-.hds .mnd-seg { height: 34px; min-height: 0; margin: 0; padding: 0; border: 1px solid #a7ada8; background: #d9ddd8; color: #0b0d0d; font: 500 14px "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; line-height: 1; cursor: pointer; white-space: nowrap; overflow: hidden; }
-.hds .mnd-seg:hover:not(:disabled) { box-shadow: 0 0 0 2px #fff; }
-.hds .mnd-seg.marcada { background: var(--mnd-trama) #0b0d0d; border-color: #ff6167; color: #fff; text-shadow: 0 0 4px #000, 0 0 4px #000; }
-
-/* ---------- Armas ---------- */
-.mnd-armas { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(188px, 1fr); overflow-x: auto; border-top: 1px solid #4a504c; scrollbar-width: thin; }
-.mnd-armas li { display: flex; flex-direction: column; background: #121514; border-left: 1px solid #4a504c; padding: 9px 14px; min-width: 0; }
-.mnd-armas li:first-child { border-left: 0; }
-.mnd-armas li.hds-vacio { padding: 26px 20px; font-size: 14px; }
-.mnd-arma { flex: 1; display: flex; flex-direction: column; }
-.mnd-arma span { font: 500 16px/1.2 "Oswald", sans-serif; text-transform: uppercase; }
-.mnd-arma img { width: 100%; height: 92px; border: 0; margin: auto 0 2px; object-fit: contain; }
-.mnd-armas footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; font-size: 14px; line-height: 1.3; }
-.mnd-armas footer > span > a { display: block; text-decoration: underline; text-underline-offset: 3px; }
-.mnd-armas footer a.vacia { color: var(--mnd-alarma); }
-.mnd-armas footer b { font: 600 28px/1 "Oswald", sans-serif; }
-.mnd-armas li:not(.hds-vacio):is(:hover, :focus-within) { background: #d9ddd8; color: #0b0d0d; }
-.mnd-armas li:is(:hover, :focus-within) footer a.vacia { color: #a3141b; }
-.tema-expediente .mnd-armas li:is(:hover, :focus-within) img[src*="/icons/fotos/"] { filter: grayscale(1); }
-
-/* Con el monitor de estrés, las armas ceden sitio para que quepa todo sin desplazar */
-.mnd-ficha:has(.mnd-estres) .mnd-arma img { height: 42px; }
+.pj-izquierda, .pj-derecha { position: relative; z-index: 2; grid-row: 1 / 3; }
+.pj-izquierda { grid-column: 1; }
+.pj-derecha { grid-column: 3; display: flex; flex-direction: column; gap: 14px; }
+.hds-mando .pj-nombre { position: relative; z-index: 2; grid-column: 2; grid-row: 2; text-align: center; display: flex; flex-direction: column; container-type: inline-size; }
+.hds.tema-expediente .pj-nombre input.hds-nombre { text-align: center; background: none; font: 700 clamp(22px, calc(190cqi / var(--letras)), 46px)/1.1 "Oswald", sans-serif; height: auto; padding: 0; text-shadow: 0 2px 14px #000, 0 0 4px #000; }
+.hds.tema-expediente .pj-nombre input.pj-alias { text-align: center; background: none; border: 0; border-bottom: 1px solid transparent; font: 500 16px "Oswald", sans-serif; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 6px #000; }
+.hds.tema-expediente .pj-nombre input.pj-alias:hover:not(:disabled) { border-bottom-color: #4a504c; }
 
 /* ---------- Ventanas estrechas ---------- */
 @container hds (max-width: 880px) {
-  .mnd-alto { grid-template-columns: 236px minmax(0, 1fr) 224px; gap: 0 12px; padding-inline: 14px; }
-  .mnd-cap { grid-template-columns: 34px minmax(0, 1fr) 62px; }
-  .mnd-marca { display: none; }
-  .mnd-arma img { height: 66px; }
+  .hds-mando .pj-alto { grid-template-columns: 236px minmax(0, 1fr) 224px; gap: 0 12px; padding-inline: 14px; }
+  .hds-mando .pj-cap { grid-template-columns: 34px minmax(0, 1fr) 62px; }
+  .hds-mando .pj-marca { display: none; }
+  .hds-mando .pj-arma img { height: 66px; }
 }
 @container hds (max-width: 720px) {
-  .hds .hds-tab.mnd-ficha.active { display: block; }
-  .mnd-alto { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 300px auto auto; gap: 0 18px; min-height: 0; }
-  .mnd-camara { bottom: auto; height: 330px; }
-  .mnd-camara img { width: 80%; }
-  .mnd-visor { width: 210px; bottom: 100px; }
-  .mnd-nombre { grid-column: 1 / -1; grid-row: 1; align-self: end; }
-  .mnd-izquierda, .mnd-derecha { grid-row: 2; margin-top: 16px; }
-  .mnd-izquierda { grid-column: 1; }
-  .mnd-derecha { grid-column: 2; }
-  .mnd-segmentos { grid-template-columns: repeat(4, 1fr); }
-  .mnd-segmentos.mnd-estres { grid-template-columns: repeat(4, 1fr); }
+  .hds-mando .hds-tab.pj-ficha.active { display: block; }
+  .hds-mando .pj-alto { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 300px auto auto; gap: 0 18px; min-height: 0; }
+  .hds-mando .pj-camara { bottom: auto; height: 330px; }
+  .hds-mando .pj-camara img { width: 80%; }
+  .hds-mando .pj-visor { width: 210px; bottom: 100px; }
+  .hds-mando .pj-nombre { grid-column: 1 / -1; grid-row: 1; align-self: end; }
+  .hds-mando .pj-izquierda, .hds-mando .pj-derecha { grid-row: 2; margin-top: 16px; }
+  .hds-mando .pj-izquierda { grid-column: 1; }
+  .hds-mando .pj-derecha { grid-column: 2; }
+  .hds-mando .pj-segmentos { grid-template-columns: repeat(4, 1fr); }
+  .hds-mando .pj-segmentos.pj-estres { grid-template-columns: repeat(4, 1fr); }
 }
 @container hds (max-width: 480px) {
-  .mnd-alto { grid-template-columns: minmax(0, 1fr); }
-  .mnd-izquierda, .mnd-derecha { grid-column: 1; }
-  .mnd-derecha { grid-row: 3; }
+  .hds-mando .pj-alto { grid-template-columns: minmax(0, 1fr); }
+  .hds-mando .pj-izquierda, .hds-mando .pj-derecha { grid-column: 1; }
+  .hds-mando .pj-derecha { grid-row: 3; }
 }
