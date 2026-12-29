@@ -6,11 +6,11 @@
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
 [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_hermanosdesangre/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/releases)
 
-<p align="center"><img src="docs/capturas/pj-expediente.webp" alt="Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado" width="900"></p>
+<p align="center"><img src="docs/capturas/pj-expediente.webp" alt="Puesto de mando del juego base con tarjetas de tirada, daño y daño aplicado" width="900"></p>
 
 Sistema para jugar a **Hermanos de Sangre** (The Hills Press), el juego de rol de operaciones especiales, y a sus hacks **Hard Boiled** (cine de acción de Hong Kong), **Blood of the Yakuza** y **A la deriva** (estrés y trauma) en [Foundry Virtual Tabletop](https://foundryvtt.com).
 
-Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: la **hoja de personaje del manual** para el juego base (franja roja de portada, celdas rotuladas en rojo, Monitor de estado con corazones pixelados y la segunda página de Equipo de combate e inventario), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
+Cada ambientación tiene su propia identidad en hojas, chat, diálogos y pausa: un **puesto de mando** para el juego base (tu personaje en la cámara de seguimiento, monitor de estado por segmentos y las armas empuñadas a mano), el **neón de Kowloon** para Hard Boiled (rótulos encendidos, claqueta y casquillos) y el **washi e irezumi** de Blood of the Yakuza (olas seigaiha, sellos hanko, tinta sumi).
 
 - **Foundry:** v13 y v14 (verificado en 14) · **Idioma:** español · **ID:** `hermanos-de-sangre`
 
@@ -45,7 +45,7 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 ## Qué incluye
 
 ### Hojas con navegación vertical
-- **Juego base fiel a la hoja oficial** (pp. 146-147 del manual): Información personal con retrato, Capacidades en celdas rojas, KAG / Puntos de Drama / Avance, Motivación y Reacción, Virtudes y Defectos con tirada, Monitor de estado con corazones y rótulos verticales, Blindaje (Protección/Blindaje), Idiomas, Efectos y heridas y Especialización. En Combate y Logística, las tablas *Equipo de combate* (Arma · Daño · Cap. · Modo · Alcance · Efecto) e *Inventario* a dos columnas con filas en blanco, como en papel.
+- **Juego base en una sola pantalla:** retrato en el centro, las doce Capacidades a la izquierda (las de tu entrenamiento, en vídeo inverso) y Reacción, Blindaje, Drama, KAG, Avance, rasgos y especialización a la derecha. Debajo, el Monitor de estado (y el de estrés con *A la deriva*) y las armas empuñadas con alcance, modos, munición y daño: un clic para disparar. Sin retrato propio se ve una silueta.
 - **Personaje:** Ficha (12 Capacidades con tirada al clic, Monitor de Estado de 8 casillas, rasgos con tirada 2d6, KAG, Avance, Impulso), Combate (armas con munición, apuntar, iniciativa, blindaje, estados), Habilidades (entrenamiento y Habilidades Especiales), Logística, Contactos, Psique (con A la deriva) e Historia.
 - **PNJ:** figurante, secundario o principal. Nivel + especialidades (vacío = usa el Nivel) o Capacidades completas con rango (importante, élite, superior). Notas confidenciales solo para el DJ.
 - **Vehículo:** VEL/EST/TRI/PAS/BLI con valores efectivos por daño, monitor de Estructura + 4 y estados, tripulación por arrastre, maniobras, incidentes, taller y armamento integrado.
@@ -54,8 +54,8 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 - La navegación se pliega a iconos en ventanas estrechas. Arrastra Capacidades u objetos a la barra de macros.
 
 <p align="center">
-  <img src="docs/capturas/combate-expediente.webp" alt="Equipo de combate del juego base, como en la hoja del manual" width="440">
-  <img src="docs/capturas/equipo-expediente.webp" alt="Inventario a dos columnas del juego base" width="440">
+  <img src="docs/capturas/combate-expediente.webp" alt="Pestaña Combate del juego base" width="440">
+  <img src="docs/capturas/equipo-expediente.webp" alt="Pestaña Logística del juego base" width="440">
 </p>
 
 <p align="center">
@@ -100,7 +100,8 @@ Todas las reglas opcionales se pueden forzar a *activada* o *desactivada* en los
 - Dice So Nice!: colores de cada ambientación (opcional).
 
 <p align="center">
-  <img src="docs/capturas/reclutamiento.webp" alt="Asistente de reclutamiento" width="440">
+  <img src="docs/capturas/reclutamiento.webp" alt="Asistente de reclutamiento en Blood of the Yakuza" width="440">
+  <img src="docs/capturas/reclutamiento-expediente.webp" alt="Asistente de reclutamiento del juego base" width="440">
   <img src="docs/capturas/contactos-irezumi.webp" alt="Conozco a un tipo… en Blood of the Yakuza" width="440">
 </p>
 

@@ -12,8 +12,10 @@ Este sistema es un proyecto de aficionado sin ánimo de lucro. Los compendios co
 ## Fotografías
 Las 125 fotos de armas, equipo, blindaje y vehículos (`icons/fotos/`) son de [Wikimedia Commons](https://commons.wikimedia.org), con licencia libre (dominio público, CC0, CC BY, CC BY-SA, GFDL, OGL o uso libre con atribución). Autoría, enlace y licencia de cada una en [`icons/fotos/CREDITOS.md`](icons/fotos/CREDITOS.md). Se les ha quitado el fondo y se han reescalado con `tools/fotos.mjs`; cada versión recortada conserva la licencia de su original.
 
+La silueta de los personajes sin retrato (`icons/actores/silueta.webp`) parte de [«161114-Z-CO490-001»](https://commons.wikimedia.org/wiki/File:161114-Z-CO490-001_(30998769175).jpg), de Senior Airman Tyler Woodward (380th Air Expeditionary Wing, U.S. Department of Defense), en dominio público. Recortada, en gris y oscurecida. Su uso no implica respaldo del Departamento de Defensa.
+
 ## Tipografías (SIL Open Font License 1.1)
-Black Ops One (James Grieshaber, Eben Sorkin) · Stardos Stencil (Vernon Adams) · Special Elite (Astigmatic) · IBM Plex Sans Condensed (IBM) · Bebas Neue (Dharma Type) · Barlow Condensed (Jeremy Tribby) · Shippori Mincho (Fontdasu) · Yuji Syuku (Kinuta Font Factory) · Noto Serif TC (Google). Las tipografías CJK están recortadas a los caracteres que usa el sistema.
+Oswald (Vernon Adams) · Cinzel (Natanael Gama) · Black Ops One (James Grieshaber, Eben Sorkin) · Stardos Stencil (Vernon Adams) · Special Elite (Astigmatic) · IBM Plex Sans Condensed (IBM) · Bebas Neue (Dharma Type) · Barlow Condensed (Jeremy Tribby) · Shippori Mincho (Fontdasu) · Yuji Syuku (Kinuta Font Factory) · Noto Serif TC (Google). Las tipografías CJK están recortadas a los caracteres que usa el sistema.
 
 ## Código
 MIT · elfonochasis.

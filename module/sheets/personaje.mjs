@@ -35,6 +35,13 @@ export class HojaPersonaje extends HojaActorHdS {
 
   static PARTS = { hoja: { template: plantilla("actor/personaje.hbs"), scrollable: [".hds-tab"] } };
 
+  /** La ficha del juego base es apaisada; el resto conserva el tamaño común. */
+  _initializeApplicationOptions(options) {
+    const actor = options.document;
+    if (actor && amb(ambientacionDe(actor)).tema === "expediente") options = { ...options, position: { width: 980, height: 840, ...options.position } };
+    return super._initializeApplicationOptions(options);
+  }
+
   modoAvance = false;
 
   get pestanas() {
@@ -78,14 +85,12 @@ export class HojaPersonaje extends HojaActorHdS {
         estresTratado: s.estres.value ? tiempoRecuperacion(s.estres.value, true) : null
       },
       sinCrear: !s.creado && s.puntosCapacidad === 0,
-      manual: ctx.tema === "expediente",
-      monitorManual: MONITOR.map((c, i) => ({
-        ...c, n: i, marcada: i < s.salud.marcadas, sano: c.id === "sano",
-        corazones: c.id === "sano" ? Array.from({ length: 4 - i }) : [],
-        vertical: { herido: "Herido +1 Dif.", grave: "Herido grave +2 Dif.", incapacitado: "Incapacitado KO", muerto: "Muerto" }[c.id] ?? ""
-      })),
-      inventario: [...items("equipo"), ...items("patogeno")],
-      hayEfectos: ctx.estados.length > 0 || s.impulso > 0 || s.apuntar > 0 || s.furia,
+      mando: ctx.tema === "expediente",
+      armasEnMano: this._armas().filter(x => x.s.equipada),
+      // Los iconos por defecto no son retratos: en la cámara se ve una silueta
+      retrato: /\/icons\/actores\/.+\.svg$/.test(a.img ?? "") || /mystery-man/.test(a.img ?? "") ? `${ctx.ruta}/icons/actores/silueta.webp` : a.img,
+      retratoIcono: /\.svg$/.test(a.img ?? "") && !/\/icons\/actores\//.test(a.img) && !/mystery-man/.test(a.img),
+      nombreLargo: Math.max(12, a.name.length),
       kagTxt: `${s.kag.libres}/${s.kag.max}`,
       kagPips: Array.from({ length: s.kag.max }, (_, i) => ({ n: i, usado: i < s.kag.usados })),
       reglaNoGrave: reglaActiva("noEsTanGrave") ? nombreRegla("noEsTanGrave") : null,
@@ -95,10 +100,6 @@ export class HojaPersonaje extends HojaActorHdS {
         notas: await this._enriquecer(s.bio.notas)
       }
     });
-    const relleno = (n, min) => Array.from({ length: Math.max(0, min - n) });
-    ctx.rellenoArmas = relleno(ctx.armas.length, 6);
-    const nInv = ctx.inventario.length;
-    ctx.rellenoInv = Array.from({ length: Math.max(8, nInv + (nInv % 2)) - nInv });
     return ctx;
   }
 

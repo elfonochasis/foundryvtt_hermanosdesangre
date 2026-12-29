@@ -96,21 +96,56 @@
 .hds-nota p, .hds-chk p, .hds-bienvenida p, .hds-trauma p, .hds-episodio p { padding: 6px 8px; }
 .hds-bienvenida header, .hds-trauma header, .hds-episodio header, .hds-crisis header { padding: 6px 8px; }
 
-/* ---------- EXPEDIENTE: la hoja del manual (papel blanco, barra roja) ---------- */
-.hds-card.tema-expediente { background: #fff; border: 1px solid #1c1c1c; }
-.hds-card.tema-expediente .hds-card-cabecera, .hds-card.tema-expediente > header { background: #c61f26; color: #fff; border-bottom: 0; }
-.hds-card.tema-expediente .hds-card-cap { font: 500 10px "Oswald", sans-serif; letter-spacing: .05em; opacity: .9; }
-.hds-card.tema-expediente h3 { font: 700 17px/1.1 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .01em; color: #fff; }
-.hds-card.tema-expediente .hds-card-img { background: #fff; padding: 2px; }
-.hds-card.tema-expediente .hds-sello-res { font: 700 15px "Oswald", sans-serif; border: 2px solid currentColor; transform: rotate(-4deg); letter-spacing: .04em; }
-.hds-card.tema-expediente .r-exito .hds-sello-res { color: #1c1c1c; }
-.hds-card.tema-expediente .r-fallo .hds-sello-res { color: #c61f26; }
-.hds-card.tema-expediente .r-parcial .hds-sello-res { color: #a86a06; }
-.hds-card.tema-expediente .r-critico .hds-sello-res { color: #fff; background: #c61f26; border-color: #c61f26; }
-.hds-card.tema-expediente .hds-total b, .hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { font: 700 30px "Oswald", sans-serif; }
-.hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { color: #c61f26; }
-.hds-card.tema-expediente button { font: 500 12px "Oswald", sans-serif; background: #fff; }
-.hds-card.tema-expediente .hds-desglose summary { font-family: "Oswald", sans-serif; }
+/* ---------- EXPEDIENTE: parte del puesto de mando ---------- */
+.hds-card.tema-expediente { background: #0b0d0d; border: 1px solid #4a504c; font-size: 14px; color-scheme: dark; }
+.hds-card.tema-expediente .hds-card-cabecera, .hds-card.tema-expediente > header { padding: 8px 12px; border-bottom: 1px solid #4a504c; gap: 12px; }
+.hds-card.tema-expediente .hds-card-img { width: 64px; height: 48px; flex-basis: 64px; object-fit: contain; }
+.hds-card.tema-expediente .hds-card-cap { font: 500 13px "Oswald", sans-serif; letter-spacing: .06em; color: #a7ada8; opacity: 1; }
+.hds-card.tema-expediente .hds-card-cap b { font-size: 15px; color: #d9ddd8; }
+.hds-card.tema-expediente h3 { font: 600 19px/1.15 "Oswald", sans-serif; text-transform: uppercase; color: #fff; overflow-wrap: anywhere; }
+.hds-card.tema-expediente .hds-objetivos, .hds-card.tema-expediente .hds-card-pie { font-size: 13px; }
+.hds-card.tema-expediente .hds-card-pie { padding: 4px 12px; }
+.hds-card.tema-expediente .hds-dado { width: 32px; height: 32px; background: transparent; border: 2px solid #d9ddd8; padding: 4px; }
+.hds-card.tema-expediente .hds-dado i.on { background: #d9ddd8; }
+.hds-card.tema-expediente .hds-dado.seis { background: #cf2a31; border-color: #cf2a31; box-shadow: none; }
+.hds-card.tema-expediente .hds-dado.seis i.on { background: #fff; }
+.hds-card.tema-expediente .hds-dado.grupo { background: #d9ddd8; border-color: #d9ddd8; }
+.hds-card.tema-expediente .hds-dado.grupo i.on { background: #0b0d0d; }
+.hds-card.tema-expediente .hds-dado.elegido { outline-color: #fff; transform: none; }
+.hds-card.tema-expediente .hds-kag-tablas .hds-dado { width: 22px; height: 22px; padding: 2px; border-width: 1px; }
+.hds-card.tema-expediente :is(.hds-total, .hds-dano-valor, .hds-calculo) b { font: 600 38px/1 "Oswald", sans-serif; color: #fff; font-variant-numeric: tabular-nums; }
+.hds-card.tema-expediente .hds-calculo b { font-size: 30px; }
+.hds-card.tema-expediente .hds-total span { font-size: 13px; opacity: 1; color: #a7ada8; }
+.hds-card.tema-expediente :is(.hds-dano-valor span, .hds-calculo small, .hds-fila-n) { font-size: 12px; opacity: 1; color: #a7ada8; }
+/* El resultado es una franja de lado a lado: se lee sin abrir nada */
+.hds-card.tema-expediente .hds-fila { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "dados total" "res res" "acc acc"; gap: 0 12px; padding: 12px 0 0; border-top: 0; }
+.hds-card.tema-expediente .hds-fila + .hds-fila { border-top: 1px solid #4a504c; }
+.hds-card.tema-expediente .hds-fila:has(> .hds-fila-n) { grid-template-areas: "n n" "dados total" "res res" "acc acc"; }
+.hds-card.tema-expediente .hds-fila-n { padding: 0 12px 6px; }
+.hds-card.tema-expediente .hds-fila .hds-dados { padding-left: 12px; }
+.hds-card.tema-expediente .hds-total { flex-direction: row; align-items: baseline; gap: 8px; }
+.hds-card.tema-expediente .hds-resultado { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 10px; margin-top: 12px; padding: 5px 12px; background: #2c312e; text-align: left; }
+.hds-card.tema-expediente .hds-resultado small { font-size: 13px; }
+.hds-card.tema-expediente .hds-sello-res { font: 600 20px/1.3 "Oswald", sans-serif; letter-spacing: .08em; padding: 0; text-align: left; }
+.hds-card.tema-expediente .r-exito .hds-resultado { background: #d9ddd8; color: #0b0d0d; }
+.hds-card.tema-expediente .r-parcial .hds-resultado { background: #e9b44c; color: #0b0d0d; }
+.hds-card.tema-expediente .r-critico .hds-resultado { background: #cf2a31; color: #fff; }
+.hds-card.tema-expediente button { font: 500 14px "Oswald", sans-serif; letter-spacing: .05em; min-height: 36px; background: transparent; border: 0; justify-content: center; }
+.hds-card.tema-expediente button:hover:not(:disabled) { background: #d9ddd8; color: #0b0d0d; }
+.hds-card.tema-expediente :is(.hds-fila-acciones, .hds-aplicar) { gap: 1px; padding: 0; background: #4a504c; border-top: 1px solid #4a504c; border-bottom: 1px solid #4a504c; }
+.hds-card.tema-expediente :is(.hds-fila-acciones, .hds-aplicar) button { flex: 1 1 auto; background: #0b0d0d; }
+.hds-card.tema-expediente :is(.hds-fila-acciones, .hds-aplicar) button:hover:not(:disabled) { background: #d9ddd8; }
+.hds-card.tema-expediente :is(.hds-btn-dano, .hds-aplicar button[data-accion="aplicar"]):not(:disabled):not(:hover) { background: #cf2a31; color: #fff; }
+.hds-card.tema-expediente .hds-aplicar { border-bottom: 0; }
+.hds-card.tema-expediente :is(.hds-dano-cuerpo, .hds-calculo, .hds-card-texto, .hds-pedida-cuerpo, .hds-ficha-tecnica, .hds-crisis-cuerpo) { padding: 12px; border-top: 0; }
+.hds-card.tema-expediente .hds-estado-final { font: 600 18px "Oswald", sans-serif; padding: 0 12px 8px; }
+.hds-card.tema-expediente .hds-desglose { font-size: 13px; padding: 5px 12px 8px; }
+.hds-card.tema-expediente .hds-desglose summary { opacity: 1; color: #a7ada8; }
+.hds-card.tema-expediente :is(.hds-ficha-tecnica dt, .hds-kag-tablas dt) { font: 500 12px "Oswald", sans-serif; opacity: 1; color: #a7ada8; }
+.hds-card.tema-expediente .hds-kag-tablas { padding: 6px 12px 10px; }
+.hds-card.tema-expediente .hds-area { color: #ff6167 !important; }
+.hds-card.tema-expediente .hds-lista-tiradas li.ko b { color: #ff6167; }
+.hds-card.tema-expediente .hds-onomatopeya { color: #fff; transform: none; }
 
 /* ---------- KOWLOON: rótulos de neón ---------- */
 .hds-card.tema-kowloon { background: radial-gradient(100% 80% at 100% 0, rgba(255, 47, 134, .18), transparent 60%), #0d0e13; border: 1px solid #2a2d40; border-radius: 4px; color: #ebe7f2; box-shadow: 0 0 0 1px rgba(255, 47, 134, .25), 0 0 14px rgba(255, 47, 134, .18); }
