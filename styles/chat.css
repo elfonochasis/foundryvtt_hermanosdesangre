@@ -96,56 +96,74 @@
 .hds-nota p, .hds-chk p, .hds-bienvenida p, .hds-trauma p, .hds-episodio p { padding: 6px 8px; }
 .hds-bienvenida header, .hds-trauma header, .hds-episodio header, .hds-crisis header { padding: 6px 8px; }
 
-/* ---------- EXPEDIENTE: la hoja del manual (papel blanco, barra roja) ---------- */
-.hds-card.tema-expediente { background: #fff; border: 1px solid #1c1c1c; }
-.hds-card.tema-expediente .hds-card-cabecera, .hds-card.tema-expediente > header { background: #c61f26; color: #fff; border-bottom: 0; }
-.hds-card.tema-expediente .hds-card-cap { font: 500 10px "Oswald", sans-serif; letter-spacing: .05em; opacity: .9; }
-.hds-card.tema-expediente h3 { font: 700 17px/1.1 "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .01em; color: #fff; }
-.hds-card.tema-expediente .hds-card-img { background: #fff; padding: 2px; }
-.hds-card.tema-expediente .hds-sello-res { font: 700 15px "Oswald", sans-serif; border: 2px solid currentColor; transform: rotate(-4deg); letter-spacing: .04em; }
-.hds-card.tema-expediente .r-exito .hds-sello-res { color: #1c1c1c; }
-.hds-card.tema-expediente .r-fallo .hds-sello-res { color: #c61f26; }
-.hds-card.tema-expediente .r-parcial .hds-sello-res { color: #a86a06; }
-.hds-card.tema-expediente .r-critico .hds-sello-res { color: #fff; background: #c61f26; border-color: #c61f26; }
-.hds-card.tema-expediente .hds-total b, .hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { font: 700 30px "Oswald", sans-serif; }
-.hds-card.tema-expediente .hds-dano-valor b, .hds-card.tema-expediente .hds-calculo b { color: #c61f26; }
-.hds-card.tema-expediente button { font: 500 12px "Oswald", sans-serif; background: #fff; }
-.hds-card.tema-expediente .hds-desglose summary { font-family: "Oswald", sans-serif; }
+/* ---------- Parte común: el resultado cruza la tarjeta y se lee sin abrir nada ---------- */
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) { background: var(--hds-papel); border: 1px solid var(--hds-linea); font-size: 14px; color-scheme: var(--esquema); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-cabecera, .hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) > header { padding: 8px 12px; border-bottom: 1px solid var(--hds-linea); gap: 12px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-img { width: 64px; height: 48px; flex-basis: 64px; object-fit: contain; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-cap { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.06em * var(--ks)); color: var(--hds-tinta-suave); opacity: 1; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-cap b { font-size: 15px; color: var(--hds-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) h3 { font: var(--peso-t) calc(19px * var(--k))/1.15 var(--f-etiqueta); text-transform: var(--caja); color: var(--fuerte); overflow-wrap: anywhere; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-objetivos, .hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-pie { font-size: 13px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-card-pie { padding: 4px 12px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado { width: 32px; height: 32px; background: var(--dado-fondo); border: 2px solid var(--dado); padding: 4px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado i.on { background: var(--dado-punto); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado.seis { background: var(--hds-acento); border-color: var(--hds-acento); box-shadow: none; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado.seis i.on { background: var(--hds-acento-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado.grupo { background: var(--grupo); border-color: var(--grupo); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado.grupo i.on { background: var(--grupo-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-dado.elegido { outline-color: var(--foco); transform: none; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-tablas .hds-dado { width: 22px; height: 22px; padding: 2px; border-width: 1px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-total, .hds-dano-valor, .hds-calculo) b { font: var(--peso-t) calc(38px * var(--k))/1 var(--f-etiqueta); color: var(--fuerte); font-variant-numeric: tabular-nums; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-calculo b { font-size: 30px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-total span { font-size: 13px; opacity: 1; color: var(--hds-tinta-suave); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-dano-valor span, .hds-calculo small, .hds-fila-n) { font-size: 12px; opacity: 1; color: var(--hds-tinta-suave); }
+/* El resultado es una franja de lado a lado: se lee sin abrir nada */
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "dados total" "res res" "acc acc"; gap: 0 12px; padding: 12px 0 0; border-top: 0; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila + .hds-fila { border-top: 1px solid var(--hds-linea); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila:has(> .hds-fila-n) { grid-template-areas: "n n" "dados total" "res res" "acc acc"; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila-n { padding: 0 12px 6px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-fila .hds-dados { padding-left: 12px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-total { flex-direction: row; align-items: baseline; gap: 8px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resultado { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 10px; margin-top: 12px; padding: 5px 12px; background: var(--res-fallo); color: var(--res-fallo-tinta); text-align: left; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-resultado small { font-size: 13px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-sello-res { font: var(--peso-t) calc(20px * var(--k))/1.3 var(--f-etiqueta); letter-spacing: calc(.08em * var(--ks)); padding: 0; text-align: left; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .r-exito .hds-resultado { background: var(--res-exito); color: var(--res-exito-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .r-parcial .hds-resultado { background: var(--res-parcial); color: var(--res-parcial-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .r-critico .hds-resultado { background: var(--hds-acento); color: var(--hds-acento-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) button { font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); letter-spacing: calc(.05em * var(--ks)); min-height: 36px; background: transparent; border: 0; justify-content: center; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) button:hover:not(:disabled) { background: var(--inv); color: var(--inv-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-fila-acciones, .hds-aplicar) { gap: 1px; padding: 0; background: var(--hds-linea); border-top: 1px solid var(--hds-linea); border-bottom: 1px solid var(--hds-linea); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-fila-acciones, .hds-aplicar) button { flex: 1 1 auto; background: var(--hds-papel); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-fila-acciones, .hds-aplicar) button:hover:not(:disabled) { background: var(--inv); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-btn-dano, .hds-aplicar button[data-accion="aplicar"]):not(:disabled):not(:hover) { background: var(--hds-acento); color: var(--hds-acento-tinta); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-aplicar { border-bottom: 0; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-dano-cuerpo, .hds-calculo, .hds-card-texto, .hds-pedida-cuerpo, .hds-ficha-tecnica, .hds-crisis-cuerpo) { padding: 12px; border-top: 0; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-estado-final { font: var(--peso-t) calc(18px * var(--k)) var(--f-etiqueta); padding: 0 12px 8px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-desglose { font-size: 13px; padding: 5px 12px 8px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-desglose summary { opacity: 1; color: var(--hds-tinta-suave); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) :is(.hds-ficha-tecnica dt, .hds-kag-tablas dt) { font: var(--peso) calc(12px * var(--k)) var(--f-etiqueta); opacity: 1; color: var(--hds-tinta-suave); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-kag-tablas { padding: 6px 12px 10px; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-area { color: var(--alarma) !important; }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-lista-tiradas li.ko b { color: var(--alarma); }
+.hds-card:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .hds-onomatopeya { color: var(--fuerte); transform: none; }
 
-/* ---------- KOWLOON: rótulos de neón ---------- */
-.hds-card.tema-kowloon { background: radial-gradient(100% 80% at 100% 0, rgba(255, 47, 134, .18), transparent 60%), #0d0e13; border: 1px solid #2a2d40; border-radius: 4px; color: #ebe7f2; box-shadow: 0 0 0 1px rgba(255, 47, 134, .25), 0 0 14px rgba(255, 47, 134, .18); }
-.hds-card.tema-kowloon h3 { font-family: "Bebas Neue", sans-serif; font-size: 24px; letter-spacing: .06em; color: #fff; text-shadow: 0 0 8px rgba(255, 47, 134, .7); }
-.hds-card.tema-kowloon .hds-card-cap { color: #29e0ff; font-family: "Bebas Neue", sans-serif; font-size: 13px; letter-spacing: .14em; }
-.hds-card.tema-kowloon .hds-sello-res { font-family: "Bebas Neue", sans-serif; font-size: 24px; letter-spacing: .12em; border: 1px solid currentColor; border-radius: 3px; }
-.hds-card.tema-kowloon .r-exito .hds-sello-res { color: #3dffb0; text-shadow: 0 0 8px #3dffb0; box-shadow: 0 0 10px rgba(61, 255, 176, .5), inset 0 0 6px rgba(61, 255, 176, .3); }
-.hds-card.tema-kowloon .r-fallo .hds-sello-res { color: #6f6a86; border-color: #3a3d52; }
-.hds-card.tema-kowloon .r-parcial .hds-sello-res { color: #f5c04a; text-shadow: 0 0 8px #f5c04a; box-shadow: 0 0 10px rgba(245, 192, 74, .45); }
-.hds-card.tema-kowloon .r-critico .hds-sello-res { color: #ff3b4f; text-shadow: 0 0 8px #ff3b4f; box-shadow: 0 0 12px rgba(255, 59, 79, .6); animation: hds-parpadeo 2.4s steps(1) 2; }
-.hds-card.tema-kowloon .hds-total b, .hds-card.tema-kowloon .hds-dano-valor b, .hds-card.tema-kowloon .hds-calculo b { font-family: "Bebas Neue", sans-serif; font-size: 36px; color: #fff; text-shadow: 0 0 10px rgba(41, 224, 255, .8); }
-.hds-card.tema-kowloon .hds-dado { background: #fff; border-color: #fff; }
-.hds-card.tema-kowloon .hds-dado i.on { background: #0d0e13; }
-.hds-card.tema-kowloon .hds-dado.seis { background: #ff2f86; border-color: #ff2f86; box-shadow: 0 0 8px #ff2f86; }
-.hds-card.tema-kowloon .hds-dado.seis i.on { background: #fff; }
-.hds-card.tema-kowloon .hds-dado.grupo { background: #29e0ff; border-color: #29e0ff; box-shadow: 0 0 8px #29e0ff; }
-.hds-card.tema-kowloon .hds-dado.grupo i.on { background: #0d0e13; }
-.hds-card.tema-kowloon button { background: transparent; color: #29e0ff; border-color: #29e0ff; border-radius: 2px; font-family: "Bebas Neue", sans-serif; font-size: 15px; letter-spacing: .1em; }
-.hds-card.tema-kowloon button:hover:not(:disabled) { background: #ff2f86; border-color: #ff2f86; color: #0d0e13; box-shadow: 0 0 10px #ff2f86; }
-.hds-card.tema-kowloon .hds-onomatopeya { font-family: "Bebas Neue", sans-serif; font-size: 44px; color: #f5c04a; text-shadow: 0 0 12px #f5c04a; }
-@keyframes hds-parpadeo { 0%, 100% { opacity: 1; } 10% { opacity: .2; } 14% { opacity: 1; } 40% { opacity: .4; } 44% { opacity: 1; } }
+/* ---------- HARD BOILED: cabecera de cartel ---------- */
+.hds-card.tema-kowloon { border: 0; }
+.hds-card.tema-kowloon .hds-card-cabecera, .hds-card.tema-kowloon > header { background: #c8171c; color: #efe6d2; border: 0; }
+.hds-card.tema-kowloon :is(.hds-card-cabecera, header) :is(h3, .hds-card-cap, .hds-card-cap b, .hds-objetivos) { color: #efe6d2; }
+.hds-card.tema-kowloon .hds-card-img[src*="/icons/fotos/"] { filter: grayscale(1) contrast(1.15) brightness(1.7); }
+.hds-card.tema-kowloon .hds-resultado { border-top: 2px solid #16110f; border-bottom: 2px solid #16110f; }
+.hds-card.tema-kowloon .r-exito .hds-resultado { color: #b51217; }
+.hds-card.tema-kowloon .r-exito .hds-resultado small { color: #16110f; }
+.hds-card.tema-kowloon .hds-sello-res { font-size: 27px; }
+.hds-card.tema-kowloon :is(.hds-fila-acciones, .hds-aplicar) button:not(:hover):not(.hds-btn-dano):not([data-accion="aplicar"]) { background: #16110f; color: #efe6d2; }
+.hds-card.tema-kowloon :is(.hds-fila-acciones, .hds-aplicar) { background: #efe6d2; border: 0; border-top: 1px solid #efe6d2; }
+.hds-card.tema-kowloon :is(.hds-fila-acciones, .hds-aplicar) button:hover:not(:disabled) { background: #4a3a31; color: #efe6d2; }
 
-/* ---------- IREZUMI: hanko sobre washi ---------- */
-.hds-card.tema-irezumi { background: #efe7d6 var(--washi); border: 1px solid #1d1915; }
-.hds-card.tema-irezumi .hds-card-cabecera, .hds-card.tema-irezumi > header { border-bottom: 1px solid #1d1915; background: linear-gradient(#efe7d6, #efe7d6) padding-box, var(--seigaiha) 0 0 / 20px 10px; position: relative; }
-.hds-card.tema-irezumi .hds-card-cabecera::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--seigaiha) 0 0 / 12px 6px; opacity: .8; }
-.hds-card.tema-irezumi h3 { font-family: "Shippori Mincho", serif; font-weight: 700; letter-spacing: .04em; }
-.hds-card.tema-irezumi .hds-sello-res { font-family: "Yuji Syuku", "Shippori Mincho", serif; font-size: 18px; color: #f6f0e3; background: #b3261e; padding: 2px 8px; border-radius: 3px; box-shadow: inset 0 0 0 2px #b3261e, inset 0 0 0 3px #f6f0e3; transform: rotate(-4deg); }
-.hds-card.tema-irezumi .r-fallo .hds-sello-res { background: #1d1915; box-shadow: inset 0 0 0 2px #1d1915, inset 0 0 0 3px #efe7d6; }
-.hds-card.tema-irezumi .r-parcial .hds-sello-res { background: #233a5e; box-shadow: inset 0 0 0 2px #233a5e, inset 0 0 0 3px #efe7d6; font-size: 14px; }
-.hds-card.tema-irezumi .r-critico .hds-sello-res { font-size: 26px; padding: 0 10px; }
-.hds-card.tema-irezumi .hds-total b, .hds-card.tema-irezumi .hds-dano-valor b, .hds-card.tema-irezumi .hds-calculo b { font-family: "Shippori Mincho", serif; font-weight: 700; }
-.hds-card.tema-irezumi .hds-dado { background: #f6f0e3; border-color: #1d1915; border-radius: 3px; }
-.hds-card.tema-irezumi .hds-dado.seis { border-color: #b3261e; }
-.hds-card.tema-irezumi .hds-dado.uno i.on { background: #b3261e; }
-.hds-card.tema-irezumi .hds-dado.grupo { background: #1d1915; }
-.hds-card.tema-irezumi button { font-family: "Shippori Mincho", serif; text-transform: none; letter-spacing: .06em; }
-.hds-card.tema-irezumi button:hover:not(:disabled) { background: #1d1915; border-color: #1d1915; color: #efe7d6; }
+/* ---------- BLOOD OF THE YAKUZA: agua del grabado en la cabecera ---------- */
+.hds-card.tema-irezumi { border: 0; }
+.hds-card.tema-irezumi .hds-card-cabecera, .hds-card.tema-irezumi > header { border: 0; background: linear-gradient(90deg, #1d2130 48%, rgba(29, 33, 48, .35)), url("../icons/ui/olas.webp") 100% 40% / 230px no-repeat; }
+.hds-card.tema-irezumi .hds-card-img[src*="/icons/fotos/"] { filter: brightness(1.45); }
+.hds-card.tema-irezumi .hds-sello-res { font-family: "Yuji Syuku", "Shippori Mincho", serif; font-weight: 400; font-size: 26px; letter-spacing: .04em; }
+.hds-card.tema-irezumi :is(.hds-btn-dano, .hds-aplicar button[data-accion="aplicar"]):not(:disabled):not(:hover) { background: #efe5cf; color: #1d2130; }
+.hds-card.tema-irezumi :is(.hds-fila-acciones, .hds-aplicar) button:not(:hover):not(.hds-btn-dano):not([data-accion="aplicar"]) { background: #2b3044; }

@@ -1,128 +1,69 @@
 /* ==========================================================================
-   Tema EXPEDIENTE · Hermanos de Sangre (juego base)
-   Misma identidad que la hoja oficial del manual: papel blanco, rojo de
-   portada, celdas de etiqueta rojas con texto blanco condensado, casillas
-   blancas con filete negro y títulos rojos de tinta gastada.
-   (La hoja de personaje completa está en manual.css.)
+   Tema EXPEDIENTE · Hermanos de Sangre (juego base): puesto de mando
+   Monitor de seguimiento en blanco y negro. Celdas rectas de bordes
+   compartidos, vídeo inverso para lo activo y rojo solo para actuar o avisar.
+   La ficha de personaje está en mando.css. Ver DESIGN.md.
    ========================================================================== */
 
 .hds.tema-expediente, .hds-card.tema-expediente, .hds-mensaje.tema-expediente, .hds-tema-expediente {
-  --hds-papel: #ffffff;
-  --hds-papel-2: #f3f1ee;
-  --hds-panel: #ffffff;
-  --hds-tinta: #1c1c1c;
-  --hds-tinta-suave: #77716b;
-  --hds-acento: #c61f26;
-  --hds-acento-2: #1c1c1c;
+  --hds-papel: #0b0d0d;
+  --hds-papel-2: #171b19;
+  --hds-panel: #121514;
+  --hds-tinta: #d9ddd8;
+  --hds-tinta-suave: #a7ada8;
+  --hds-acento: #cf2a31;
+  --hds-acento-2: #d9ddd8;
   --hds-acento-tinta: #ffffff;
-  --hds-linea: #1c1c1c;
-  --hds-linea-suave: rgba(28, 28, 28, .18);
-  --hds-campo-bg: #ffffff;
-  --hds-campo-borde: #1c1c1c;
-  --hds-nav-bg: #1c1c1c;
-  --hds-nav-fg: #eeeae4;
-  --hds-nav-activo: #c61f26;
-  --hds-casilla-bg: #ffffff;
-  --hds-tacha: #c61f26;
+  --hds-linea: #4a504c;
+  --hds-linea-suave: #2c312e;
+  --hds-campo-bg: #121514;
+  --hds-campo-borde: #4a504c;
+  --hds-nav-bg: #0b0d0d;
+  --hds-nav-fg: #a7ada8;
+  --hds-nav-activo: #d9ddd8;
+  --hds-casilla-bg: #d9ddd8;
+  --hds-tacha: #ff6167;
+  --hds-ok: #d9ddd8;
+  --hds-ko: #cf2a31;
+  --hds-parcial: #e9b44c;
+  --trama: repeating-linear-gradient(45deg, rgba(255, 97, 103, .5) 0 3px, transparent 3px 8px);
   --f-titulo: "Oswald", "Barlow Condensed", Impact, sans-serif;
   --f-etiqueta: "Oswald", "Barlow Condensed", sans-serif;
   --f-cuerpo: "IBM Plex Sans Condensed", "Barlow Condensed", sans-serif;
   --f-dato: "IBM Plex Sans Condensed", "Barlow Condensed", sans-serif;
-  --hm-grunge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='70'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 0 0 0 7.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --alarma: #ff6167;
+  --alarma-inv: #a3141b;
+  --inv: #d9ddd8;
+  --inv-tinta: #0b0d0d;
+  --inv-suave: #3a403c;
+  --hds-apagado: #8b928d;
+  --fuerte: #ffffff;
+  --foco: #ffffff;
+  --esquema: dark;
+  --sano: #d9ddd8;
+  --sano-tinta: #0b0d0d;
+  --fondo-retrato: radial-gradient(circle at 50% 40%, #3a403c, #0b0d0d 75%);
+  --res-exito: #d9ddd8;
+  --res-exito-tinta: #0b0d0d;
+  --res-parcial: #e9b44c;
+  --res-parcial-tinta: #0b0d0d;
+  --res-fallo: #2c312e;
+  --res-fallo-tinta: #d9ddd8;
+  --dado: #d9ddd8;
+  --dado-fondo: transparent;
+  --dado-punto: #d9ddd8;
+  --grupo: #d9ddd8;
+  --grupo-tinta: #0b0d0d;
+  --fondo-cifras: rgba(11, 13, 13, .72);
+  --peso: 500;
+  --peso-t: 600;
+  --k: 1;
+  --ks: 1;
+  --caja: uppercase;
 }
 
-.hds.tema-expediente .window-content { background: #fff; }
-.hds.application.tema-expediente .window-header {
-  background: #1c1c1c;
-  color: #eeeae4;
-  border-bottom: 3px solid #c61f26;
-  font-family: "Oswald", sans-serif;
-  font-weight: 500;
-  letter-spacing: .05em;
-  text-transform: uppercase;
-}
-
-/* Cabecera: banda roja como la del manual */
-.tema-expediente .hds-cabecera {
-  background: linear-gradient(100deg, #c61f26 0 38%, transparent 38.2%) top left / 100% 30px no-repeat;
-  border-bottom: 3px solid #c61f26;
-  padding-top: 8px;
-}
-.tema-expediente .hds-retrato { border: 1.5px solid #1c1c1c; background: #fff; }
-.tema-expediente .hds-retrato img { height: 120px; }
-.tema-expediente .hds-placa { position: static; display: block; background: #c61f26; color: #fff; font: 500 10px "Oswald", sans-serif; letter-spacing: .06em; padding: 1px 4px; }
-.tema-expediente .hds-sobretitulo { color: #fff; margin-bottom: 10px; font-family: "Oswald", sans-serif; font-weight: 500; }
-.tema-expediente .hds-sobretitulo span:last-child { color: #fff; opacity: .9; }
-.tema-expediente .hds-cinta { background: transparent; color: #fff; padding: 0; font-family: "Cinzel", Georgia, serif; font-weight: 900; font-size: 13px; letter-spacing: .02em; text-transform: uppercase; }
-.tema-expediente input.hds-nombre { font: 700 26px/1.1 "Oswald", sans-serif; text-transform: uppercase; color: #1c1c1c; border-bottom: 2px solid #1c1c1c; letter-spacing: .01em; }
-.tema-expediente .hds-id-campos label > span { color: #c61f26; font-family: "Oswald", sans-serif; font-weight: 500; }
-.tema-expediente .hds-sello { display: none; }
-
-/* Marcadores: cabecera roja + valor en casilla blanca */
-.tema-expediente .hds-marcador { border: 1.5px solid #1c1c1c; background: #fff; padding: 0 0 4px; overflow: hidden; height: 76px; align-self: center; }
-.tema-expediente .hds-marcadores { height: auto; }
-.tema-expediente .hds-marcador > span:first-child { width: 100%; background: #c61f26; color: #fff; padding: 3px 6px; margin-bottom: 2px; font: 500 10px "Oswald", sans-serif; letter-spacing: .05em; }
-.tema-expediente .hds-marcador b { font: 600 28px "Oswald", sans-serif; }
-.tema-expediente .hds-marcador input { border: 0; font: 600 24px "Oswald", sans-serif; }
-.tema-expediente .m-drama .hds-pips { color: #c61f26; margin: 4px 0; }
-.tema-expediente a.hds-marcador:hover { background: #1c1c1c; color: #fff; }
-
-/* Navegación */
-.tema-expediente .hds-nav { border-right: 0; }
-.tema-expediente .hds-nav-item { font: 500 13px "Oswald", sans-serif; letter-spacing: .05em; }
-
-/* Títulos de bloque: rojo de tinta gastada */
-.tema-expediente .hds-titulo { font: 700 16px "Oswald", sans-serif; color: #c61f26; letter-spacing: .01em; border-bottom: 0; padding-bottom: 0; -webkit-mask: var(--hm-grunge); mask: var(--hm-grunge); }
-.tema-expediente .hds-titulo small { color: #1c1c1c; }
-.tema-expediente .hds-titulo-accion { font: 500 11px "Oswald", sans-serif; color: #1c1c1c; }
-
-/* Capacidades: celda roja + casilla blanca, sin adornos */
-.tema-expediente .hds-cap { gap: 0; grid-template-columns: minmax(0, 1fr) 46px; margin-bottom: 0; }
-.tema-expediente .hds-cap-nombre { background: #c61f26; color: #fff; height: 26px; }
-.tema-expediente .hds-cap-nombre:hover { background: #1c1c1c; }
-.tema-expediente .hds-cap-label { font: 500 12px "Oswald", sans-serif; letter-spacing: .03em; }
-.tema-expediente .hds-cap-pips, .tema-expediente .hds-cap-est { display: none; }
-.tema-expediente input.hds-cap-valor { width: 46px; height: 26px; border: 1px solid #1c1c1c; border-left: 0; font: 600 16px "Oswald", sans-serif; }
-.tema-expediente .hds-cap.de-entrenamiento .hds-cap-label::after { color: #fff; }
-.tema-expediente.hds-pnj .hds-cap { grid-template-columns: minmax(0, 1fr) 46px; }
-.tema-expediente.hds-pnj .hds-cap:not(.especialidad) .hds-cap-valor { color: #9d978f; }
-
-/* Monitor: casillas pequeñas con aspa roja y etiquetas rojas */
-.tema-expediente .hds-monitor { gap: 6px; }
-.tema-expediente .hds-casilla { aspect-ratio: auto; height: 24px; min-height: 24px; border: 1.5px solid #1c1c1c; background: #fff; }
-.tema-expediente .hds-tacha {
-  inset: -2px;
-  background:
-    linear-gradient(45deg, transparent 45%, #c61f26 45% 56%, transparent 56%),
-    linear-gradient(-45deg, transparent 45%, #c61f26 45% 56%, transparent 56%);
-}
-.tema-expediente .hds-casilla.c-muerto, .tema-expediente .hds-casilla.c-crisis, .tema-expediente .hds-casilla.c-destruido { background: #1c1c1c; }
-.tema-expediente .hds-monitor-etiquetas { font: 600 9.5px "Oswald", sans-serif; color: #c61f26; }
-.tema-expediente .hds-monitor-etiquetas span { border-bottom: 1px solid #c61f26; }
-
-/* Armas, listas y tarjetas */
-.tema-expediente .hds-arma { border: 1px solid #1c1c1c; border-left: 6px solid #c61f26; background: #fff; }
-.tema-expediente .hds-arma-nombre a { font: 500 14px "Oswald", sans-serif; letter-spacing: .02em; }
-.tema-expediente .hds-arma-stats dt { font-family: "Oswald", sans-serif; color: #c61f26; }
-.tema-expediente .hds-boton { background: #fff; font: 500 12px "Oswald", sans-serif; }
-.tema-expediente .hds-estado { background: #1c1c1c; }
-.tema-expediente .hds-ent-tarjeta { background: #fff; border: 1px solid #1c1c1c; border-top: 22px solid #c61f26; position: relative; }
-.tema-expediente .hds-ent-tarjeta .hds-sobretitulo { position: absolute; top: -19px; left: 8px; color: #fff; }
-.tema-expediente .hds-ent-tarjeta h3 { font: 700 20px "Oswald", sans-serif; text-transform: uppercase; color: #c61f26; }
-.tema-expediente .hds-habilidad { border: 1px solid #1c1c1c; border-top: 4px solid #c61f26; }
-.tema-expediente .hds-hab-nombre { font: 500 13px "Oswald", sans-serif; }
-.tema-expediente .hds-aviso-crear { background: #c61f26; color: #fff; font-family: "Oswald", sans-serif; }
-.tema-expediente .hds-aviso-crear button { background: #fff; color: #c61f26; border: 0; font-family: "Oswald", sans-serif; }
-.tema-expediente .hds-categoria { font: 500 12px "Oswald", sans-serif; }
-.tema-expediente .hds-categoria.sel, .tema-expediente .hds-chip.on { background: #c61f26; border-color: #c61f26; }
-.tema-expediente .hds-chip { font-family: "Oswald", sans-serif; font-weight: 500; }
-.tema-expediente .hds-stats-vehiculo label { background: #fff; border: 1.5px solid #1c1c1c; padding: 0 0 4px; overflow: hidden; }
-.tema-expediente .hds-stats-vehiculo span { background: #c61f26; color: #fff; width: 100%; text-align: center; font: 500 13px "Oswald", sans-serif; padding: 2px 0; }
-.tema-expediente .hds-stats-vehiculo input { border: 0; font: 600 22px "Oswald", sans-serif; }
-.tema-expediente .hds-maniobra b { font-family: "Oswald", sans-serif; font-weight: 500; }
-.tema-expediente .hds-recurso b { font: 600 20px "Oswald", sans-serif; }
-.tema-expediente.hds-pnj .hds-cabecera, .tema-expediente.hds-vehiculo .hds-cabecera { background: linear-gradient(100deg, #1c1c1c 0 52%, transparent 52.2%) top left / 100% 30px no-repeat; }
-.tema-expediente .hds-cabecera .hds-sobretitulo { white-space: nowrap; overflow: hidden; }
-.tema-expediente.hds-pnj .hds-categoria.sel { background: #1c1c1c; border-color: #1c1c1c; }
-.tema-expediente .hds-cabecera-item .hds-retrato, .tema-expediente .hds-cabecera-item .hds-retrato img { width: 80px; height: 80px; }
-.tema-expediente .hds-cabecera-item input.hds-nombre { font-size: 22px; }
+/* Imagen de cámara: todo en gris */
+.tema-expediente img[src*="/icons/"] { filter: grayscale(1) contrast(1.05); }
+.tema-expediente img[src*="/icons/fotos/"] { filter: grayscale(1) contrast(1.05) brightness(1.55); }
+.tema-expediente .hds-retrato img { filter: grayscale(1) contrast(1.1); }
+.tema-expediente .hds-retrato img[src*="/icons/fotos/"] { filter: grayscale(1) contrast(1.05) brightness(1.55); }

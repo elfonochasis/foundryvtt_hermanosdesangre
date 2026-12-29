@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Piezas de la primera pestaña del personaje, comunes a los tres temas.
+   La composición está en mando.css, cartel.css y tatuaje.css.
+   ========================================================================== */
+
+.pj-titulo { display: flex; align-items: center; gap: 12px; min-height: 24px; font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta) !important; text-transform: var(--caja); letter-spacing: calc(.1em * var(--ks)); color: var(--hds-tinta-suave); }
+.pj-titulo > a { margin-left: auto; font-size: 13px; letter-spacing: calc(.05em * var(--ks)); color: var(--hds-tinta); padding: 0 6px; border: 1px solid var(--hds-linea); }
+.pj-titulo > a:hover, .pj-titulo > a.on { background: var(--inv); color: var(--inv-tinta); }
+
+/* ---------- Capacidades ---------- */
+.pj-cap { display: grid; grid-template-columns: 34px minmax(0, 1fr) 92px; gap: 10px; align-items: center; height: 34px; border-bottom: 1px solid var(--hds-linea-suave); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-cap input { width: 34px; height: 29px; min-height: 0; padding: 0; border: 0; background: none; font: var(--peso-t) calc(21px * var(--k))/1 var(--f-etiqueta); appearance: textfield; -moz-appearance: textfield; }
+.hds .pj-cap input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-cap.de-entrenamiento input { background: var(--inv); color: var(--inv-tinta); }
+.pj-cap-nombre { font: var(--peso) calc(16px * var(--k)) var(--f-etiqueta); text-transform: var(--caja); letter-spacing: calc(.03em * var(--ks)); }
+.pj-cap-nombre:hover { color: var(--fuerte); text-decoration: underline; text-underline-offset: 4px; }
+.pj-cap.v0 { color: var(--hds-apagado); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-cap.v0 input { color: var(--hds-apagado); }
+.pj-pips { display: flex; gap: 3px; }
+.pj-pips i { flex: 1; height: 7px; background: var(--hds-linea-suave); }
+.pj-pips i.on { background: var(--inv); }
+.hds .pj-mejorar { justify-self: end; width: 34px; height: 26px; display: grid; place-items: center; background: var(--hds-acento); color: var(--hds-acento-tinta); }
+.hds .pj-mejorar:hover { background: var(--inv); color: var(--inv-tinta); }
+
+/* ---------- Cifras y rasgos ---------- */
+.pj-cifras { display: grid; grid-template-columns: 1fr 1fr; border: solid var(--hds-linea); border-width: 1px 0 0 1px; background: var(--fondo-cifras); }
+.pj-cifras > * { padding: 7px 12px 8px; border: solid var(--hds-linea); border-width: 0 1px 1px 0; }
+.pj-cifras span { font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); text-transform: var(--caja); letter-spacing: calc(.08em * var(--ks)); color: var(--hds-tinta-suave); }
+.pj-cifras b { display: block; font: var(--peso-t) calc(34px * var(--k))/1.05 var(--f-etiqueta); font-variant-numeric: tabular-nums; }
+.pj-cifras > a:hover { background: var(--inv); color: var(--inv-tinta); }
+.pj-cifras > a:hover span { color: var(--inv-tinta); }
+.pj-contador { display: flex; justify-content: space-between; align-items: center; }
+.pj-mm { display: flex; gap: 4px; }
+.pj-mm a { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--hds-linea); font-size: 11px; color: var(--hds-tinta); }
+.pj-mm a:hover { background: var(--inv); color: var(--inv-tinta); }
+.pj-avance { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-avance input { width: 54px; border: 0; background: none; font: var(--peso-t) calc(22px * var(--k))/1 var(--f-etiqueta); min-height: 26px; padding: 0; }
+.pj-rasgos { display: flex; flex-direction: column; gap: 6px; }
+.pj-rasgos label { display: grid; grid-template-columns: minmax(0, 1fr) 26px; align-items: center; }
+.pj-rasgos span { grid-column: 1 / -1; font: var(--peso) calc(13px * var(--k)) var(--f-etiqueta); text-transform: var(--caja); letter-spacing: calc(.08em * var(--ks)); color: var(--hds-tinta-suave); }
+.hds:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-rasgos input { border: 0; border-bottom: 1px solid var(--hds-linea-suave); background: none; font-size: 16px; padding: 0; min-height: 26px; }
+.pj-rasgos a { text-align: center; color: var(--hds-tinta-suave); }
+.pj-rasgos a:hover { color: var(--fuerte); }
+.pj-ent { font-size: 15px; line-height: 1.25; margin: 2px 0 5px !important; }
+.pj-especial ul { display: flex; flex-wrap: wrap; gap: 5px; }
+.pj-especial li a { display: block; font: var(--peso) calc(13px * var(--k))/1.4 var(--f-etiqueta); padding: 2px 8px; border: 1px solid var(--hds-linea); background: var(--hds-papel); }
+.pj-especial li a:hover { background: var(--inv); color: var(--inv-tinta); }
+
+/* ---------- Monitor de estado ---------- */
+.pj-vida { padding: 8px 20px 14px; border-top: 1px solid var(--hds-linea-suave); background: var(--hds-papel); position: relative; z-index: 2; }
+.pj-vida .pj-titulo { margin-bottom: 6px; }
+.pj-vida .pj-segmentos + .pj-titulo { margin-top: 10px; }
+.pj-titulo b { color: var(--hds-tinta); font-weight: 500; }
+.pj-efectos { margin-left: auto; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 6px 14px; letter-spacing: calc(.04em * var(--ks)); }
+.pj-efectos + a { margin-left: 0; }
+.pj-efectos .hds-estados { margin: 0; }
+.pj-efectos em { font-style: normal; color: var(--hds-tinta); }
+.pj-segmentos { display: grid; grid-template-columns: repeat(4, 1fr) 1.4fr 1.4fr 1.1fr 1.1fr; gap: 4px; }
+.pj-segmentos.pj-estres { grid-template-columns: repeat(8, 1fr); }
+.hds .pj-seg { height: 34px; min-height: 0; margin: 0; padding: 0; border: 1px solid var(--hds-tinta-suave); background: var(--sano); color: var(--sano-tinta); font: var(--peso) calc(14px * var(--k)) var(--f-etiqueta); text-transform: var(--caja); letter-spacing: calc(.04em * var(--ks)); line-height: 1; cursor: pointer; white-space: nowrap; overflow: hidden; }
+.hds .pj-seg:hover:not(:disabled) { box-shadow: 0 0 0 2px var(--foco); }
+.hds .pj-seg.marcada { background: var(--trama) var(--hds-papel); border-color: var(--alarma); color: var(--fuerte); text-shadow: 0 0 4px var(--hds-papel), 0 0 4px var(--hds-papel); }
+
+/* ---------- Armas ---------- */
+.pj-armas { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(188px, 1fr); overflow-x: auto; border-top: 1px solid var(--hds-linea); scrollbar-width: thin; }
+.pj-armas li { display: flex; flex-direction: column; background: var(--hds-panel); border-left: 1px solid var(--hds-linea); padding: 9px 14px; min-width: 0; }
+.pj-armas li:first-child { border-left: 0; }
+.pj-armas li.hds-vacio { padding: 26px 20px; font-size: 14px; }
+.pj-arma { flex: 1; display: flex; flex-direction: column; }
+.pj-arma span { font: var(--peso) calc(16px * var(--k))/1.2 var(--f-etiqueta); text-transform: var(--caja); }
+.pj-arma img { width: 100%; height: 92px; border: 0; margin: auto 0 2px; object-fit: contain; }
+.pj-armas footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; font-size: 14px; line-height: 1.3; }
+.pj-armas footer > span > a { display: block; text-decoration: underline; text-underline-offset: 3px; }
+.pj-armas footer a.vacia { color: var(--alarma); }
+.pj-armas footer b { font: var(--peso-t) calc(28px * var(--k))/1 var(--f-etiqueta); }
+.pj-armas li:not(.hds-vacio):is(:hover, :focus-within) { background: var(--inv); color: var(--inv-tinta); }
+.pj-armas li:is(:hover, :focus-within) footer a.vacia { color: var(--alarma-inv); }
+:is(.tema-expediente, .tema-kowloon, .tema-irezumi) .pj-armas li:is(:hover, :focus-within) img[src*="/icons/fotos/"] { filter: grayscale(1); }
+
+/* Con el monitor de estrés, las armas ceden sitio para que quepa todo sin desplazar */
+.pj-ficha:has(.pj-estres) .pj-arma img { height: 42px; }
+
+
+.pj-kanji { display: none; }

@@ -5,21 +5,21 @@
 /* Pausa */
 #pause.hds-pausa figcaption { font-family: var(--f-titulo); text-transform: uppercase; letter-spacing: .12em; }
 #pause.hds-pausa.tema-expediente { background: none; }
-#pause.hds-pausa.tema-expediente figcaption { background: #c61f26; color: #fff; padding: 4px 30px; font: 700 1.6em "Oswald", sans-serif; clip-path: polygon(0 0, 100% 0, 96% 100%, 0 100%); }
-#pause.hds-pausa.tema-kowloon figcaption { font-family: "Bebas Neue", "Noto Serif TC", sans-serif; font-size: 3.4em; color: #fff; text-shadow: 0 0 8px #ff2f86, 0 0 26px #ff2f86; }
-#pause.hds-pausa.tema-kowloon img { filter: drop-shadow(0 0 12px #ff2f86); }
-#pause.hds-pausa.tema-irezumi figcaption { font-family: "Yuji Syuku", serif; font-size: 3.4em; color: #f2ebdc; letter-spacing: .3em; }
+#pause.hds-pausa.tema-expediente figcaption { background: #0b0d0d; color: #d9ddd8; border: 1px solid #4a504c; padding: 6px 30px; font: 600 1.6em "Oswald", sans-serif; }
+#pause.hds-pausa:is(.tema-kowloon, .tema-irezumi) { background: none; }
+#pause.hds-pausa.tema-kowloon figcaption { background: #c8171c; color: #fff8ea; padding: 8px 34px 2px; font: 400 3em/1 "Bebas Neue", "Noto Serif TC", sans-serif; letter-spacing: .05em; }
+#pause.hds-pausa.tema-irezumi figcaption { background: #b8261c; color: #fbf1dc; padding: 10px 26px; font: 400 2.8em/1.1 "Yuji Syuku", serif; letter-spacing: .2em; }
 #pause.hds-pausa img { opacity: .9; }
 
 /* Mensajes del sistema en el chat */
 body.hds-ui .chat-message.hds-mensaje { background: transparent; border: 0; box-shadow: none; }
 body.hds-ui .chat-message.hds-mensaje .message-header { padding: 0 2px 4px; }
-body.hds-ui.hds-tema-kowloon .chat-message.hds-mensaje .message-header { color: #29e0ff; }
+body.hds-ui.hds-tema-kowloon .chat-message.hds-mensaje .message-header { color: #ff8b80; }
 
 /* Acento de la interfaz según ambientación */
-body.hds-ui.hds-tema-expediente { --color-warm-1: #c61f26; }
-body.hds-ui.hds-tema-kowloon { --color-warm-1: #ff2f86; }
-body.hds-ui.hds-tema-irezumi { --color-warm-1: #b3261e; }
+body.hds-ui.hds-tema-expediente { --color-warm-1: #cf2a31; }
+body.hds-ui.hds-tema-kowloon { --color-warm-1: #c8171c; }
+body.hds-ui.hds-tema-irezumi { --color-warm-1: #b8261c; }
 body.hds-ui #combat .combatant.active { box-shadow: inset 3px 0 0 var(--hds-acento, #b3171f); }
 
 /* Fotos recortadas (icons/fotos, fondo transparente): enteras y sobre un papel claro,

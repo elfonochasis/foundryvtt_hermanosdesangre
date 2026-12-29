@@ -9,10 +9,13 @@ import { generarContacto } from "../apps/kag.mjs";
 import { Reclutamiento } from "../apps/reclutamiento.mjs";
 import { primerosAuxilios, quedateConmigo } from "../apps/curacion.mjs";
 
+/** Imagen de cada tema para personajes sin retrato propio. */
+const SIN_RETRATO = { expediente: "silueta", kowloon: "cartel", irezumi: "tatuaje" };
+
 export class HojaPersonaje extends HojaActorHdS {
   static DEFAULT_OPTIONS = {
     classes: ["hds-personaje"],
-    position: { width: 860, height: 780 },
+    position: { width: 980, height: 840 },
     actions: {
       reclutar: HojaPersonaje.#reclutar,
       mejorar: HojaPersonaje.#mejorar,
@@ -78,14 +81,13 @@ export class HojaPersonaje extends HojaActorHdS {
         estresTratado: s.estres.value ? tiempoRecuperacion(s.estres.value, true) : null
       },
       sinCrear: !s.creado && s.puntosCapacidad === 0,
-      manual: ctx.tema === "expediente",
-      monitorManual: MONITOR.map((c, i) => ({
-        ...c, n: i, marcada: i < s.salud.marcadas, sano: c.id === "sano",
-        corazones: c.id === "sano" ? Array.from({ length: 4 - i }) : [],
-        vertical: { herido: "Herido +1 Dif.", grave: "Herido grave +2 Dif.", incapacitado: "Incapacitado KO", muerto: "Muerto" }[c.id] ?? ""
-      })),
-      inventario: [...items("equipo"), ...items("patogeno")],
-      hayEfectos: ctx.estados.length > 0 || s.impulso > 0 || s.apuntar > 0 || s.furia,
+      armasEnMano: this._armas().filter(x => x.s.equipada),
+      // Los iconos por defecto no son retratos: se ve la imagen del tema
+      retrato: /\/icons\/actores\/.+\.svg$/.test(a.img ?? "") || /mystery-man/.test(a.img ?? "") ? `${ctx.ruta}/icons/actores/${SIN_RETRATO[ctx.tema] ?? "silueta"}.webp` : a.img,
+      retratoIcono: /\.svg$/.test(a.img ?? "") && !/\/icons\/actores\//.test(a.img) && !/mystery-man/.test(a.img),
+      nombreLargo: Math.max(12, a.name.length),
+      // En el cartel el nombre ocupa varias líneas: manda la palabra más larga y no más de tres líneas
+      letrasCartel: Math.max(6, Math.ceil(a.name.length / 2.6), ...a.name.split(/\s+/).map(p => p.length)),
       kagTxt: `${s.kag.libres}/${s.kag.max}`,
       kagPips: Array.from({ length: s.kag.max }, (_, i) => ({ n: i, usado: i < s.kag.usados })),
       reglaNoGrave: reglaActiva("noEsTanGrave") ? nombreRegla("noEsTanGrave") : null,
@@ -95,10 +97,6 @@ export class HojaPersonaje extends HojaActorHdS {
         notas: await this._enriquecer(s.bio.notas)
       }
     });
-    const relleno = (n, min) => Array.from({ length: Math.max(0, min - n) });
-    ctx.rellenoArmas = relleno(ctx.armas.length, 6);
-    const nInv = ctx.inventario.length;
-    ctx.rellenoInv = Array.from({ length: Math.max(8, nInv + (nInv % 2)) - nInv });
     return ctx;
   }
 

@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Ficha de personaje del juego base: puesto de mando
+   Cámara en el centro; Capacidades a la izquierda; cifras, rasgos y
+   especialización a la derecha; monitor de estado y armas en la franja baja.
+   ========================================================================== */
+
+.hds-mando .pj-barra { display: flex; border-bottom: 1px solid #4a504c; }
+.hds-mando .pj-barra .hds-nav { flex: 1; border: 0; }
+.pj-marca { font: 900 15px/38px "Cinzel", Georgia, serif; color: var(--alarma); padding: 0 20px; white-space: nowrap; }
+
+.hds.tema-expediente .hds-tab.pj-ficha { padding: 0; }
+.hds .hds-tab.pj-ficha.active { display: grid; grid-template-rows: minmax(max-content, 1fr) auto auto; }
+
+/* ---------- Cámara ---------- */
+.pj-alto { position: relative; display: grid; grid-template-columns: 276px minmax(0, 1fr) 276px; grid-template-rows: minmax(0, 1fr) auto; gap: 0 16px; padding: 16px 20px 12px; min-height: 470px; box-sizing: border-box; }
+.pj-camara { position: absolute; inset: 0; margin: 0; cursor: pointer; overflow: hidden; display: flex; justify-content: center; }
+.pj-camara img { height: 100%; width: min(56%, 620px); object-fit: cover; object-position: 50% 12%; border: 0; filter: grayscale(1) contrast(1.12) !important; -webkit-mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent), linear-gradient(#000 60%, transparent 96%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 28% 72%, transparent) intersect, linear-gradient(#000 60%, transparent 96%); }
+.pj-camara.icono img { object-fit: contain; padding: 50px 90px 130px; }
+.pj-camara::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(transparent 0 2px, rgba(0, 0, 0, .22) 2px 3px); pointer-events: none; }
+/* Retícula: cuatro esquinas y cuatro marcas */
+.pj-visor { --c: #d9ddd8; --r: #ff6167; position: absolute; z-index: 1; top: 34px; bottom: 112px; left: 50%; width: min(300px, 32%); translate: -50% 0; pointer-events: none;
+  background:
+    linear-gradient(var(--c), var(--c)) 0 0 / 32px 2px, linear-gradient(var(--c), var(--c)) 0 0 / 2px 32px,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 32px 2px, linear-gradient(var(--c), var(--c)) 100% 0 / 2px 32px,
+    linear-gradient(var(--c), var(--c)) 0 100% / 32px 2px, linear-gradient(var(--c), var(--c)) 0 100% / 2px 32px,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 32px 2px, linear-gradient(var(--c), var(--c)) 100% 100% / 2px 32px,
+    linear-gradient(var(--r), var(--r)) 50% 0 / 2px 14px, linear-gradient(var(--r), var(--r)) 50% 100% / 2px 14px,
+    linear-gradient(var(--r), var(--r)) 0 50% / 14px 2px, linear-gradient(var(--r), var(--r)) 100% 50% / 14px 2px;
+  background-repeat: no-repeat; }
+.pj-izquierda, .pj-derecha { position: relative; z-index: 2; grid-row: 1 / 3; }
+.pj-izquierda { grid-column: 1; }
+.pj-derecha { grid-column: 3; display: flex; flex-direction: column; gap: 14px; }
+.hds-mando .pj-nombre { position: relative; z-index: 2; grid-column: 2; grid-row: 2; text-align: center; display: flex; flex-direction: column; container-type: inline-size; }
+.hds.tema-expediente .pj-nombre input.hds-nombre { text-align: center; background: none; font: 700 clamp(22px, calc(190cqi / var(--letras)), 46px)/1.1 "Oswald", sans-serif; height: auto; padding: 0; text-shadow: 0 2px 14px #000, 0 0 4px #000; }
+.hds.tema-expediente .pj-nombre input.pj-alias { text-align: center; background: none; border: 0; border-bottom: 1px solid transparent; font: 500 16px "Oswald", sans-serif; letter-spacing: .12em; text-transform: uppercase; text-shadow: 0 1px 6px #000; }
+.hds.tema-expediente .pj-nombre input.pj-alias:hover:not(:disabled) { border-bottom-color: #4a504c; }
+
+/* ---------- Ventanas estrechas ---------- */
+@container hds (max-width: 880px) {
+  .hds-mando .pj-alto { grid-template-columns: 236px minmax(0, 1fr) 224px; gap: 0 12px; padding-inline: 14px; }
+  .hds-mando .pj-cap { grid-template-columns: 34px minmax(0, 1fr) 62px; }
+  .hds-mando .pj-marca { display: none; }
+  .hds-mando .pj-arma img { height: 66px; }
+}
+@container hds (max-width: 720px) {
+  .hds-mando .hds-tab.pj-ficha.active { display: block; }
+  .hds-mando .pj-alto { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: 300px auto auto; gap: 0 18px; min-height: 0; }
+  .hds-mando .pj-camara { bottom: auto; height: 330px; }
+  .hds-mando .pj-camara img { width: 80%; }
+  .hds-mando .pj-visor { width: 210px; bottom: 100px; }
+  .hds-mando .pj-nombre { grid-column: 1 / -1; grid-row: 1; align-self: end; }
+  .hds-mando .pj-izquierda, .hds-mando .pj-derecha { grid-row: 2; margin-top: 16px; }
+  .hds-mando .pj-izquierda { grid-column: 1; }
+  .hds-mando .pj-derecha { grid-column: 2; }
+  .hds-mando .pj-segmentos { grid-template-columns: repeat(4, 1fr); }
+  .hds-mando .pj-segmentos.pj-estres { grid-template-columns: repeat(4, 1fr); }
+}
+@container hds (max-width: 480px) {
+  .hds-mando .pj-alto { grid-template-columns: minmax(0, 1fr); }
+  .hds-mando .pj-izquierda, .hds-mando .pj-derecha { grid-column: 1; }
+  .hds-mando .pj-derecha { grid-row: 3; }
+}

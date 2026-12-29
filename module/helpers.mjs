@@ -1,7 +1,17 @@
 /** Helpers de Handlebars (con prefijo propio para no chocar con otros sistemas). */
 export const PARCIALES = {
   "hds-nav": "actor/partes/nav.hbs",
-  "hds-pj-manual": "actor/personaje-manual.hbs",
+  "hds-pj-mando": "actor/personaje-mando.hbs",
+  "hds-pj-cartel": "actor/personaje-cartel.hbs",
+  "hds-pj-tatuaje": "actor/personaje-tatuaje.hbs",
+  "hds-pj-nombre": "actor/partes/pj-nombre.hbs",
+  "hds-pj-capacidades": "actor/partes/pj-capacidades.hbs",
+  "hds-pj-cifras": "actor/partes/pj-cifras.hbs",
+  "hds-pj-rasgos": "actor/partes/pj-rasgos.hbs",
+  "hds-pj-especial": "actor/partes/pj-especial.hbs",
+  "hds-pj-vida": "actor/partes/pj-vida.hbs",
+  "hds-pj-armas": "actor/partes/pj-armas.hbs",
+  "hds-pj-secciones": "actor/partes/pj-secciones.hbs",
   "hds-monitor": "actor/partes/monitor.hbs",
   "hds-armas": "actor/partes/armas.hbs",
   "hds-estados": "actor/partes/estados.hbs",

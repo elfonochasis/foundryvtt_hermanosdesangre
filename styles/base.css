@@ -176,8 +176,6 @@
 .hds-cap-pips i.on { background: var(--hds-tinta); border-color: var(--hds-tinta); }
 .hds input.hds-cap-valor { width: 40px; -moz-appearance: textfield; height: 30px; font-family: var(--f-titulo); font-size: 18px; padding: 0; }
 .hds input.hds-cap-valor::-webkit-inner-spin-button, .hds input.hds-cap-valor::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-.hds-cap-est { padding-left: 8px; font-size: 11px; color: var(--hds-tinta-suave); white-space: nowrap; }
-.hds-mejorar { justify-self: start; padding: 2px 8px; background: var(--hds-acento); color: var(--hds-acento-tinta); }
 .hds-cap.de-entrenamiento .hds-cap-label::after { content: " ●"; font-size: 8px; vertical-align: middle; color: var(--hds-acento); }
 
 /* ---------- Monitores ---------- */
@@ -214,10 +212,6 @@
 .hds-rasgos input { font-family: var(--f-dato); }
 .hds-rasgos a { text-align: center; opacity: .7; }
 .hds-rasgos a:hover { opacity: 1; color: var(--hds-acento); }
-.hds-recursos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-.hds-recurso { display: flex; flex-direction: column; align-items: center; padding: 6px; border: 1px solid var(--hds-linea-suave); }
-.hds-recurso > span:first-child { font-family: var(--f-etiqueta); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; color: var(--hds-tinta-suave); }
-.hds-recurso b { font-family: var(--f-titulo); font-size: 20px; font-weight: normal; }
 
 /* ---------- Armas ---------- */
 .hds-barra-acciones { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }

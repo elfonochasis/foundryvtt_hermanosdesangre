@@ -26,10 +26,14 @@
   "styles": [
     "styles/fuentes.css",
     "styles/base.css",
+    "styles/temas/comun.css",
+    "styles/temas/ficha.css",
     "styles/temas/expediente.css",
-    "styles/temas/manual.css",
+    "styles/temas/mando.css",
     "styles/temas/kowloon.css",
+    "styles/temas/cartel.css",
     "styles/temas/irezumi.css",
+    "styles/temas/tatuaje.css",
     "styles/chat.css",
     "styles/apps.css",
     "styles/interfaz.css"
@@ -448,27 +452,27 @@
     {
       "type": "screenshot",
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-expediente.webp",
-      "caption": "Hoja de servicio del juego base con tarjetas de tirada, daño y daño aplicado"
+      "caption": "Puesto de mando del juego base con tarjetas de tirada, daño y daño aplicado"
     },
     {
       "type": "screenshot",
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-kowloon.webp",
-      "caption": "Hard Boiled: hoja neón y tarjetas con la regla de John Woo"
+      "caption": "Hard Boiled: ficha de cartel de cine y tarjetas con la regla de John Woo"
     },
     {
       "type": "screenshot",
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/pj-irezumi.webp",
-      "caption": "Blood of the Yakuza: hoja washi con sellos hanko"
+      "caption": "Blood of the Yakuza: ficha con grabado de Kuniyoshi"
     },
     {
       "type": "screenshot",
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/combate-expediente.webp",
-      "caption": "Equipo de combate del juego base, como en la hoja del manual"
+      "caption": "Pestaña Combate del juego base"
     },
     {
       "type": "screenshot",
       "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_hermanosdesangre/main/docs/capturas/equipo-expediente.webp",
-      "caption": "Inventario a dos columnas del juego base"
+      "caption": "Pestaña Logística del juego base"
     }
   ]
 }
