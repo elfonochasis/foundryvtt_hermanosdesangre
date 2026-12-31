@@ -69,7 +69,7 @@
 .hds-pasos .hds-nav-item i { margin-left: auto; font-size: 11px; color: #5fbf73; }
 .hds-presupuesto { display: flex; gap: 8px; padding: 10px 16px 0; flex-wrap: wrap; }
 .hds-presupuesto div { flex: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 6px; padding: 4px 8px; border: 1px solid var(--hds-linea); min-width: 120px; }
-.hds-presupuesto span { font-family: var(--f-etiqueta); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
+.hds-presupuesto span { font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
 .hds-presupuesto b { font-family: var(--f-titulo); font-size: 18px; font-weight: normal; }
 .hds-presupuesto .exceso { border-color: var(--hds-ko); color: var(--hds-ko); }
 .hds-paso { display: none; padding: 10px 16px 16px; overflow-y: auto; }
@@ -78,7 +78,7 @@
 .hds-asistente .hds-paso.active { flex: 1; }
 .hds-ayuda { font-size: 13px; margin-bottom: 10px !important; }
 .hds-tabla-reparto { width: 100%; border-collapse: collapse; margin: 0 0 10px; background: transparent; border: 0; }
-.hds-tabla-reparto th { font-family: var(--f-etiqueta); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; text-align: left; border-bottom: 2px solid var(--hds-linea); padding: 3px 6px; background: transparent; color: var(--hds-tinta); }
+.hds-tabla-reparto th { font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; text-align: left; border-bottom: 2px solid var(--hds-linea); padding: 3px 6px; background: transparent; color: var(--hds-tinta); }
 .hds-tabla-reparto td { padding: 3px 6px; border-bottom: 1px solid var(--hds-linea-suave); }
 .hds-tabla-reparto input { width: 56px; }
 .hds-tabla-reparto td.excede { color: var(--hds-ko); font-weight: 700; }
@@ -109,7 +109,7 @@
 .hds-distancia { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; counter-reset: d; }
 .hds-distancia li a { display: flex; flex-direction: column; align-items: center; padding: 8px 4px; border: 2px solid var(--hds-linea); margin-left: -2px; position: relative; }
 .hds-distancia li a b { font-family: var(--f-titulo); font-size: 18px; font-weight: normal; text-transform: uppercase; }
-.hds-distancia li a small { font-size: 10px; color: var(--hds-tinta-suave); }
+.hds-distancia li a small { font-size: 11px; color: var(--hds-tinta-suave); }
 .hds-distancia li.actual a { background: var(--hds-acento); color: var(--hds-acento-tinta); border-color: var(--hds-acento); z-index: 1; }
 .hds-distancia li.actual a small { color: inherit; opacity: .8; }
 .hds-fin, .hds-ventaja { padding: 4px 8px; background: var(--hds-acento-2); color: #fff; font-family: var(--f-etiqueta); text-transform: uppercase; }
@@ -128,7 +128,7 @@
 .hds-mesa-app .hds-bloque { margin-bottom: 12px; }
 .hds-mesa-app button { width: 100%; }
 .hds-tabla-pjs { width: 100%; border-collapse: collapse; margin: 0 0 8px; border: 0; background: transparent; }
-.hds-tabla-pjs th { font-family: var(--f-etiqueta); font-size: 10px; text-transform: uppercase; text-align: left; border-bottom: 2px solid var(--hds-linea); background: transparent; color: var(--hds-tinta); }
+.hds-tabla-pjs th { font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; text-align: left; border-bottom: 2px solid var(--hds-linea); background: transparent; color: var(--hds-tinta); }
 .hds-tabla-pjs td { padding: 2px 4px; border-bottom: 1px solid var(--hds-linea-suave); }
 .hds-tabla-pjs img { width: 24px; height: 24px; border: 0; }
 .hds-tabla-pjs tr:nth-child(even) { background: transparent; }

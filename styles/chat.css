@@ -12,7 +12,7 @@
 .hds-card button:disabled { opacity: .5; }
 .hds-card-cabecera { display: flex; gap: 8px; align-items: center; justify-content: flex-start; padding: 6px 8px; color: inherit; margin: 0; }
 .hds-card-img { width: 36px; height: 36px; border: 0; flex: 0 0 36px; }
-.hds-card-cap { font-family: var(--f-etiqueta); font-size: 10px; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
+.hds-card-cap { font-family: var(--f-etiqueta); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
 .hds-card-cap b { font-size: 12px; }
 .hds-card h3 { margin: 0; border: 0; font-family: var(--f-titulo); font-size: 17px; line-height: 1.1; }
 .hds-card h3 small { font-family: var(--f-cuerpo); font-size: 12px; opacity: .8; }
@@ -27,7 +27,7 @@
 /* Filas de resultado */
 .hds-fila { display: grid; grid-template-columns: auto auto minmax(0, 1fr); grid-template-areas: "dados total res" "acc acc acc"; align-items: center; gap: 4px 10px; padding: 8px; border-top: 1px solid var(--hds-linea-suave); position: relative; }
 .hds-fila:has(> .hds-fila-n) { grid-template-areas: "n n n" "dados total res" "acc acc acc"; }
-.hds-fila-n { grid-area: n; font-size: 10px; font-family: var(--f-etiqueta); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.hds-fila-n { grid-area: n; font-size: 11px; font-family: var(--f-etiqueta); text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
 .hds-fila .hds-dados { grid-area: dados; }
 .hds-total { grid-area: total; display: flex; flex-direction: column; align-items: center; line-height: 1; }
 .hds-total b { font-family: var(--f-titulo); font-size: 28px; font-weight: normal; }
@@ -63,13 +63,13 @@
 .hds-dano-cuerpo { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px; border-top: 1px solid var(--hds-linea-suave); }
 .hds-dano-valor { display: flex; flex-direction: column; align-items: center; line-height: 1; }
 .hds-dano-valor b { font-family: var(--f-titulo); font-size: 34px; font-weight: normal; color: var(--hds-acento); }
-.hds-dano-valor span { font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.hds-dano-valor span { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
 .hds-aplicar { display: flex; flex-wrap: wrap; gap: 4px; padding: 6px 8px; border-top: 1px solid var(--hds-linea-suave); }
 .hds-aplicar > button { flex: 1 1 auto; justify-content: center; text-align: center; }
 .hds-area { color: var(--hds-ko) !important; font-weight: 700; }
 .hds-calculo { padding: 6px 8px; font-family: var(--f-dato); font-size: 15px; border-top: 1px solid var(--hds-linea-suave); }
 .hds-calculo b { font-family: var(--f-titulo); font-size: 22px; color: var(--hds-acento); }
-.hds-calculo small { font-size: 10px; opacity: .8; }
+.hds-calculo small { font-size: 11px; opacity: .8; }
 .hds-estado-final { padding: 0 8px 6px; font-family: var(--f-etiqueta); text-transform: uppercase; letter-spacing: .06em; }
 .hds-aplicado.deshecho { opacity: .55; }
 .hds-aplicado.deshecho .hds-calculo { text-decoration: line-through; }
@@ -78,7 +78,7 @@
 /* Otras tarjetas */
 .hds-ficha-tecnica { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; padding: 6px 8px; margin: 0; border-top: 1px solid var(--hds-linea-suave); }
 .hds-ficha-tecnica div { display: flex; justify-content: space-between; gap: 6px; border-bottom: 1px dotted var(--hds-linea-suave); }
-.hds-ficha-tecnica dt { font-size: 10px; text-transform: uppercase; opacity: .75; font-family: var(--f-etiqueta); }
+.hds-ficha-tecnica dt { font-size: 11px; text-transform: uppercase; opacity: .75; font-family: var(--f-etiqueta); }
 .hds-ficha-tecnica dd { margin: 0; text-align: right; }
 .hds-card-texto { padding: 6px 8px; border-top: 1px solid var(--hds-linea-suave); }
 .hds-lista-tiradas li { display: grid; grid-template-columns: 24px 1fr auto; gap: 6px; align-items: center; padding: 4px 8px; border-top: 1px solid var(--hds-linea-suave); }
@@ -88,7 +88,7 @@
 .hds-crisis-cuerpo { display: flex; gap: 8px; align-items: center; padding: 8px; border-top: 1px solid var(--hds-linea-suave); }
 .hds-kag-tablas { margin: 0; padding: 4px 8px 8px; }
 .hds-kag-tablas div { padding: 3px 0; border-bottom: 1px dotted var(--hds-linea-suave); }
-.hds-kag-tablas dt { font-size: 10px; text-transform: uppercase; letter-spacing: .05em; opacity: .75; display: flex; align-items: center; gap: 6px; font-family: var(--f-etiqueta); }
+.hds-kag-tablas dt { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; opacity: .75; display: flex; align-items: center; gap: 6px; font-family: var(--f-etiqueta); }
 .hds-kag-tablas dt .hds-dado { width: 18px; height: 18px; padding: 2px; }
 .hds-kag-tablas dd { margin: 0; }
 .hds-pedida-cuerpo { padding: 8px; font-size: 14px; border-top: 1px solid var(--hds-linea-suave); }
