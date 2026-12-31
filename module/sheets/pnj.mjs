@@ -8,7 +8,7 @@ export class HojaPnj extends HojaActorHdS {
     position: { width: 720, height: 680 },
     actions: { categoria: HojaPnj.#categoria, importar: HojaPnj.#importar }
   };
-  static PARTS = { hoja: { template: plantilla("actor/pnj.hbs"), scrollable: [".hds-tab"] } };
+  static PARTS = { hoja: { template: plantilla("actor/pnj.hbs"), scrollable: [".hds-tab.active"] } };
 
   get pestanas() {
     return [

@@ -17,7 +17,7 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
       addSit: HojaItem.#addSit, delSit: HojaItem.#delSit, usar: HojaItem.#usar
     }
   };
-  static PARTS = { hoja: { template: plantilla("item/item.hbs"), scrollable: [".hds-tab"] } };
+  static PARTS = { hoja: { template: plantilla("item/item.hbs"), scrollable: [".hds-tab.active"] } };
 
   tabGroups = { primary: "datos" };
 

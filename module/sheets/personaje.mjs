@@ -36,7 +36,7 @@ export class HojaPersonaje extends HojaActorHdS {
     }
   };
 
-  static PARTS = { hoja: { template: plantilla("actor/personaje.hbs"), scrollable: [".hds-tab"] } };
+  static PARTS = { hoja: { template: plantilla("actor/personaje.hbs"), scrollable: [".hds-tab.active"] } };
 
   modoAvance = false;
 

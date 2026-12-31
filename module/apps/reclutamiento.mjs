@@ -21,7 +21,7 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
     form: { handler: Reclutamiento.#alCambiar, submitOnChange: true, closeOnSubmit: false },
     actions: { paso: Reclutamiento.#paso, rasgo: Reclutamiento.#rasgo, alistar: Reclutamiento.#alistar, entrenamiento: Reclutamiento.#elegirEnt }
   };
-  static PARTS = { main: { template: plantilla("apps/reclutamiento.hbs"), scrollable: [".hds-paso"] } };
+  static PARTS = { main: { template: plantilla("apps/reclutamiento.hbs"), scrollable: [".hds-paso.active"] } };
 
   constructor(options = {}) {
     super(options);

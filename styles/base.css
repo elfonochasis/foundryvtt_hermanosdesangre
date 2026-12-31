@@ -70,7 +70,8 @@
 .hds input[type="number"]::-webkit-inner-spin-button { opacity: .3; }
 .hds input[type="checkbox"], .hds input[type="radio"] { accent-color: var(--hds-acento); margin: 0 4px 0 0; }
 .hds textarea { width: 100%; resize: vertical; }
-.hds button { font-family: var(--f-etiqueta); border-radius: 0; }
+/* Los botones de la barra de la ventana conservan la fuente de iconos de Foundry. */
+.hds button:not(:where(.window-header *)) { font-family: var(--f-etiqueta); border-radius: 0; }
 
 /* ---------- Marco y cabecera ---------- */
 .hds-marco { display: flex; flex-direction: column; height: 100%; position: relative; }

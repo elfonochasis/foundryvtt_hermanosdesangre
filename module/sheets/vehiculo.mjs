@@ -14,7 +14,7 @@ export class HojaVehiculo extends HojaActorHdS {
       abrirTripulante: HojaVehiculo.#abrir, disparar: HojaVehiculo.#disparar
     }
   };
-  static PARTS = { hoja: { template: plantilla("actor/vehiculo.hbs"), scrollable: [".hds-tab"] } };
+  static PARTS = { hoja: { template: plantilla("actor/vehiculo.hbs"), scrollable: [".hds-tab.active"] } };
 
   get pestanas() {
     return [
