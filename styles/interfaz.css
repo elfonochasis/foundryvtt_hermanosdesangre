@@ -25,3 +25,8 @@ body.hds-ui #combat .combatant.active { box-shadow: inset 3px 0 0 var(--hds-acen
 /* Fotos recortadas (icons/fotos, fondo transparente): enteras y sobre un papel claro,
    para que las armas oscuras se vean también en los listados oscuros de Foundry. */
 img[src*="hermanos-de-sangre/icons/fotos/"] { object-fit: contain !important; object-position: center !important; background: radial-gradient(circle, #f4f0e6 35%, #cfc8b8) !important; }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }
