@@ -1,6 +1,7 @@
 import { SYS, CAPACIDADES, CAPS_BASICAS, ESTIMACION, TABLA_MOTIVACIONES, TABLA_VIRTUDES, TABLA_DEFECTOS, buscarTabla } from "../config.mjs";
 import { amb, ambientacionDe } from "../ambientaciones.mjs";
 import { plantilla, aviso, html } from "../util.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin, ApplicationV2 } = foundry.applications.api;
 
@@ -16,7 +17,7 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
     id: "hds-reclutamiento-{id}",
     classes: ["hds", "hds-app", "hds-reclutamiento"],
     tag: "form",
-    window: { title: "Reclutamiento", icon: "fa-solid fa-user-plus", resizable: true },
+    window: { title: "hermanos-de-sangre.UI.Reclutamiento", icon: "fa-solid fa-user-plus", resizable: true },
     position: { width: 880, height: 760 },
     form: { handler: Reclutamiento.#alCambiar, submitOnChange: true, closeOnSubmit: false },
     actions: { paso: Reclutamiento.#paso, rasgo: Reclutamiento.#rasgo, alistar: Reclutamiento.#alistar, entrenamiento: Reclutamiento.#elegirEnt }
@@ -37,7 +38,7 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
     this._docs = null;
   }
 
-  get title() { return `Reclutamiento · ${this.actor.name}`; }
+  get title() { return tr("hermanos-de-sangre.UI.ReclutamientoName", { name: this.actor.name }); }
 
   async _cargar() {
     if (this._docs) return this._docs;
@@ -60,10 +61,10 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
 
   _errores(t) {
     const err = [];
-    for (const [f, d] of Object.entries(FASES)) if (t.gastado[f] > d.puntos) err.push(`${d.label}: has gastado ${t.gastado[f]} de ${d.puntos}.`);
-    for (const [k, v] of Object.entries(t.final)) if (v > 5) err.push(`${CAPACIDADES[k].label} supera el máximo de 5.`);
-    if (!t.ent) err.push("Elige un Entrenamiento avanzado.");
-    if (t.ent && !this.estado.habilidad) err.push("Elige la Habilidad Especial gratuita.");
+    for (const [f, d] of Object.entries(FASES)) if (t.gastado[f] > d.puntos) err.push(tr("hermanos-de-sangre.UI.LabelHasGastadoFDePuntos", { label: d.label, f: t.gastado[f], puntos: d.puntos }));
+    for (const [k, v] of Object.entries(t.final)) if (v > 5) err.push(tr("hermanos-de-sangre.UI.LabelSuperaElMaximoDe5", { label: CAPACIDADES[k].label }));
+    if (!t.ent) err.push(tr("hermanos-de-sangre.UI.EligeUnEntrenamientoAvanzado"));
+    if (t.ent && !this.estado.habilidad) err.push(tr("hermanos-de-sangre.UI.EligeLaHabilidadEspecialGratuita"));
     return err;
   }
 
@@ -82,11 +83,11 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
     return {
       actor: this.actor, e, tema: amb(ambientacionDe(this.actor)).tema, ambLabel: amb(ambientacionDe(this.actor)).label,
       pasos: [
-        { id: "basico", n: 1, label: "Básico", ok: t.gastado.basico === 8 },
-        { id: "avanzado", n: 2, label: "Avanzado", ok: !!t.ent && !!e.habilidad && t.gastado.avanzado === 6 },
-        { id: "civil", n: 3, label: "Vida civil", ok: t.gastado.civil === 10 },
-        { id: "rasgos", n: 4, label: "Rasgos", ok: !!(e.motivacion && e.virtud && e.defecto) },
-        { id: "alistar", n: 5, label: "Alistar", ok: errores.length === 0 }
+        { id: "basico", n: 1, label: tr("hermanos-de-sangre.UI.Basico"), ok: t.gastado.basico === 8 },
+        { id: "avanzado", n: 2, label: tr("hermanos-de-sangre.UI.Avanzado"), ok: !!t.ent && !!e.habilidad && t.gastado.avanzado === 6 },
+        { id: "civil", n: 3, label: tr("hermanos-de-sangre.UI.VidaCivil"), ok: t.gastado.civil === 10 },
+        { id: "rasgos", n: 4, label: tr("hermanos-de-sangre.UI.Rasgos"), ok: !!(e.motivacion && e.virtud && e.defecto) },
+        { id: "alistar", n: 5, label: tr("hermanos-de-sangre.UI.Alistar"), ok: errores.length === 0 }
       ].map(p => ({ ...p, activo: p.id === e.paso })),
       filas, fases: Object.entries(FASES).map(([k, d]) => ({ k, ...d, gastado: t.gastado[k], resto: d.puntos - t.gastado[k], exceso: t.gastado[k] > d.puntos })),
       ents: docs.ents.map(x => ({ id: x.id, name: x.name, img: x.img, lema: x.system.lema, caps: x.system.capacidades.map(c => CAPACIDADES[c]?.label).join(" · "), sel: x.id === e.entrenamiento })),
@@ -140,13 +141,15 @@ export class Reclutamiento extends HandlebarsApplicationMixin(ApplicationV2) {
     };
     for (const [k, v] of Object.entries(t.final)) upd[`system.capacidades.${k}.value`] = v;
     const idiomas = (e.idiomas.basico || 0) + (e.idiomas.avanzado || 0) + (e.idiomas.civil || 0);
-    if (idiomas) upd["system.idiomas"] = [this.actor.system.idiomas, `Lengua materna + ${idiomas} idioma${idiomas > 1 ? "s" : ""} por definir`].filter(Boolean).join(" · ");
+    if (idiomas) upd["system.idiomas"] = [this.actor.system.idiomas, tr("hermanos-de-sangre.UI.LenguaMaternaIdiomasIdiomaPPor", { idiomas, p: idiomas > 1 ? "s" : "" })].filter(Boolean).join(" · ");
     await this.actor.update(upd);
     const viejos = this.actor.items.filter(i => i.type === "entrenamiento").map(i => i.id);
     if (viejos.length) await this.actor.deleteEmbeddedDocuments("Item", viejos);
     const crear = [t.ent, this._docs.habs.find(h => h.id === e.habilidad), t.extraHab].filter(Boolean).map(d => { const o = d.toObject(); delete o._id; return o; });
     await this.actor.createEmbeddedDocuments("Item", crear);
-    aviso(`${this.actor.name} se ha alistado. Reacción ${t.final.detectar + t.final.disparar + t.final.luchar}.`);
+    aviso(tr("hermanos-de-sangre.UI.NameSeHaAlistadoReaccionLuchar", { name: this.actor.name, luchar: t.final.detectar + t.final.disparar + t.final.luchar }));
     this.close();
   }
 }
+
+registraDatos({ FASES });

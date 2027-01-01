@@ -4,6 +4,7 @@ import { tirarDanoDesde, usarEfectosDesde, repetirConDrama, aplicarDanoDesde, ap
 import { resistirEstres, controlEpisodio, controlEpisodioDesde, arribaSoldado, rollTrauma } from "../estres.mjs";
 import { rls } from "../dice/rls.mjs";
 import { aviso, teclado } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 function puede(actor) { return game.user.isGM || !!actor?.isOwner; }
 
@@ -75,7 +76,7 @@ export function registrarChat() {
           case "arriba": return await arribaSoldado(obtenerActorSync(btn.dataset.uuid));
           case "pedida": {
             const yo = game.user.character ?? canvas.tokens?.controlled[0]?.actor;
-            if (!yo) return aviso("Asigna un personaje a tu usuario o selecciona su token.", "warn");
+            if (!yo) return aviso(tr("hermanos-de-sangre.UI.AsignaUnPersonajeATuUsuario"), "warn");
             return await rls(yo, { capacidad: btn.dataset.cap, dificultad: Number(btn.dataset.dif) || 12, titulo: btn.dataset.titulo, rapido: ev.shiftKey });
           }
           case "seleccionar": {

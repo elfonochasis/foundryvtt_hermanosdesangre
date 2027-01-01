@@ -4,6 +4,7 @@ import { lanzar, valorDano, hablante } from "../dice/motor.mjs";
 import { tarjetaDano } from "../dice/dano.mjs";
 import { rls } from "../dice/rls.mjs";
 import { renderizar, enriquecer, aviso } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 const ICONOS_TIPO = {
   arma: "pistola", blindaje: "chaleco", equipo: "mochila", habilidad: "habilidad", entrenamiento: "entrenamiento",
@@ -48,13 +49,13 @@ export class ItemHdS extends Item {
     const s = this.system;
     const l = [];
     if (this.type === "arma") {
-      l.push(["Daño", s.porKg ? `${s.dano}D/kg` : `${s.dano}D${s.desarmado ? " (÷2)" : ""}`]);
-      if (s.ae) l.push(["Alcance efectivo", ALCANCES[s.ae]?.label]);
+      l.push([tr("hermanos-de-sangre.UI.Dano"), s.porKg ? `${s.dano}D/kg` : `${s.dano}D${s.desarmado ? " (÷2)" : ""}`]);
+      if (s.ae) l.push([tr("hermanos-de-sangre.UI.AlcanceEfectivo"), ALCANCES[s.ae]?.label]);
       if (s.cap.max) l.push(["Capacidad", `${s.cap.max} ${s.cap.tipo}`]);
       const modos = [s.modos.sa && "SA", s.modos.r3 && "R3", s.modos.fa && "FA"].filter(Boolean).join(", ");
       if (modos && s.familia !== "cac") l.push(["Modo", modos]);
       if (s.efectos.length) l.push(["Efectos", s.efectos.map(e => EFECTOS[e]?.label).join(", ")]);
-      if (s.explosivo) l.push(["Área", areaExplosion(s.danoTotal)]);
+      if (s.explosivo) l.push([tr("hermanos-de-sangre.UI.Area"), areaExplosion(s.danoTotal)]);
     }
     if (this.type === "blindaje") l.push(["Blindaje", s.valor]);
     if (this.type === "entrenamiento") l.push(["Capacidades", s.capacidades.map(c => CAPACIDADES[c]?.label).join(", ")]);
@@ -68,15 +69,15 @@ export class ItemHdS extends Item {
   async recargar() {
     if (this.type !== "arma" || !this.system.cap.max) return;
     await this.update({ "system.cap.valor": this.system.cap.max });
-    const tiempo = { C: "una acción (cargador)", I: "una acción cada tres balas", L: "dos asaltos (cinta)" }[this.system.cap.tipo] ?? "una acción";
-    return ChatMessage.create({ speaker: hablante(this.actor), content: `<div class="hds-card hds-nota tema-${this.tema}"><p><b>${this.name}</b> recargada (${this.system.cap.max}). Tiempo: ${tiempo}.</p></div>` });
+    const tiempo = { C: tr("hermanos-de-sangre.UI.UnaAccionCargador"), I: tr("hermanos-de-sangre.UI.UnaAccionCadaTresBalas"), L: "dos asaltos (cinta)" }[this.system.cap.tipo] ?? tr("hermanos-de-sangre.UI.UnaAccion");
+    return ChatMessage.create({ speaker: hablante(this.actor), content: `<div class="hds-card hds-nota tema-${this.tema}"><p><b>${this.name}</b> ${tr("hermanos-de-sangre.UI.RecargadaMaxTiempoTiempo", { max: this.system.cap.max, tiempo })}</p></div>` });
   }
 
   /** Regla de Johnny Wong: la recarga teatral de la escopeta. */
   async cargaTeatral() {
     if (this.system.tipo !== "escopeta" || !reglaActiva("recargaTeatral")) return;
     await this.update({ "system.cargaTeatral": true });
-    return ChatMessage.create({ speaker: hablante(this.actor), content: `<div class="hds-card hds-chk tema-${this.tema}"><p class="hds-onomatopeya">¡CHK-CHAK!</p><p>${nombreRegla("recargaTeatral")}: +1D al próximo disparo de <b>${this.name}</b>.</p></div>` });
+    return ChatMessage.create({ speaker: hablante(this.actor), content: `<div class="hds-card hds-chk tema-${this.tema}"><p class="hds-onomatopeya">${tr("hermanos-de-sangre.UI.ChkChak")}</p><p>${tr("hermanos-de-sangre.UI.P1dAlProximoDisparoDe", { p: nombreRegla("recargaTeatral") })} <b>${this.name}</b>.</p></div>` });
   }
 
   /** Explosivos y minas: daño directo con área. */
@@ -102,9 +103,9 @@ export class ItemHdS extends Item {
     const objetivos = [...game.user.targets].map(t => t.actor).filter(Boolean);
     const actores = objetivos.length ? objetivos : (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean);
     if (!actores.length && this.actor) actores.push(this.actor);
-    if (!actores.length) return aviso("Selecciona o marca como objetivo a quien se expone.", "info");
+    if (!actores.length) return aviso(tr("hermanos-de-sangre.UI.SeleccionaOMarcaComoObjetivoA"), "info");
     for (const a of actores) {
-      await rls(a, { capacidad: "esforzarse", dificultad: 12 + this.system.virulencia, titulo: `Exposición: ${this.name}`, nota: `Virulencia ${this.system.virulencia}. Si falla, sufre los efectos.`, objetivos: [] });
+      await rls(a, { capacidad: "esforzarse", dificultad: 12 + this.system.virulencia, titulo: tr("hermanos-de-sangre.UI.ExposicionName", { name: this.name }), nota: tr("hermanos-de-sangre.UI.VirulenciaVirulenciaSiFallaSufreLos", { virulencia: this.system.virulencia }), objetivos: [] });
     }
   }
 }

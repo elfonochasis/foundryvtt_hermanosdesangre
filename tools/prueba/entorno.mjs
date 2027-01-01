@@ -151,6 +151,12 @@ class DialogV2 {
   static async confirm() { return true; }
 }
 
+/* ---------------- Idioma: lang/es.json de verdad ---------------- */
+const ES = JSON.parse(fs.readFileSync(path.join(RAIZ, "lang/es.json"), "utf8"));
+const buscaEs = k => k.split(".").reduce((a, x) => a?.[x], ES);
+const TRADUCCION = { lang: "es", translations: ES, has: k => typeof buscaEs(k) === "string", localize: k => (typeof buscaEs(k) === "string" ? buscaEs(k) : k), format: (k, d = {}) => TRADUCCION.localize(k).replace(/\{(\w+)\}/g, (m, n) => (n in d ? d[n] : m)) };
+Handlebars.registerHelper("localize", (k, o) => (o?.hash && Object.keys(o.hash).length ? TRADUCCION.format(k, o.hash) : TRADUCCION.localize(k)));
+
 /* ---------------- Handlebars ---------------- */
 const cache = new Map();
 export function plantillaFS(ruta) {
@@ -181,7 +187,7 @@ globalThis.game = {
     get: (s, k) => (s === "core" ? ajustes.get(`core.${k}`) : ajustes.has(k) ? ajustes.get(k) : k.startsWith("regla-") ? "auto" : undefined),
     set: (s, k, v) => ajustes.set(k, v)
   },
-  i18n: { localize: k => JSON.parse(fs.readFileSync(path.join(RAIZ, "lang/es.json"), "utf8")).TYPES?.[k.split(".")[1]]?.[k.split(".")[2]] ?? k },
+  i18n: TRADUCCION,
   user: { isGM: true, targets: new Set(), character: null, id: "u1" },
   users: { activeGM: { isSelf: true } },
   actors: [],

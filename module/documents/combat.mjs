@@ -1,5 +1,6 @@
 import { SYS } from "../config.mjs";
 import { hablante } from "../dice/motor.mjs";
+import { t } from "../i18n.mjs";
 
 /** Iniciativa: 1d6 + Reacción (PNJ: Nivel ×3). En empate los PJ actúan antes que los PNJ. */
 export class CombatHdS extends Combat {
@@ -32,7 +33,7 @@ export function registrarCombate() {
       const f = ef.flags?.[SYS] ?? {};
       if (ef.statuses.has("aturdido") && f.hasta && ronda >= f.hasta) {
         await ef.delete();
-        await nota(actor, "se recupera del aturdimiento.");
+        await nota(actor, t("hermanos-de-sangre.UI.SeRecuperaDelAturdimiento"));
         continue;
       }
       const cada = ef.statuses.has("hemorragia") ? 5 : ef.statuses.has("incendiado") ? 2 : 0;

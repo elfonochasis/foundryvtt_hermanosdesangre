@@ -1,4 +1,5 @@
 import { SYS } from "./config.mjs";
+import { registraDatos } from "./i18n.mjs";
 
 /**
  * Ambientaciones: el juego base y sus hacks. Cada una aporta tema visual,
@@ -79,3 +80,5 @@ export function reglaActiva(id) {
   return !!amb(ambientacionMundo()).reglas[id];
 }
 export const nombreRegla = id => REGLAS[id]?.[ambientacionMundo()] ?? REGLAS[id]?.base ?? id;
+
+registraDatos({ AMBIENTACIONES, REGLAS });

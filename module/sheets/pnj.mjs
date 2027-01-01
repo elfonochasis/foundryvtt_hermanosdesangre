@@ -1,6 +1,7 @@
 import { CAPACIDADES, MONITOR } from "../config.mjs";
 import { HojaActorHdS } from "./base-actor.mjs";
 import { plantilla } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 export class HojaPnj extends HojaActorHdS {
   static DEFAULT_OPTIONS = {
@@ -12,9 +13,9 @@ export class HojaPnj extends HojaActorHdS {
 
   get pestanas() {
     return [
-      { id: "ficha", label: "Ficha", icono: "ficha" },
-      { id: "arsenal", label: "Arsenal", icono: "combate" },
-      { id: "notas", label: "Notas", icono: "historia" }
+      { id: "ficha", label: tr("hermanos-de-sangre.UI.Ficha"), icono: "ficha" },
+      { id: "arsenal", label: tr("hermanos-de-sangre.UI.Arsenal"), icono: "combate" },
+      { id: "notas", label: tr("hermanos-de-sangre.UI.Notas"), icono: "historia" }
     ];
   }
 
@@ -28,12 +29,12 @@ export class HojaPnj extends HojaActorHdS {
       armas: this._armas(),
       blindajes: items("blindaje"), equipo: items("equipo"), habilidades: items("habilidad"),
       categorias: [
-        { k: "figurante", label: "Figurante", desc: "Nivel 0–1, cae con cualquier daño" },
-        { k: "secundario", label: "Secundario", desc: "Nivel, Motivación y especialidades" },
-        { k: "principal", label: "Principal", desc: "Capacidades completas (15–30 puntos)" }
+        { k: "figurante", label: tr("hermanos-de-sangre.UI.Figurante"), desc: tr("hermanos-de-sangre.UI.Nivel01CaeConCualquier") },
+        { k: "secundario", label: tr("hermanos-de-sangre.UI.Secundario"), desc: tr("hermanos-de-sangre.UI.NivelMotivacionYEspecialidades") },
+        { k: "principal", label: tr("hermanos-de-sangre.UI.Principal"), desc: tr("hermanos-de-sangre.UI.CapacidadesCompletas1530Puntos") }
       ].map(c => ({ ...c, sel: c.k === s.categoria })),
       principal: s.categoria === "principal",
-      rango: s.categoria === "principal" ? (s.puntosCapacidad >= 26 ? "Superior" : s.puntosCapacidad >= 21 ? "Élite" : s.puntosCapacidad >= 15 ? "Importante" : "En construcción") : null,
+      rango: s.categoria === "principal" ? (s.puntosCapacidad >= 26 ? "Superior" : s.puntosCapacidad >= 21 ? tr("hermanos-de-sangre.UI.Elite") : s.puntosCapacidad >= 15 ? "Importante" : tr("hermanos-de-sangre.UI.EnConstruccion")) : null,
       descripcion: await this._enriquecer(s.descripcion),
       confidencial: await this._enriquecer(s.confidencial)
     });
@@ -46,10 +47,10 @@ export class HojaPnj extends HojaActorHdS {
   static async #importar() {
     const { DialogV2 } = foundry.applications.api;
     const texto = await DialogV2.wait({
-      window: { title: "Importar bloque de PNJ", icon: "fa-solid fa-paste" }, classes: ["hds", "hds-dialogo", `tema-${this.tema}`], position: { width: 520 }, rejectClose: false,
-      content: `<p class="hds-nota-dialogo">Pega el bloque del PNJ. Se reconocen Nivel, Motivación, Capacidades con su valor, Blindaje y los nombres de armas de los compendios.</p>
-        <textarea name="t" rows="9" placeholder="Soldado. Nivel 2. Motivación: patriotismo. Especialidades: Disparar 3, Esforzarse 3, Luchar 3. Fusil de asalto (5,56), Cuchillo de combate."></textarea>`,
-      buttons: [{ action: "ok", label: "Importar", icon: "fa-solid fa-file-import", default: true, callback: (e, b) => b.form.elements.t.value }]
+      window: { title: tr("hermanos-de-sangre.UI.ImportarBloqueDePnj"), icon: "fa-solid fa-paste" }, classes: ["hds", "hds-dialogo", `tema-${this.tema}`], position: { width: 520 }, rejectClose: false,
+      content: `<p class="hds-nota-dialogo">${tr("hermanos-de-sangre.UI.PegaElBloqueDelPnjSe")}</p>
+        <textarea name="t" rows="9" placeholder="${tr("hermanos-de-sangre.UI.SoldadoNivel2MotivacionPatriotismoEspeci")}"></textarea>`,
+      buttons: [{ action: "ok", label: tr("hermanos-de-sangre.UI.Importar"), icon: "fa-solid fa-file-import", default: true, callback: (e, b) => b.form.elements.t.value }]
     });
     if (!texto || texto === "ok") return;
     const { upd, armas } = await analizarBloque(texto, this.actor);

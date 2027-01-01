@@ -1,12 +1,12 @@
 {{!-- Doce Capacidades: valor, nombre y, según el tema, kanji o marcas --}}
-<h2 class="pj-titulo"><span>Capacidades</span><a class="{{#if modoAvance}}on{{/if}}" data-action="modoAvance" data-tooltip="Gasta puntos de Avance para mejorar Capacidades">{{#if modoAvance}}Terminar{{else}}Mejorar{{/if}}</a></h2>
+<h2 class="pj-titulo"><span>{{localize "hermanos-de-sangre.UI.Capacidades"}}</span><a class="{{#if modoAvance}}on{{/if}}" data-action="modoAvance" data-tooltip="{{localize "hermanos-de-sangre.UI.GastaPuntosDeAvanceParaMejorar"}}">{{#if modoAvance}}{{localize "hermanos-de-sangre.UI.Terminar"}}{{else}}{{localize "hermanos-de-sangre.UI.Mejorar"}}{{/if}}</a></h2>
 <ol class="pj-caps {{#if modoAvance}}en-avance{{/if}}">
   {{#each capacidades}}
   <li class="pj-cap {{#if entrenamiento}}de-entrenamiento{{/if}} v{{valor}}">
     <input type="number" name="system.capacidades.{{k}}.value" value="{{valor}}" min="0" max="5" aria-label="{{label}}" {{#unless @root.editable}}disabled{{/unless}}>
     <span class="pj-kanji" aria-hidden="true">{{kanji}}</span>
-    <a class="pj-cap-nombre" data-action="tirar" data-cap="{{k}}" data-drag-cap="{{k}}" data-tooltip="{{estimacion}}{{#if entrenamiento}}, de tu entrenamiento{{/if}}. Clic: tirar · Mayús: Dificultad 12 sin diálogo">{{label}}</a>
-    {{#if @root.modoAvance}}<a class="pj-mejorar" data-action="mejorar" data-cap="{{k}}" data-tooltip="+1 por {{#if (hdsGt valor 3)}}2{{else}}1{{/if}} de Avance" aria-label="Mejorar {{label}}"><i class="fa-solid fa-plus"></i></a>
+    <a class="pj-cap-nombre" data-action="tirar" data-cap="{{k}}" data-drag-cap="{{k}}" data-tooltip="{{estimacion}}{{#if entrenamiento}}{{localize "hermanos-de-sangre.UI.DeTuEntrenamiento"}}{{/if}}{{localize "hermanos-de-sangre.UI.ClicTirarMayusDificultad12Sin"}}">{{label}}</a>
+    {{#if @root.modoAvance}}<a class="pj-mejorar" data-action="mejorar" data-cap="{{k}}" data-tooltip="{{localize "hermanos-de-sangre.UI.N1Por"}} {{#if (hdsGt valor 3)}}2{{else}}1{{/if}} {{localize "hermanos-de-sangre.UI.DeAvance"}}" aria-label="{{localize "hermanos-de-sangre.UI.MejorarLabel" label=label}}"><i class="fa-solid fa-plus"></i></a>
     {{else}}<span class="pj-pips" aria-hidden="true">{{#each pips}}<i class="{{#if this}}on{{/if}}"></i>{{/each}}</span>{{/if}}
   </li>
   {{/each}}

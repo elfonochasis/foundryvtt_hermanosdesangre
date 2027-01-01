@@ -4,6 +4,7 @@ import { lanzar, valorDano, hablante, flags, obtenerActor, caraDado } from "./di
 import { rls } from "./dice/rls.mjs";
 import { renderizar, DialogV2, aviso, comoGM, registrarAccionGM, html } from "./util.mjs";
 import { amb, ambientacionMundo } from "./ambientaciones.mjs";
+import { t as tr } from "./i18n.mjs";
 
 const tema = () => amb(ambientacionMundo()).tema;
 
@@ -30,8 +31,8 @@ export async function resistirEstres(message, uuid) {
   const d = flags(message);
   const actor = await obtenerActor(uuid);
   if (!actor || d.resultados?.[uuid]) return;
-  if (!actor.isOwner) return aviso("Solo su jugador o el DJ pueden tirar por este personaje.", "warn");
-  const r = await rls(actor, { capacidad: "esforzarse", dificultad: d.sit.dif, titulo: `Estrés: ${d.sit.label}`, objetivos: [] });
+  if (!actor.isOwner) return aviso(tr("hermanos-de-sangre.UI.SoloSuJugadorOElDj"), "warn");
+  const r = await rls(actor, { capacidad: "esforzarse", dificultad: d.sit.dif, titulo: tr("hermanos-de-sangre.UI.EstresLabel", { label: d.sit.label }), objetivos: [] });
   if (!r) return;
   let res;
   if (r.exito) res = { ok: true, txt: "Aguanta" };
@@ -39,7 +40,7 @@ export async function resistirEstres(message, uuid) {
     const n = await cantidadEstres(d.sit.estres);
     const final = await frioComoElAcero(actor, n);
     await sumarEstres(actor, final, { situacion: d.sit.label });
-    res = { ok: false, txt: `+${final} Estrés${final < n ? ` (${n - final} cancelado con Drama)` : ""}` };
+    res = { ok: false, txt: tr("hermanos-de-sangre.UI.FinalEstresP", { final, p: final < n ? tr("hermanos-de-sangre.UI.FinalCanceladoConDrama", { final: n - final }) : "" }) };
   }
   const datos = { id: message.id, uuid, res };
   if (message.isOwner) {
@@ -62,9 +63,9 @@ async function frioComoElAcero(actor, n) {
   if (!n || !drama) return n;
   const max = Math.min(drama, n);
   const gasto = await DialogV2().wait({
-    window: { title: "Frío como el acero" }, classes: ["hds", "hds-dialogo", `tema-${actor.tema}`], rejectClose: false,
-    content: `<p>${html(actor.name)} va a recibir <b>${n}</b> de Estrés. ¿Gastas Drama para cancelarlo? (1 Drama por punto)</p><input type="number" name="n" value="0" min="0" max="${max}">`,
-    buttons: [{ action: "ok", label: "Confirmar", default: true, callback: (e, b) => Math.clamp(Number(b.form.elements.n.value) || 0, 0, max) }]
+    window: { title: tr("hermanos-de-sangre.UI.FrioComoElAcero") }, classes: ["hds", "hds-dialogo", `tema-${actor.tema}`], rejectClose: false,
+    content: `<p>${tr("hermanos-de-sangre.UI.NameVaARecibir", { name: html(actor.name) })} <b>${n}</b> ${tr("hermanos-de-sangre.UI.DeEstresGastasDramaParaCancelarlo")}</p><input type="number" name="n" value="0" min="0" max="${max}">`,
+    buttons: [{ action: "ok", label: tr("hermanos-de-sangre.UI.Confirmar"), default: true, callback: (e, b) => Math.clamp(Number(b.form.elements.n.value) || 0, 0, max) }]
   });
   const g = Number.isFinite(gasto) ? gasto : 0;
   if (g) await actor.update({ "system.drama.value": drama - g });
@@ -83,7 +84,7 @@ export async function sumarEstres(actor, n, { situacion = "" } = {}) {
   else if (antes >= 8) {
     await ChatMessage.create({
       speaker: hablante(actor),
-      content: `<div class="hds-card hds-crisis tema-${actor.tema}"><header><h3>Estrés en plena crisis</h3></header><p>${html(actor.name)} recibe Estrés estando en Crisis: nuevo chequeo de Trauma. Si ya ganó una patología por esta misma situación, sufre un episodio agudo.</p><footer><button type="button" data-accion="trauma" data-uuid="${actor.uuid}">Chequeo de Trauma</button></footer></div>`,
+      content: `<div class="hds-card hds-crisis tema-${actor.tema}"><header><h3>${tr("hermanos-de-sangre.UI.EstresEnPlenaCrisis")}</h3></header><p>${tr("hermanos-de-sangre.UI.NameRecibeEstresEstandoEnCrisis", { name: html(actor.name) })}</p><footer><button type="button" data-accion="trauma" data-uuid="${actor.uuid}">${tr("hermanos-de-sangre.UI.ChequeoDeTrauma")}</button></footer></div>`,
       flags: { [SYS]: { tipo: "nota", actor: actor.uuid, tema: actor.tema } }
     });
   }
@@ -102,18 +103,18 @@ export async function crisis(actor, situacion) {
 /** Chequeo de Trauma: RlS (Esforzarse) 14 sin la penalización de Crisis. */
 export async function rollTrauma(actor) {
   if (!actor) return;
-  const r = await rls(actor, { capacidad: "esforzarse", dificultad: 14, titulo: "Chequeo de Trauma", sinEstres: true, objetivos: [], nota: "Sin la penalización de −4 por Crisis." });
+  const r = await rls(actor, { capacidad: "esforzarse", dificultad: 14, titulo: tr("hermanos-de-sangre.UI.ChequeoDeTrauma"), sinEstres: true, objetivos: [], nota: tr("hermanos-de-sangre.UI.SinLaPenalizacionDe4Por") });
   if (r && !r.exito) await nuevaPatologia(actor);
 }
 
 /** Tras fallar Trauma: nueva patología leve o subir de grado una existente. */
 export async function nuevaPatologia(actor) {
   const existentes = actor.items.filter(i => i.type === "patologia" && i.system.grado !== "agudo");
-  const opciones = existentes.map(p => `<label class="hds-opcion"><input type="radio" name="op" value="${p.id}"> Agravar <b>${html(p.name)}</b> (${GRADOS[p.system.grado].label} → ${p.system.grado === "leve" ? "Moderado" : "Agudo"})</label>`).join("");
+  const opciones = existentes.map(p => `<label class="hds-opcion"><input type="radio" name="op" value="${p.id}"> ${tr("hermanos-de-sangre.UI.Agravar")} <b>${html(p.name)}</b> (${GRADOS[p.system.grado].label} → ${p.system.grado === "leve" ? "Moderado" : "Agudo"})</label>`).join("");
   const op = existentes.length ? await DialogV2().wait({
-    window: { title: "Estrés postraumático" }, classes: ["hds", "hds-dialogo", `tema-${actor.tema}`], rejectClose: false,
-    content: `<p>${html(actor.name)} ha fallado el chequeo de Trauma.</p><label class="hds-opcion"><input type="radio" name="op" value="nueva" checked> Nueva patología (1d6, nivel Leve)</label>${opciones}`,
-    buttons: [{ action: "ok", label: "Aceptar", default: true, callback: (e, b) => b.form.elements.op.value }]
+    window: { title: tr("hermanos-de-sangre.UI.EstresPostraumatico") }, classes: ["hds", "hds-dialogo", `tema-${actor.tema}`], rejectClose: false,
+    content: `<p>${tr("hermanos-de-sangre.UI.NameHaFalladoElChequeoDe", { name: html(actor.name) })}</p><label class="hds-opcion"><input type="radio" name="op" value="nueva" checked> ${tr("hermanos-de-sangre.UI.NuevaPatologia1d6NivelLeve")}</label>${opciones}`,
+    buttons: [{ action: "ok", label: tr("hermanos-de-sangre.UI.Aceptar"), default: true, callback: (e, b) => b.form.elements.op.value }]
   }) : "nueva";
   if (!op) return;
   let texto;
@@ -130,30 +131,30 @@ export async function nuevaPatologia(actor) {
     data ??= { name: pat.label, type: "patologia", img: `systems/${SYS}/icons/items/patologia.svg` };
     data.system = { ...(data.system ?? {}), grado: "leve", origen: actor.system.psique?.crisis ?? "" };
     await actor.createEmbeddedDocuments("Item", [data]);
-    texto = `gana la patología <b>${pat.label}</b> (Leve) [1d6: ${r.total}].`;
+    texto = `${tr("hermanos-de-sangre.UI.GanaLaPatologia")} <b>${pat.label}</b> ${tr("hermanos-de-sangre.UI.Leve1d6Total", { total: r.total })}`;
   } else {
     const p = actor.items.get(op);
     const nuevo = p.system.grado === "leve" ? "moderado" : "agudo";
     await p.update({ "system.grado": nuevo });
-    texto = `agrava <b>${html(p.name)}</b> a nivel ${GRADOS[nuevo].label}.`;
+    texto = `agrava <b>${html(p.name)}</b> ${tr("hermanos-de-sangre.UI.ANivelLabel", { label: GRADOS[nuevo].label })}`;
   }
-  return ChatMessage.create({ speaker: hablante(actor), content: `<div class="hds-card hds-trauma tema-${actor.tema}"><header><h3>Estrés postraumático</h3></header><p>${html(actor.name)} ${texto}</p></div>`, flags: { [SYS]: { tipo: "nota", actor: actor.uuid, tema: actor.tema } } });
+  return ChatMessage.create({ speaker: hablante(actor), content: `<div class="hds-card hds-trauma tema-${actor.tema}"><header><h3>${tr("hermanos-de-sangre.UI.EstresPostraumatico")}</h3></header><p>${html(actor.name)} ${texto}</p></div>`, flags: { [SYS]: { tipo: "nota", actor: actor.uuid, tema: actor.tema } } });
 }
 
 /** Control de Episodio: RlS (Esforzarse) 12/14/18 según grado (+4 con fármacos). */
 export async function controlEpisodio(actor, pat) {
   const g = GRADOS[pat.system.grado];
   const r = await rls(actor, {
-    capacidad: "esforzarse", dificultad: g.dif - (actor.system.psique?.medicado ? 4 : 0), titulo: `Control de episodio: ${pat.name}`,
-    objetivos: [], nota: actor.system.psique?.medicado ? "Fármacos: +4 al control (aplicado como −4 a la Dificultad)." : null
+    capacidad: "esforzarse", dificultad: g.dif - (actor.system.psique?.medicado ? 4 : 0), titulo: tr("hermanos-de-sangre.UI.ControlDeEpisodioName", { name: pat.name }),
+    objetivos: [], nota: actor.system.psique?.medicado ? tr("hermanos-de-sangre.UI.Farmacos4AlControlAplicadoComo") : null
   });
   if (!r || r.exito) return r;
   const dur = await new Roll(g.formula).evaluate();
   await pat.update({ "system.episodio": true, "system.finEpisodio": `${dur.total} ${g.unidad}` });
-  const extra = pat.system.grado === "agudo" ? " Queda incapacitado; si se le obliga a actuar, −5. Cada 12 horas debe superar RlS (Esforzarse) 12 o tendrá ideas suicidas: tratadlo con cuidado y consenso en la mesa." : "";
+  const extra = pat.system.grado === "agudo" ? tr("hermanos-de-sangre.UI.QuedaIncapacitadoSiSeLeObliga") : "";
   await ChatMessage.create({
     speaker: hablante(actor),
-    content: `<div class="hds-card hds-episodio tema-${actor.tema}"><header><h3>Episodio: ${html(pat.name)}</h3></header><p>Dura <b>${dur.total} ${g.unidad}</b>. Penalización de −${g.pen} a todas sus RlS mientras dure.${extra}</p></div>`,
+    content: `<div class="hds-card hds-episodio tema-${actor.tema}"><header><h3>${tr("hermanos-de-sangre.UI.EpisodioName", { name: html(pat.name) })}</h3></header><p>${tr("hermanos-de-sangre.UI.Dura")} <b>${dur.total} ${g.unidad}</b>${tr("hermanos-de-sangre.UI.PenalizacionDePenATodasSus", { pen: g.pen, extra })}</p></div>`,
     flags: { [SYS]: { tipo: "nota", actor: actor.uuid, tema: actor.tema } }
   });
   return r;
@@ -169,13 +170,13 @@ export async function controlEpisodioDesde(message, itemId) {
 /** ¡Arriba, soldado, esto no ha acabado! Un aliado intenta sacarlo de la crisis. */
 export async function arribaSoldado(objetivo) {
   const yo = game.user.character ?? canvas.tokens?.controlled.find(t => t.actor !== objetivo)?.actor;
-  if (!yo || !objetivo) return aviso("Necesitas tu personaje asignado (o su token seleccionado).", "warn");
+  if (!yo || !objetivo) return aviso(tr("hermanos-de-sangre.UI.NecesitasTuPersonajeAsignadoOSu"), "warn");
   const marcadas = objetivo.system.estres.value;
-  const r = await rls(yo, { capacidad: "persuadir", dificultad: 12 + marcadas, titulo: `¡Arriba, soldado! → ${objetivo.name}`, objetivos: [] });
+  const r = await rls(yo, { capacidad: "persuadir", dificultad: 12 + marcadas, titulo: tr("hermanos-de-sangre.UI.ArribaSoldadoName", { name: objetivo.name }), objetivos: [] });
   if (!r?.exito) return;
   if (marcadas >= 8 && objetivo.system.psique.crisis) {
     await comoGM("actualizarActor", { uuid: objetivo.uuid, upd: { "system.psique.crisis": "" } });
-    aviso(`${objetivo.name} sale de la crisis (sigue con la casilla de Crisis marcada).`);
+    aviso(tr("hermanos-de-sangre.UI.NameSaleDeLaCrisisSigue", { name: objetivo.name }));
   } else {
     await comoGM("actualizarActor", { uuid: objetivo.uuid, upd: { "system.estres.value": Math.max(0, marcadas - 1) } });
   }
@@ -185,7 +186,7 @@ registrarAccionGM("actualizarActor", async ({ uuid, upd }) => (await obtenerActo
 /** Tranquilizantes: −2 Estrés y efectos secundarios. */
 export async function tomarTranquilizantes(actor) {
   await actor.update({ "system.estres.value": Math.max(0, actor.system.estres.value - 2), "system.psique.sedado": true });
-  return ChatMessage.create({ speaker: hablante(actor), content: `<div class="hds-card hds-nota tema-${actor.tema}"><p><b>${html(actor.name)}</b> toma tranquilizantes: −2 Estrés. Somnolencia: −1 en tareas de atención y coordinación. El uso prolongado puede crear adicción.</p></div>` });
+  return ChatMessage.create({ speaker: hablante(actor), content: `<div class="hds-card hds-nota tema-${actor.tema}"><p><b>${html(actor.name)}</b> ${tr("hermanos-de-sangre.UI.TomaTranquilizantes2EstresSomnolencia1")}</p></div>` });
 }
 
 /** Tiempo de recuperación del Estrés (mitad con tratamiento). */

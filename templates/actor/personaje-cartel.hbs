@@ -1,16 +1,16 @@
 {{!-- Ficha de Hard Boiled: cartel de cine a la izquierda y ficha técnica a la derecha. --}}
 <div class="hds-drop hds-marco hds-cartel">
   {{#if sinCrear}}
-  <aside class="hds-aviso-crear"><p>Personaje sin alistar.</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Reclutamiento</button></aside>
+  <aside class="hds-aviso-crear"><p>{{localize "hermanos-de-sangre.UI.PersonajeSinAlistar"}}</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> {{localize "hermanos-de-sangre.UI.Reclutamiento"}}</button></aside>
   {{/if}}
   <div class="hds-cuerpo">
     <aside class="ctl-cartel">
-      <figure class="{{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="Cambiar retrato"><img src="{{retrato}}" alt="{{actor.name}}"></figure>
+      <figure class="{{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="{{localize "hermanos-de-sangre.UI.CambiarRetrato"}}"><img src="{{retrato}}" alt="{{actor.name}}"></figure>
       <span class="ctl-titulo" aria-hidden="true">{{amb.sello}}</span>
       <div class="ctl-pie">
-        <label class="ctl-nombre" style="--letras:{{letrasCartel}}"><span aria-hidden="true">{{actor.name}}</span><input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre" aria-label="Nombre" {{#unless editable}}disabled{{/unless}}></label>
+        <label class="ctl-nombre" style="--letras:{{letrasCartel}}"><span aria-hidden="true">{{actor.name}}</span><input class="hds-nombre" type="text" name="name" value="{{actor.name}}" placeholder="{{localize "hermanos-de-sangre.UI.Nombre"}}" aria-label="{{localize "hermanos-de-sangre.UI.Nombre"}}" {{#unless editable}}disabled{{/unless}}></label>
         <p class="ctl-papel">{{#if entrenamiento}}{{entrenamiento.name}}{{else}}{{textos.hoja}}{{/if}}</p>
-        <input class="pj-alias" type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="Alias" aria-label="Alias" {{#unless editable}}disabled{{/unless}}>
+        <input class="pj-alias" type="text" name="system.bio.alias" value="{{system.bio.alias}}" placeholder="{{localize "hermanos-de-sangre.UI.Alias"}}" aria-label="{{localize "hermanos-de-sangre.UI.Alias"}}" {{#unless editable}}disabled{{/unless}}>
       </div>
     </aside>
     <div class="ctl-lado">

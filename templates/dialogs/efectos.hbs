@@ -1,6 +1,6 @@
 <div class="hds-efectos-dialogo">
-  <p class="hds-puntos">Puntos de Efecto: <b class="hds-puntos-restantes">{{puntos}}</b> / {{puntos}}</p>
-  {{#if gratis.length}}<p class="hds-pie">Incluido sin coste: {{#each gratis}}{{label}} (Punto vital){{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  <p class="hds-puntos">{{localize "hermanos-de-sangre.UI.PuntosDeEfecto"}} <b class="hds-puntos-restantes">{{puntos}}</b> / {{puntos}}</p>
+  {{#if gratis.length}}<p class="hds-pie">{{localize "hermanos-de-sangre.UI.IncluidoSinCoste"}} {{#each gratis}}{{localize "hermanos-de-sangre.UI.LabelPuntoVital" label=label}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
   <ul class="hds-efectos-lista">
     {{#each opciones}}
     <li>
@@ -12,5 +12,5 @@
     </li>
     {{/each}}
   </ul>
-  {{#if extras.length}}<p class="hds-pie">Daño extra ya sumado: {{#each extras}}{{label}} +{{d}}D{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  {{#if extras.length}}<p class="hds-pie">{{localize "hermanos-de-sangre.UI.DanoExtraYaSumado"}} {{#each extras}}{{label}} +{{d}}D{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
 </div>

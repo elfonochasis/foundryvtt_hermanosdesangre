@@ -1,7 +1,7 @@
 <div class="hds-rls-dialogo">
   <div class="hds-rls-opciones">
     <div class="hds-rls-linea">
-      <label class="hds-campo"><span>Capacidad</span>
+      <label class="hds-campo"><span>{{localize "hermanos-de-sangre.UI.Capacidad"}}</span>
         <select name="capacidad">{{#each capacidades}}<option value="{{k}}" {{#if sel}}selected{{/if}}>{{label}} ({{valor}})</option>{{/each}}</select>
       </label>
       {{#if objetivosTxt}}<p class="hds-rls-objetivo"><i class="fa-solid fa-crosshairs"></i> {{objetivosTxt}}</p>{{/if}}
@@ -9,78 +9,78 @@
 
     {{#if (hdsEq ataque "distancia")}}
     <fieldset>
-      <legend>Disparo</legend>
+      <legend>{{localize "hermanos-de-sangre.UI.Disparo"}}</legend>
       <div class="hds-rejilla2">
-        <label>Alcance <select name="alcance">{{#each alcances}}<option value="{{k}}" {{#if sel}}selected{{/if}} {{#if fuera}}disabled{{/if}}>{{label}}</option>{{/each}}</select></label>
-        {{#if modos.length}}<label>Modo <select name="modo">{{#each modos}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>{{/if}}
-        <label>Cobertura del blanco <select name="cobertura">{{#each coberturas}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
-        <label>Visibilidad <select name="visibilidad">{{#each visibilidades}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
-        <label>Tirador <select name="movTirador">{{#each movTirador}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
-        <label>Tamaño del blanco <select name="tamano">{{#each tamanos}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
-        <label>Localización <select name="localizacion">{{#each localizaciones}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>
-        <label>Apuntar (asaltos) <input type="number" name="apuntar" value="{{apuntarActual}}" min="0" max="{{maxApuntar}}"></label>
+        <label>{{localize "hermanos-de-sangre.UI.Alcance"}} <select name="alcance">{{#each alcances}}<option value="{{k}}" {{#if sel}}selected{{/if}} {{#if fuera}}disabled{{/if}}>{{label}}</option>{{/each}}</select></label>
+        {{#if modos.length}}<label>{{localize "hermanos-de-sangre.UI.Modo"}} <select name="modo">{{#each modos}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>{{/if}}
+        <label>{{localize "hermanos-de-sangre.UI.CoberturaDelBlanco"}} <select name="cobertura">{{#each coberturas}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+        <label>{{localize "hermanos-de-sangre.UI.Visibilidad"}} <select name="visibilidad">{{#each visibilidades}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+        <label>{{localize "hermanos-de-sangre.UI.Tirador"}} <select name="movTirador">{{#each movTirador}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+        <label>{{localize "hermanos-de-sangre.UI.TamanoDelBlanco"}} <select name="tamano">{{#each tamanos}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+        <label>{{localize "hermanos-de-sangre.UI.Localizacion"}} <select name="localizacion">{{#each localizaciones}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>
+        <label>{{localize "hermanos-de-sangre.UI.ApuntarAsaltos"}} <input type="number" name="apuntar" value="{{apuntarActual}}" min="0" max="{{maxApuntar}}"></label>
       </div>
-      <label class="hds-check"><input type="checkbox" name="movObjetivo"> Blanco a la carrera o en vehículo (+1)</label>
-      <div data-solo-modo="rociada"><label>Balas extra (de 5 en 5, máx. +5D en total) <input type="number" name="balasExtra" value="0" min="0" max="20" step="5"></label></div>
-      <div data-solo-modo="zona"><label>Blancos en la zona <input type="number" name="blancos" value="{{#if objetivos.length}}{{objetivos.length}}{{else}}2{{/if}}" min="1" max="10"></label>
-        <label class="hds-check"><input type="checkbox" name="zonaDoble"> Doble munición (10 por blanco, +1D)</label></div>
-      {{#if reglas.rafagaSA}}<div data-solo-modo="sa"><label>{{nombres.rafagaSA}}: disparos <input type="number" name="disparos" value="1" min="1" max="{{maxDisparos}}"></label></div>{{/if}}
-      {{#if reglas.dosArmas}}<label>{{nombres.dosArmas}} <select name="segundaArma"><option value="">— una sola arma —</option>{{#each armasCortas}}<option value="{{id}}">+ {{name}} ({{system.dano}}D)</option>{{/each}}</select></label>{{/if}}
+      <label class="hds-check"><input type="checkbox" name="movObjetivo"> {{localize "hermanos-de-sangre.UI.BlancoALaCarreraOEn"}}</label>
+      <div data-solo-modo="rociada"><label>{{localize "hermanos-de-sangre.UI.BalasExtraDe5En5"}} <input type="number" name="balasExtra" value="0" min="0" max="20" step="5"></label></div>
+      <div data-solo-modo="zona"><label>{{localize "hermanos-de-sangre.UI.BlancosEnLaZona"}} <input type="number" name="blancos" value="{{#if objetivos.length}}{{objetivos.length}}{{else}}2{{/if}}" min="1" max="10"></label>
+        <label class="hds-check"><input type="checkbox" name="zonaDoble"> {{localize "hermanos-de-sangre.UI.DobleMunicion10PorBlanco1d"}}</label></div>
+      {{#if reglas.rafagaSA}}<div data-solo-modo="sa"><label>{{localize "hermanos-de-sangre.UI.RafagasaDisparos" rafagaSA=nombres.rafagaSA}} <input type="number" name="disparos" value="1" min="1" max="{{maxDisparos}}"></label></div>{{/if}}
+      {{#if reglas.dosArmas}}<label>{{nombres.dosArmas}} <select name="segundaArma"><option value="">{{localize "hermanos-de-sangre.UI.UnaSolaArma"}}</option>{{#each armasCortas}}<option value="{{id}}">+ {{name}} ({{system.dano}}D)</option>{{/each}}</select></label>{{/if}}
       {{#if reglas.recargaTeatral}}<label class="hds-check"><input type="checkbox" name="cargaTeatral" {{#if arma.system.cargaTeatral}}checked{{/if}}> {{nombres.recargaTeatral}} (+1D)</label>{{/if}}
     </fieldset>
     {{/if}}
 
     {{#if (hdsEq ataque "cac")}}
     <fieldset>
-      <legend>Cuerpo a cuerpo</legend>
-      <label class="hds-opcion"><input type="radio" name="modoDif" value="enfrentada" checked> Luchar vs. Luchar del rival: <input type="number" name="rival" value="{{#if rival}}{{rival.valor}}{{else}}2{{/if}}" min="0" max="6"></label>
-      <label class="hds-opcion"><input type="radio" name="modoDif" value="sorpresa"> El blanco no es consciente del ataque (Dificultad 10)</label>
-      <label>Impacto localizado <select name="localizacion">{{#each localizaciones}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>
-      {{#if reglas.multiCaC}}<label>{{nombres.multiCaC}}: ataques <input type="number" name="ataques" value="1" min="1" max="{{maxAtaques}}"></label>{{/if}}
+      <legend>{{localize "hermanos-de-sangre.UI.CuerpoACuerpo"}}</legend>
+      <label class="hds-opcion"><input type="radio" name="modoDif" value="enfrentada" checked> {{localize "hermanos-de-sangre.UI.LucharVsLucharDelRival"}} <input type="number" name="rival" value="{{#if rival}}{{rival.valor}}{{else}}2{{/if}}" min="0" max="6"></label>
+      <label class="hds-opcion"><input type="radio" name="modoDif" value="sorpresa"> {{localize "hermanos-de-sangre.UI.ElBlancoNoEsConscienteDel"}}</label>
+      <label>{{localize "hermanos-de-sangre.UI.ImpactoLocalizado"}} <select name="localizacion">{{#each localizaciones}}<option value="{{k}}">{{label}}</option>{{/each}}</select></label>
+      {{#if reglas.multiCaC}}<label>{{localize "hermanos-de-sangre.UI.MulticacAtaques" multiCaC=nombres.multiCaC}} <input type="number" name="ataques" value="1" min="1" max="{{maxAtaques}}"></label>{{/if}}
     </fieldset>
     {{/if}}
 
     {{#unless ataque}}
     <fieldset>
-      <legend>Dificultad</legend>
-      <label class="hds-opcion"><input type="radio" name="modoDif" value="fija" {{#if (hdsEq modoDif "fija")}}checked{{/if}}> Fija
+      <legend>{{localize "hermanos-de-sangre.UI.Dificultad"}}</legend>
+      <label class="hds-opcion"><input type="radio" name="modoDif" value="fija" {{#if (hdsEq modoDif "fija")}}checked{{/if}}> {{localize "hermanos-de-sangre.UI.Fija"}}
         <select name="dif">{{#each dificultades}}<option value="{{v}}" {{#if sel}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
-      <label class="hds-opcion"><input type="radio" name="modoDif" value="enfrentada" {{#if (hdsEq modoDif "enfrentada")}}checked{{/if}}> Enfrentada: 12 + Capacidad del rival
+      <label class="hds-opcion"><input type="radio" name="modoDif" value="enfrentada" {{#if (hdsEq modoDif "enfrentada")}}checked{{/if}}> {{localize "hermanos-de-sangre.UI.Enfrentada12CapacidadDelRival"}}
         <input type="number" name="rival" value="{{#if rival}}{{rival.valor}}{{else}}2{{/if}}" min="0" max="6">{{#if rival}} <small>{{rival.nombre}}</small>{{/if}}</label>
     </fieldset>
     {{/unless}}
 
     {{#if ataque}}
     <fieldset class="hds-opciones-ataque">
-      <legend>Opciones</legend>
-      {{#if sigiloso}}<label class="hds-check"><input type="checkbox" name="sigilo"> Ataque sigiloso a un enemigo sorprendido (Matar en silencio)</label>{{/if}}
-      <label class="hds-check"><input type="checkbox" name="apoyo"> Un aliado coordina el ataque (+1 punto de Efecto si aciertas)</label>
-      {{#if (hdsEq ataque "distancia")}}<label class="hds-check"><input type="checkbox" name="vehiculoMov"> Disparo desde un vehículo en movimiento (+2)</label>{{/if}}
+      <legend>{{localize "hermanos-de-sangre.UI.Opciones"}}</legend>
+      {{#if sigiloso}}<label class="hds-check"><input type="checkbox" name="sigilo"> {{localize "hermanos-de-sangre.UI.AtaqueSigilosoAUnEnemigoSorprendido"}}</label>{{/if}}
+      <label class="hds-check"><input type="checkbox" name="apoyo"> {{localize "hermanos-de-sangre.UI.UnAliadoCoordinaElAtaque1"}}</label>
+      {{#if (hdsEq ataque "distancia")}}<label class="hds-check"><input type="checkbox" name="vehiculoMov"> {{localize "hermanos-de-sangre.UI.DisparoDesdeUnVehiculoEnMovimiento"}}</label>{{/if}}
     </fieldset>
     {{/if}}
 
     {{#if mods.length}}
     <fieldset class="hds-auto">
-      <legend>Modificadores de la ficha</legend>
+      <legend>{{localize "hermanos-de-sangre.UI.ModificadoresDeLaFicha"}}</legend>
       {{#each mods}}
-      <label class="hds-check"><input type="checkbox" name="auto-{{id}}" {{#if activo}}checked{{/if}}> {{label}} <b>{{#if (hdsEq tipo "dif")}}Dif. {{hdsFmt valor}}{{else}}Tirada {{hdsFmt valor}}{{/if}}</b>{{#if nota}} <small>{{nota}}</small>{{/if}}</label>
+      <label class="hds-check"><input type="checkbox" name="auto-{{id}}" {{#if activo}}checked{{/if}}> {{label}} <b>{{#if (hdsEq tipo "dif")}}{{localize "hermanos-de-sangre.UI.DifHdsfmt" hdsFmt=(hdsFmt valor)}}{{else}}{{localize "hermanos-de-sangre.UI.TiradaHdsfmt" hdsFmt=(hdsFmt valor)}}{{/if}}</b>{{#if nota}} <small>{{nota}}</small>{{/if}}</label>
       {{/each}}
     </fieldset>
     {{/if}}
 
     <div class="hds-rejilla3">
-      <label>Ayudantes (−1 c/u) <input type="number" name="ayudantes" value="0" min="0" max="5"></label>
-      <label>Dificultad ± <input type="number" name="difLibre" value="0"></label>
-      <label>Tirada ± <input type="number" name="bonoLibre" value="0"></label>
+      <label>{{localize "hermanos-de-sangre.UI.Ayudantes1CU"}} <input type="number" name="ayudantes" value="0" min="0" max="5"></label>
+      <label>{{localize "hermanos-de-sangre.UI.Dificultad2"}} <input type="number" name="difLibre" value="0"></label>
+      <label>{{localize "hermanos-de-sangre.UI.Tirada"}} <input type="number" name="bonoLibre" value="0"></label>
     </div>
-    <label class="hds-campo"><span>Visibilidad de la tirada</span><select name="rollMode">{{#each modosRoll}}<option value="{{k}}" {{#if sel}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+    <label class="hds-campo"><span>{{localize "hermanos-de-sangre.UI.VisibilidadDeLaTirada"}}</span><select name="rollMode">{{#each modosRoll}}<option value="{{k}}" {{#if sel}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
   </div>
 
   <aside class="hds-resumen" aria-live="polite">
     <div class="hds-resumen-cifras">
-      <div><span>Dificultad</span><b class="r-dif">12</b></div>
+      <div><span>{{localize "hermanos-de-sangre.UI.Dificultad"}}</span><b class="r-dif">12</b></div>
       <div><span>3d6</span><b class="r-mod">+0</b></div>
-      <div><span>Éxito</span><b class="r-prob">—</b></div>
+      <div><span>{{localize "hermanos-de-sangre.UI.Exito"}}</span><b class="r-prob">—</b></div>
     </div>
     <ul class="r-desglose"></ul>
     <div class="r-avisos"></div>

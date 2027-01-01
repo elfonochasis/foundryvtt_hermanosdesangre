@@ -1,15 +1,15 @@
 {{!-- Monitores de estado y de estrés --}}
 <div class="pj-vida">
   <h2 class="pj-titulo"><span>{{textos.monitor}}</span><b class="hds-estado-txt e-{{system.salud.estado.id}}">{{system.salud.estado.label}}</b>
-    <span class="pj-efectos">{{> hds-estados}}{{#if system.impulso}}<em data-tooltip="Resta a la Dificultad de tu próxima tirada">Impulso −{{system.impulso}}</em>{{/if}}{{#if system.apuntar}}<em>Apuntando {{system.apuntar}}</em>{{/if}}{{#if system.furia}}<em>Furia +2</em>{{/if}}</span>
-    {{#if recuperacion.salud}}<a data-action="descanso" data-tooltip="Curación total: {{recuperacion.salud.normal}} de reposo">Recuperar</a>{{/if}}</h2>
-  <div class="pj-segmentos" role="group" aria-label="Monitor de estado">
-    {{#each monitor}}<button type="button" class="pj-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="salud" data-tooltip="{{label}}{{#if dif}}: +{{dif}} a la Dificultad{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "sano")}}{{corto}}{{#if dif}} +{{dif}}{{/if}}{{/unless}}</button>{{/each}}
+    <span class="pj-efectos">{{> hds-estados}}{{#if system.impulso}}<em data-tooltip="{{localize "hermanos-de-sangre.UI.RestaALaDificultadDeTu"}}">{{localize "hermanos-de-sangre.UI.ImpulsoImpulso" impulso=system.impulso}}</em>{{/if}}{{#if system.apuntar}}<em>{{localize "hermanos-de-sangre.UI.ApuntandoApuntar" apuntar=system.apuntar}}</em>{{/if}}{{#if system.furia}}<em>{{localize "hermanos-de-sangre.UI.Furia2"}}</em>{{/if}}</span>
+    {{#if recuperacion.salud}}<a data-action="descanso" data-tooltip="{{localize "hermanos-de-sangre.UI.CuracionTotalNormalDeReposo" normal=recuperacion.salud.normal}}">{{localize "hermanos-de-sangre.UI.Recuperar"}}</a>{{/if}}</h2>
+  <div class="pj-segmentos" role="group" aria-label="{{localize "hermanos-de-sangre.UI.MonitorDeEstado"}}">
+    {{#each monitor}}<button type="button" class="pj-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="salud" data-tooltip="{{label}}{{#if dif}}{{localize "hermanos-de-sangre.UI.DifALaDificultad2" dif=dif}}{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "sano")}}{{corto}}{{#if dif}} +{{dif}}{{/if}}{{/unless}}</button>{{/each}}
   </div>
   {{#if estres}}
-  <h2 class="pj-titulo"><span>Monitor de estrés</span><b class="hds-estado-txt e-{{system.estres.estado.id}}">{{system.estres.estado.label}}</b></h2>
-  <div class="pj-segmentos pj-estres" role="group" aria-label="Monitor de estrés">
-    {{#each monitorEstres}}<button type="button" class="pj-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="estres" data-tooltip="{{label}}{{#if pen}}: −{{pen}} a la tirada{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "tranquilo")}}{{#if primeraEstado}}{{corto}}{{#if pen}} −{{pen}}{{/if}}{{/if}}{{/unless}}</button>{{/each}}
+  <h2 class="pj-titulo"><span>{{localize "hermanos-de-sangre.UI.MonitorDeEstres"}}</span><b class="hds-estado-txt e-{{system.estres.estado.id}}">{{system.estres.estado.label}}</b></h2>
+  <div class="pj-segmentos pj-estres" role="group" aria-label="{{localize "hermanos-de-sangre.UI.MonitorDeEstres"}}">
+    {{#each monitorEstres}}<button type="button" class="pj-seg c-{{id}} {{#if marcada}}marcada{{/if}}" data-action="casilla" data-n="{{n}}" data-ruta="estres" data-tooltip="{{label}}{{#if pen}}{{localize "hermanos-de-sangre.UI.PenALaTirada2" pen=pen}}{{/if}}" aria-label="{{label}}" aria-pressed="{{#if marcada}}true{{else}}false{{/if}}" {{#unless @root.editable}}disabled{{/unless}}>{{#unless (hdsEq id "tranquilo")}}{{#if primeraEstado}}{{corto}}{{#if pen}} −{{pen}}{{/if}}{{/if}}{{/unless}}</button>{{/each}}
   </div>
   {{/if}}
 </div>

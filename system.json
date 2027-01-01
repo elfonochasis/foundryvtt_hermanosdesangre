@@ -43,6 +43,11 @@
       "lang": "es",
       "name": "Español",
       "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/es.json"
     }
   ],
   "documentTypes": {

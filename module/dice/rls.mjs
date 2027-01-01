@@ -6,6 +6,7 @@ import {
 import { reglaActiva, nombreRegla, ambientacionDe, amb } from "../ambientaciones.mjs";
 import { lanzar, resolver, probabilidad, caraDado, fmt, hablante } from "./motor.mjs";
 import { renderizar, datosForm, DialogV2, raizDialogo, aviso, html } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 export const TEMA_A_AMB = { expediente: "base", kowloon: "hardboiled", irezumi: "yakuza" };
 
@@ -114,78 +115,78 @@ export function calcular(ctx, f = {}) {
   if (ctx.ataque === "distancia" || (ctx.ataque === "explosivo" && f.alcance)) {
     const al = ALCANCES[f.alcance ?? a.ae ?? "corto"] ?? ALCANCES.corto;
     dif = al.dif;
-    desglose.push({ label: `Alcance ${al.label}`, valor: dif, base: true });
+    desglose.push({ label: tr("hermanos-de-sangre.UI.AlcanceLabel", { label: al.label }), valor: dif, base: true });
     let reduccion = 0;
-    if (a.accesorios.holografica) { reduccion += 1; desglose.push({ label: "Mira holográfica", valor: -1 }); }
-    if (a.accesorios.laser) { reduccion += 1; desglose.push({ label: "Puntero láser", valor: -1 }); }
+    if (a.accesorios.holografica) { reduccion += 1; desglose.push({ label: tr("hermanos-de-sangre.UI.MiraHolografica"), valor: -1 }); }
+    if (a.accesorios.laser) { reduccion += 1; desglose.push({ label: tr("hermanos-de-sangre.UI.PunteroLaser"), valor: -1 }); }
     const apuntar = Math.min(num(f.apuntar), ctx.maxApuntar);
-    if (apuntar > 0 && a.accesorios.mira) { reduccion += a.accesorios.mira; desglose.push({ label: `Mira telescópica ×${a.accesorios.mira}`, valor: -a.accesorios.mira }); }
+    if (apuntar > 0 && a.accesorios.mira) { reduccion += a.accesorios.mira; desglose.push({ label: tr("hermanos-de-sangre.UI.MiraTelescopicaMira", { mira: a.accesorios.mira }), valor: -a.accesorios.mira }); }
     dif -= reduccion;
     const cob = num(f.cobertura);
     if (cob) {
       desglose.push({ label: COBERTURAS[cob], valor: cob });
       dif += cob;
-      if (ctx.objetivoCobertura) { desglose.push({ label: "Aprovechar la cobertura (blanco)", valor: 2 }); dif += 2; }
+      if (ctx.objetivoCobertura) { desglose.push({ label: tr("hermanos-de-sangre.UI.AprovecharLaCoberturaBlanco"), valor: 2 }); dif += 2; }
     }
-    if (f.movObjetivo) { dif += 1; desglose.push({ label: "Objetivo en movimiento", valor: 1 }); }
+    if (f.movObjetivo) { dif += 1; desglose.push({ label: tr("hermanos-de-sangre.UI.ObjetivoEnMovimiento"), valor: 1 }); }
     const mt = num(f.movTirador);
     if (mt) { dif += mt; desglose.push({ label: MOV_TIRADOR[mt], valor: mt }); }
     let vis = num(f.visibilidad);
-    if (vis && a.accesorios.nocturna) { desglose.push({ label: "Visión nocturna", valor: 0 }); vis = 0; }
+    if (vis && a.accesorios.nocturna) { desglose.push({ label: tr("hermanos-de-sangre.UI.VisionNocturna"), valor: 0 }); vis = 0; }
     if (vis && a.accesorios.linterna && (f.alcance === "corto" || f.alcance === "bocajarro")) vis = 0;
     if (vis) { dif += vis; desglose.push({ label: VISIBILIDAD[vis], valor: vis }); }
     const tam = num(f.tamano);
     if (tam) { dif += tam; desglose.push({ label: TAMANOS[tam], valor: tam }); }
     const autoModo = f.modo === "r3" || f.modo === "rociada" || f.modo === "zona";
     if (f.localizacion && !autoModo) {
-      dif += 2; desglose.push({ label: `Disparo localizado: ${LOCALIZACIONES[f.localizacion].label}`, valor: 2 });
+      dif += 2; desglose.push({ label: tr("hermanos-de-sangre.UI.DisparoLocalizadoLabel", { label: LOCALIZACIONES[f.localizacion].label }), valor: 2 });
       res.efectosLocal = LOCALIZACIONES[f.localizacion].efectos;
     }
     if (apuntar > 0 && !autoModo) {
       let red = apuntar + (a.accesorios.agarre ? 1 : 0);
       red = Math.min(red, Math.max(0, dif - 10));
-      if (red) { dif -= red; desglose.push({ label: `Apuntar ${apuntar} asalto(s)${a.accesorios.agarre ? " + agarre" : ""}`, valor: -red }); }
+      if (red) { dif -= red; desglose.push({ label: tr("hermanos-de-sangre.UI.ApuntarApuntarAsaltoSP", { apuntar, p: a.accesorios.agarre ? " + agarre" : "" }), valor: -red }); }
       res.apuntar = apuntar;
     }
     // Modos de disparo
-    if (f.modo === "r3") { res.danoExtra.push({ label: "Ráfaga de tres", d: 1 }); res.municion = 3; }
+    if (f.modo === "r3") { res.danoExtra.push({ label: tr("hermanos-de-sangre.UI.RafagaDeTres"), d: 1 }); res.municion = 3; }
     else if (f.modo === "rociada") {
-      dif -= 1; desglose.push({ label: "Rociada", valor: -1 });
+      dif -= 1; desglose.push({ label: tr("hermanos-de-sangre.UI.Rociada"), valor: -1 });
       const extra = Math.min(4, Math.floor(num(f.balasExtra) / 5));
-      res.danoExtra.push({ label: `Rociada (${5 + extra * 5} balas)`, d: 1 + extra });
+      res.danoExtra.push({ label: tr("hermanos-de-sangre.UI.RociadaPBalas", { p: 5 + extra * 5 }), d: 1 + extra });
       res.municion = 5 + extra * 5;
     } else if (f.modo === "zona") {
       const n = Math.max(1, Math.min(num(f.blancos, 1), 10));
       res.filas = n;
       res.zona = true;
       res.municion = n * (f.zonaDoble ? 10 : 5);
-      if (f.zonaDoble) res.danoExtra.push({ label: "Zona mortal doble", d: 1 });
+      if (f.zonaDoble) res.danoExtra.push({ label: tr("hermanos-de-sangre.UI.ZonaMortalDoble"), d: 1 });
     } else {
       const disparos = ctx.reglas.rafagaSA ? Math.max(1, Math.min(num(f.disparos, 1), Math.max(1, capValor))) : 1;
       res.filas = disparos;
       res.municion = disparos;
     }
-    if (f.vehiculoMov) { dif += 2; desglose.push({ label: "Desde vehículo en movimiento", valor: 2 }); }
+    if (f.vehiculoMov) { dif += 2; desglose.push({ label: tr("hermanos-de-sangre.UI.DesdeVehiculoEnMovimiento"), valor: 2 }); }
   } else if (ctx.ataque === "cac") {
-    if (modo === "sorpresa") { dif = 10; desglose.push({ label: "Blanco desprevenido", valor: 10, base: true }); }
+    if (modo === "sorpresa") { dif = 10; desglose.push({ label: tr("hermanos-de-sangre.UI.BlancoDesprevenido"), valor: 10, base: true }); }
     else {
       const rv = num(f.rival, ctx.rival?.valor ?? 0);
-      dif = 12 + rv; desglose.push({ label: `12 + Luchar del rival (${rv})`, valor: dif, base: true });
+      dif = 12 + rv; desglose.push({ label: tr("hermanos-de-sangre.UI.N12LucharDelRivalRv", { rv }), valor: dif, base: true });
     }
-    if (f.localizacion) { dif += 2; desglose.push({ label: `Impacto localizado: ${LOCALIZACIONES[f.localizacion].label}`, valor: 2 }); res.efectosLocal = LOCALIZACIONES[f.localizacion].efectos; }
+    if (f.localizacion) { dif += 2; desglose.push({ label: tr("hermanos-de-sangre.UI.ImpactoLocalizadoLabel", { label: LOCALIZACIONES[f.localizacion].label }), valor: 2 }); res.efectosLocal = LOCALIZACIONES[f.localizacion].efectos; }
     if (ctx.reglas.multiCaC) res.filas = Math.max(1, Math.min(num(f.ataques, 1), Math.ceil(capValor / 2) || 1));
   } else {
     if (modo === "enfrentada") {
       const rv = num(f.rival, ctx.rival?.valor ?? 0);
-      dif = 12 + rv; desglose.push({ label: `Enfrentada: 12 + ${rv}`, valor: dif, base: true });
+      dif = 12 + rv; desglose.push({ label: tr("hermanos-de-sangre.UI.Enfrentada12Rv", { rv }), valor: dif, base: true });
     } else { dif = num(f.dif, ctx.difInicial); desglose.push({ label: etiquetaDificultad(dif), valor: dif, base: true }); }
   }
 
   // Ataque sigiloso y Habilidades
-  if (ctx.ataque && f.sigilo && ctx.claves.has("matarEnSilencio")) res.efectosGratis.push({ id: "puntoVital", label: "Matar en silencio" });
-  if (ctx.ataque === "distancia" && a?.esFuego && ctx.claves.has("tiradorLetal")) res.efectosGratis.push({ id: "puntoVital", label: "Tirador letal" });
-  if (a?.esCorta && ctx.claves.has("pistolero")) res.danoExtra.push({ label: "Pistolero", d: 1 });
-  if (a?.listaEtiquetas?.includes("espada-japonesa") && ctx.claves.has("caminoEspada")) res.danoExtra.push({ label: "El camino de la espada", d: 1 });
+  if (ctx.ataque && f.sigilo && ctx.claves.has("matarEnSilencio")) res.efectosGratis.push({ id: "puntoVital", label: tr("hermanos-de-sangre.UI.MatarEnSilencio") });
+  if (ctx.ataque === "distancia" && a?.esFuego && ctx.claves.has("tiradorLetal")) res.efectosGratis.push({ id: "puntoVital", label: tr("hermanos-de-sangre.UI.TiradorLetal") });
+  if (a?.esCorta && ctx.claves.has("pistolero")) res.danoExtra.push({ label: tr("hermanos-de-sangre.UI.Pistolero"), d: 1 });
+  if (a?.listaEtiquetas?.includes("espada-japonesa") && ctx.claves.has("caminoEspada")) res.danoExtra.push({ label: tr("hermanos-de-sangre.UI.ElCaminoDeLaEspada"), d: 1 });
   if (ctx.reglas.dosArmas && f.segundaArma) {
     const otra = ctx.actor.items.get(f.segundaArma);
     if (otra) { res.danoExtra.push({ label: `${nombreRegla("dosArmas")}: ${otra.name}`, d: 2 }); res.segundaArma = otra; res.danoBaseAlt = otra.system.danoTotal; }
@@ -201,20 +202,20 @@ export function calcular(ctx, f = {}) {
     else { bono += m.valor; desglose.push({ label: m.label, valor: m.valor, rls: true }); }
   }
   const ayudantes = num(f.ayudantes);
-  if (ayudantes) { dif -= ayudantes; desglose.push({ label: `Cooperar (${ayudantes})`, valor: -ayudantes }); }
+  if (ayudantes) { dif -= ayudantes; desglose.push({ label: tr("hermanos-de-sangre.UI.CooperarAyudantes", { ayudantes }), valor: -ayudantes }); }
   const difLibre = num(f.difLibre);
-  if (difLibre) { dif += difLibre; desglose.push({ label: "Otros (Dificultad)", valor: difLibre }); }
+  if (difLibre) { dif += difLibre; desglose.push({ label: tr("hermanos-de-sangre.UI.OtrosDificultad"), valor: difLibre }); }
   const bonoLibre = num(f.bonoLibre);
-  if (bonoLibre) { bono += bonoLibre; desglose.push({ label: "Otros (tirada)", valor: bonoLibre, rls: true }); }
+  if (bonoLibre) { bono += bonoLibre; desglose.push({ label: tr("hermanos-de-sangre.UI.OtrosTirada"), valor: bonoLibre, rls: true }); }
 
   res.dif = dif;
   res.bono = bono;
   res.apoyo = !!f.apoyo;
   res.prob = probabilidad(capValor + bono, dif);
   if (res.filas > 1) res.probs = Array.from({ length: res.filas }, (_, i) => probabilidad(capValor + bono, dif + i));
-  if (dif < 3) res.avisos.push("Dificultad menor que 3: éxito automático según el manual.");
-  if (dif > 23) res.avisos.push("Dificultad mayor que 23: fracaso automático según el manual.");
-  if (a?.usaMunicion && !ctx.reglas.fueraDeCamara && res.municion > a.cap.valor && ctx.ataque === "distancia") res.avisos.push(`Munición insuficiente (${a.cap.valor}/${a.cap.max}).`);
+  if (dif < 3) res.avisos.push(tr("hermanos-de-sangre.UI.DificultadMenorQue3ExitoAutomatico"));
+  if (dif > 23) res.avisos.push(tr("hermanos-de-sangre.UI.DificultadMayorQue23FracasoAutomatico"));
+  if (a?.usaMunicion && !ctx.reglas.fueraDeCamara && res.municion > a.cap.valor && ctx.ataque === "distancia") res.avisos.push(tr("hermanos-de-sangre.UI.MunicionInsuficienteValorMax", { valor: a.cap.valor, max: a.cap.max }));
   return res;
 }
 
@@ -232,10 +233,10 @@ async function dialogo(ctx) {
     coberturas: COBERTURAS, visibilidades: VISIBILIDAD, movTirador: MOV_TIRADOR, tamanos: TAMANOS,
     localizaciones: Object.entries(LOCALIZACIONES).map(([k, v]) => ({ k, label: v.label })),
     modos: a ? [
-      a.modos.sa ? { k: "sa", label: "Semiautomático" } : null,
-      a.modos.r3 ? { k: "r3", label: "Ráfaga de tres (+1D, 3 balas)" } : null,
-      a.modos.fa ? { k: "rociada", label: "Fuego automático: rociada (−1, +1D)" } : null,
-      a.modos.fa ? { k: "zona", label: "Fuego automático: zona mortal" } : null
+      a.modos.sa ? { k: "sa", label: tr("hermanos-de-sangre.UI.Semiautomatico") } : null,
+      a.modos.r3 ? { k: "r3", label: tr("hermanos-de-sangre.UI.RafagaDeTres1d3Balas") } : null,
+      a.modos.fa ? { k: "rociada", label: tr("hermanos-de-sangre.UI.FuegoAutomaticoRociada11d") } : null,
+      a.modos.fa ? { k: "zona", label: tr("hermanos-de-sangre.UI.FuegoAutomaticoZonaMortal") } : null
     ].filter(Boolean) : [],
     apuntarActual: ctx.actor.system.apuntar ?? 0,
     dificultades: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18].map(v => ({ v, label: `${v} · ${etiquetaDificultad(v)}`, sel: v === ctx.difInicial })),
@@ -248,14 +249,14 @@ async function dialogo(ctx) {
   };
   const content = await renderizar("dialogs/rls.hbs", datos);
   return DialogV2().wait({
-    window: { title: `Resolver la Situación · ${ctx.titulo}`, icon: "fa-solid fa-dice" },
+    window: { title: tr("hermanos-de-sangre.UI.ResolverLaSituacionTitulo", { titulo: ctx.titulo }), icon: "fa-solid fa-dice" },
     classes: ["hds", "hds-dialogo", `tema-${ctx.tema}`],
     position: { width: 560 },
     content,
     rejectClose: false,
     buttons: [
-      { action: "tirar", label: "Resolver", icon: "fa-solid fa-dice-d6", default: true, callback: (ev, btn) => datosForm(btn.form) },
-      { action: "cancelar", label: "Cancelar", icon: "fa-solid fa-xmark" }
+      { action: "tirar", label: tr("hermanos-de-sangre.UI.Resolver"), icon: "fa-solid fa-dice-d6", default: true, callback: (ev, btn) => datosForm(btn.form) },
+      { action: "cancelar", label: tr("hermanos-de-sangre.UI.Cancelar"), icon: "fa-solid fa-xmark" }
     ],
     render: (event, arg2) => {
       const root = raizDialogo(event, arg2);
@@ -304,11 +305,11 @@ export async function rls(actor, opts = {}) {
 
   // Munición
   if (a?.system.usaMunicion && ctx.ataque === "distancia" && !ctx.reglas.fueraDeCamara) {
-    if (a.system.cap.valor <= 0) { aviso(`${a.name}: sin munición. Recarga primero.`, "warn"); return null; }
+    if (a.system.cap.valor <= 0) { aviso(tr("hermanos-de-sangre.UI.NameSinMunicionRecargaPrimero", { name: a.name }), "warn"); return null; }
     if (r.municion > a.system.cap.valor) {
       // Dispara lo que quede (en disparos sueltos se recortan las filas)
       if (!r.zona && f.modo !== "rociada" && f.modo !== "r3") r.filas = a.system.cap.valor;
-      else { aviso(`${a.name}: munición insuficiente (${a.system.cap.valor}).`, "warn"); return null; }
+      else { aviso(tr("hermanos-de-sangre.UI.NameMunicionInsuficienteValor", { name: a.name, valor: a.system.cap.valor }), "warn"); return null; }
       r.municion = Math.min(r.municion, a.system.cap.valor);
     }
   }
@@ -391,7 +392,7 @@ export async function tarjetaRlS(d) {
     margenTxt: fmt(f.margen),
     puedeDano: !!d.ataque && f.exito && !f.danoHecho,
     puedeEfectos: !d.ataque && f.exito && f.efectos > 0 && !f.efectosUsados,
-    efectosTxt: f.efectos ? `${f.efectos} punto${f.efectos > 1 ? "s" : ""} de Efecto` : ""
+    efectosTxt: f.efectos ? tr("hermanos-de-sangre.UI.EfectosPuntoPDeEfecto", { efectos: f.efectos, p: f.efectos > 1 ? "s" : "" }) : ""
   }));
   return renderizar("chat/rls.hbs", { ...d, filas, multi: filas.length > 1, desgloseTxt: d.desglose });
 }

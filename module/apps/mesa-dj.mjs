@@ -3,6 +3,7 @@ import { amb, ambientacionMundo, REGLAS, reglaActiva, nombreRegla } from "../amb
 import { pedirEstres } from "../estres.mjs";
 import { Persecucion } from "./persecucion.mjs";
 import { plantilla, datosForm, aviso, html, renderizar } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin, ApplicationV2 } = foundry.applications.api;
 
@@ -12,7 +13,7 @@ export class MesaDJ extends HandlebarsApplicationMixin(ApplicationV2) {
     id: "hds-mesa-dj",
     classes: ["hds", "hds-app", "hds-mesa"],
     tag: "form",
-    window: { title: "Mesa del DJ", icon: "fa-solid fa-clipboard-list", resizable: true },
+    window: { title: "hermanos-de-sangre.UI.MesaDelDj", icon: "fa-solid fa-clipboard-list", resizable: true },
     position: { width: 520, height: "auto" },
     form: { submitOnChange: false, closeOnSubmit: false },
     actions: {
@@ -67,18 +68,18 @@ export class MesaDJ extends HandlebarsApplicationMixin(ApplicationV2) {
       const enEscena = a.items.filter(i => i.type === "contacto" && i.system.enEscena).map(i => ({ _id: i.id, "system.enEscena": false }));
       if (enEscena.length) await a.updateEmbeddedDocuments("Item", enEscena);
     }
-    aviso("Nueva sesión: contactos (KAG) disponibles de nuevo.");
+    aviso(tr("hermanos-de-sangre.UI.NuevaSesionContactosKagDisponiblesDe"));
     this.render();
   }
   static async #mision() {
     for (const a of this._destino()) await a.update({ "system.avance.value": a.system.avance.value + 1, "system.avance.total": a.system.avance.total + 1 });
-    aviso("Misión completada: +1 punto de Avance.");
+    aviso(tr("hermanos-de-sangre.UI.MisionCompletada1PuntoDeAvance"));
     this.render();
   }
   static async #estres() {
     const f = datosForm(this.element);
     const actores = this._destino();
-    if (!actores.length) return aviso("No hay PJ a los que aplicar la situación.", "info");
+    if (!actores.length) return aviso(tr("hermanos-de-sangre.UI.NoHayPjALosQue"), "info");
     return pedirEstres(f.situacion, actores);
   }
   /** Ringo Lam / Takashi Miike: el DJ paga 1 Drama para dejar un arma sin balas. */
@@ -88,7 +89,7 @@ export class MesaDJ extends HandlebarsApplicationMixin(ApplicationV2) {
     const lleno = a.system.drama.value >= 3;
     if (lleno) await a.update({ "system.bonoProximo": (a.system.bonoProximo ?? 0) + 2 });
     else await a.update({ "system.drama.value": a.system.drama.value + 1 });
-    await ChatMessage.create({ content: `<div class="hds-card hds-nota tema-${amb(ambientacionMundo()).tema}"><p><b>${nombreRegla("fueraDeCamara")}</b>: ¡clic, clic! El arma de <b>${html(a.name)}</b> se queda sin balas. ${lleno ? "Drama al máximo: +2 a su próxima RlS." : "Gana 1 punto de Drama."}</p></div>`, speaker: { alias: "DJ" } });
+    await ChatMessage.create({ content: `<div class="hds-card hds-nota tema-${amb(ambientacionMundo()).tema}"><p><b>${nombreRegla("fueraDeCamara")}</b>${tr("hermanos-de-sangre.UI.ClicClicElArmaDe")} <b>${html(a.name)}</b> ${tr("hermanos-de-sangre.UI.SeQuedaSinBalasP", { p: lleno ? tr("hermanos-de-sangre.UI.DramaAlMaximo2ASu") : tr("hermanos-de-sangre.UI.Gana1PuntoDeDrama") })}</p></div>`, speaker: { alias: "DJ" } });
     this.render();
   }
 }

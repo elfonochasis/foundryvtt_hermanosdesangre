@@ -1,10 +1,10 @@
 {{!-- Ficha de Blood of the Yakuza: el retrato (o el grabado) ocupa todo el alto y los datos van a su izquierda. --}}
 <div class="hds-drop hds-marco hds-tatuaje">
   {{#if sinCrear}}
-  <aside class="hds-aviso-crear"><p>Personaje sin alistar.</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Reclutamiento</button></aside>
+  <aside class="hds-aviso-crear"><p>{{localize "hermanos-de-sangre.UI.PersonajeSinAlistar"}}</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> {{localize "hermanos-de-sangre.UI.Reclutamiento"}}</button></aside>
   {{/if}}
   <div class="hds-cuerpo">
-    <figure class="tat-figura {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="Cambiar retrato"><img src="{{retrato}}" alt="{{actor.name}}"></figure>
+    <figure class="tat-figura {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="{{localize "hermanos-de-sangre.UI.CambiarRetrato"}}"><img src="{{retrato}}" alt="{{actor.name}}"></figure>
     <div class="hds-paneles">
       <section class="hds-tab pj-ficha {{tab.ficha}}" data-group="primary" data-tab="ficha">
         <header class="tat-cabecera">
