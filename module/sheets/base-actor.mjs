@@ -4,6 +4,7 @@ import { enriquecer, confirmar, aviso, DialogV2, html } from "../util.mjs";
 import { rls } from "../dice/rls.mjs";
 import { t as tr } from "../i18n.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 
@@ -17,6 +18,8 @@ export function cambiarPestana(app, tab) {
 
 /** Clase base: tema por ambientación, navegación vertical, arrastrar/soltar y acciones comunes. */
 export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: ["hds", "hds-hoja"],
     form: { submitOnChange: true },

@@ -4,6 +4,7 @@ import { plantilla, enriquecer } from "../util.mjs";
 import { TEMAS, cambiarPestana } from "./base-actor.mjs";
 import { t as tr, registraDatos } from "../i18n.mjs";
 
+import { delFormulario, listaViva } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
 
@@ -57,7 +58,8 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
 
   /** Los modificadores situacionales llegan como {0:{…},1:{…}}: se convierten en array. */
   _processFormData(event, form, formData) {
-    const data = super._processFormData(event, form, formData);
+    // Antes, lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar.
+    const data = delFormulario(this, super._processFormData(event, form, formData));
     const sit = data?.system?.situacionales;
     if (sit && !Array.isArray(sit)) data.system.situacionales = Object.keys(sit).sort((a, b) => a - b).map(k => sit[k]);
     return data;
@@ -87,12 +89,12 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
     return this.item.update({ "system.capacidades": [...set] });
   }
   static #addSit() {
-    const l = foundry.utils.deepClone(this.item.system.situacionales ?? []);
+    const l = listaViva(this, "system.situacionales");
     l.push({ capacidades: "", tipo: "dif", valor: -2, condicion: "" });
     return this.item.update({ "system.situacionales": l });
   }
   static #delSit(event, el) {
-    const l = foundry.utils.deepClone(this.item.system.situacionales ?? []);
+    const l = listaViva(this, "system.situacionales");
     l.splice(Number(el.dataset.n), 1);
     return this.item.update({ "system.situacionales": l });
   }
