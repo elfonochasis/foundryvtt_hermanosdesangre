@@ -28,6 +28,8 @@ Instalación manual: descarga [`hermanos-de-sangre.zip`](https://github.com/elfo
 
 Después, en *Configuración del juego → Hermanos de Sangre*, elige la **ambientación del mundo**.
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Ambientaciones
 
 | | Juego base | Hard Boiled | Blood of the Yakuza |
@@ -143,6 +145,10 @@ Las pruebas (`npm run prueba`) se ejecutan dos veces, simulando la API de v13 y 
 | A la deriva | Patologías, Crisis y patologías, Referencia |
 
 Las descripciones son resúmenes propios para consultar en mesa: **no sustituyen a los manuales**.
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_hermanosdesangre/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte y otros sistemas
 

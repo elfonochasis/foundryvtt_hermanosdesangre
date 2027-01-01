@@ -2,19 +2,19 @@
   <header class="hds-card-cabecera">
     <img class="hds-card-img" src="{{img}}" alt="">
     <div>
-      <p class="hds-card-cap">{{#if fuente}}{{fuente}}{{else}}Daño{{/if}}</p>
+      <p class="hds-card-cap">{{#if fuente}}{{fuente}}{{else}}{{localize "hermanos-de-sangre.UI.Dano"}}{{/if}}</p>
       <h3>{{nombre}}</h3>
     </div>
   </header>
-  <p class="hds-calculo">{{puntos}}{{#if blindaje}} − {{blindaje}} <small>Blindaje</small>{{/if}}{{#if ignorarBlindaje}} <small>(sin Blindaje)</small>{{/if}} = <b>{{neto}}</b> casilla{{#unless (hdsEq neto 1)}}s{{/unless}}</p>
-  <p class="hds-estado-final">{{#if veh}}Estado: {{estado}}{{else}}{{estado}}{{/if}}{{#if figurante}} · Figurante fuera de combate{{/if}}</p>
-  {{#if estados.length}}<p class="hds-card-pie">Estados: {{#each estados}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
-  {{#if furia}}<p class="hds-card-pie">Furia: +2 a su próximo ataque.</p>{{/if}}
+  <p class="hds-calculo">{{puntos}}{{#if blindaje}} − {{blindaje}} <small>{{localize "hermanos-de-sangre.UI.Blindaje"}}</small>{{/if}}{{#if ignorarBlindaje}} <small>{{localize "hermanos-de-sangre.UI.SinBlindaje"}}</small>{{/if}} = <b>{{neto}}</b> {{localize "hermanos-de-sangre.UI.Casilla"}}{{#unless (hdsEq neto 1)}}s{{/unless}}</p>
+  <p class="hds-estado-final">{{#if veh}}{{localize "hermanos-de-sangre.UI.EstadoEstado" estado=estado}}{{else}}{{estado}}{{/if}}{{#if figurante}} {{localize "hermanos-de-sangre.UI.FiguranteFueraDeCombate"}}{{/if}}</p>
+  {{#if estados.length}}<p class="hds-card-pie">{{localize "hermanos-de-sangre.UI.Estados"}} {{#each estados}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+  {{#if furia}}<p class="hds-card-pie">{{localize "hermanos-de-sangre.UI.Furia2ASuProximoAtaque"}}</p>{{/if}}
   {{#if nota}}<p class="hds-card-pie hds-drama-nota">{{nota}}</p>{{/if}}
   {{#unless deshecho}}
   <footer class="hds-aplicar">
-    {{#if pj}}{{#unless drama}}{{#if neto}}<button type="button" class="hds-solo-dueno" data-accion="no-grave"><i class="fa-solid fa-masks-theater"></i> {{#if tsui}}{{nombreRegla}}{{else}}No es tan grave…{{/if}}</button>{{/if}}{{/unless}}{{/if}}
-    <button type="button" class="hds-solo-dueno" data-accion="deshacer"><i class="fa-solid fa-rotate-left"></i> Deshacer</button>
+    {{#if pj}}{{#unless drama}}{{#if neto}}<button type="button" class="hds-solo-dueno" data-accion="no-grave"><i class="fa-solid fa-masks-theater"></i> {{#if tsui}}{{nombreRegla}}{{else}}{{localize "hermanos-de-sangre.UI.NoEsTanGrave"}}{{/if}}</button>{{/if}}{{/unless}}{{/if}}
+    <button type="button" class="hds-solo-dueno" data-accion="deshacer"><i class="fa-solid fa-rotate-left"></i> {{localize "hermanos-de-sangre.UI.Deshacer"}}</button>
   </footer>
-  {{else}}<p class="hds-card-pie">Deshecho.</p>{{/unless}}
+  {{else}}<p class="hds-card-pie">{{localize "hermanos-de-sangre.UI.Deshecho"}}</p>{{/unless}}
 </div>

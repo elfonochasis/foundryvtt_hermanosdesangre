@@ -2,8 +2,8 @@
 <ol class="pj-armas">
   {{#each armasEnMano}}
   <li data-item-id="{{id}}" data-drag-item="{{id}}">
-    <a class="pj-arma" data-action="usar" data-tooltip="{{#if explosivo}}Detonar{{else}}Atacar (Mayús: sin diálogo){{/if}}"><span>{{name}}</span><img src="{{img}}" alt=""></a>
-    <footer><span>{{ae}}{{#unless (hdsEq modos "—")}} · {{modos}}{{/unless}}{{#if municion}}<a class="{{#if municion.vacia}}vacia{{/if}}" data-action="recargar" data-tooltip="Recargar">{{municion.valor}}/{{municion.max}} balas</a>{{else}}{{#if cantidad}}<br>Quedan {{cantidad}}{{/if}}{{/if}}</span><b>{{dano}}</b></footer>
+    <a class="pj-arma" data-action="usar" data-tooltip="{{#if explosivo}}{{localize "hermanos-de-sangre.UI.Detonar"}}{{else}}{{localize "hermanos-de-sangre.UI.AtacarMayusSinDialogo"}}{{/if}}"><span>{{name}}</span><img src="{{img}}" alt=""></a>
+    <footer><span>{{ae}}{{#unless (hdsEq modos "—")}} · {{modos}}{{/unless}}{{#if municion}}<a class="{{#if municion.vacia}}vacia{{/if}}" data-action="recargar" data-tooltip="{{localize "hermanos-de-sangre.UI.Recargar"}}">{{localize "hermanos-de-sangre.UI.ValorMaxBalas" valor=municion.valor max=municion.max}}</a>{{else}}{{#if cantidad}}<br>{{localize "hermanos-de-sangre.UI.QuedanCantidad" cantidad=cantidad}}{{/if}}{{/if}}</span><b>{{dano}}</b></footer>
   </li>
-  {{else}}<li class="hds-vacio">Sin armas en la mano. Arrástralas desde los compendios de Logística.</li>{{/each}}
+  {{else}}<li class="hds-vacio">{{localize "hermanos-de-sangre.UI.SinArmasEnLaManoArrastralas"}}</li>{{/each}}
 </ol>

@@ -2,28 +2,28 @@
   <header class="hds-card-cabecera">
     {{#if img}}<img class="hds-card-img" src="{{img}}" alt="">{{/if}}
     <div>
-      <p class="hds-card-cap">Daño · {{n}}D{{#if mitad}} ÷2{{/if}}</p>
+      <p class="hds-card-cap">{{localize "hermanos-de-sangre.UI.DanoND" n=n}}{{#if mitad}} ÷2{{/if}}</p>
       <h3>{{nombre}}</h3>
     </div>
   </header>
   <div class="hds-dano-cuerpo">
     <div class="hds-dados">{{{dadosHtml}}}</div>
-    <div class="hds-dano-valor"><b>{{valor}}</b><span>punto{{#unless (hdsEq valor 1)}}s{{/unless}}</span></div>
+    <div class="hds-dano-valor"><b>{{valor}}</b><span>{{localize "hermanos-de-sangre.UI.Punto"}}{{#unless (hdsEq valor 1)}}s{{/unless}}</span></div>
   </div>
-  <p class="hds-card-pie">{{#if agrupado}}Repetidos: {{grupo}} ×{{repes}} → {{bruto}}{{else}}Dado más alto: {{bruto}}{{/if}}{{#if mitad}} · Desarmado: mitad, redondeando abajo{{/if}}</p>
-  {{#if area}}<p class="hds-card-pie hds-area"><i class="fa-solid fa-explosion"></i> Área: {{area}}</p>{{/if}}
-  {{#if ignorarBlindaje}}<p class="hds-card-pie"><i class="fa-solid fa-crosshairs"></i> Punto débil: ignora el Blindaje</p>{{/if}}
-  {{#if efectosTxt.length}}<p class="hds-card-pie">Efectos: {{#each efectosTxt}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
+  <p class="hds-card-pie">{{#if agrupado}}{{localize "hermanos-de-sangre.UI.RepetidosGrupoRepesBruto" grupo=grupo repes=repes bruto=bruto}}{{else}}{{localize "hermanos-de-sangre.UI.DadoMasAltoBruto" bruto=bruto}}{{/if}}{{#if mitad}} {{localize "hermanos-de-sangre.UI.DesarmadoMitadRedondeandoAbajo"}}{{/if}}</p>
+  {{#if area}}<p class="hds-card-pie hds-area"><i class="fa-solid fa-explosion"></i> {{localize "hermanos-de-sangre.UI.AreaArea" area=area}}</p>{{/if}}
+  {{#if ignorarBlindaje}}<p class="hds-card-pie"><i class="fa-solid fa-crosshairs"></i> {{localize "hermanos-de-sangre.UI.PuntoDebilIgnoraElBlindaje"}}</p>{{/if}}
+  {{#if efectosTxt.length}}<p class="hds-card-pie">{{localize "hermanos-de-sangre.UI.Efectos"}} {{#each efectosTxt}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
   {{#if narrativos.length}}<p class="hds-card-pie">{{#each narrativos}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>{{/if}}
-  {{#if drama}}<p class="hds-card-pie hds-drama-nota">Drama: {{drama}} dado(s) repetidos</p>{{/if}}
-  <details class="hds-desglose"><summary>Dados</summary><ul>{{#each desglose}}<li><span>{{label}}</span><b>{{d}}D</b></li>{{/each}}</ul></details>
-  {{#if interceptado}}<p class="hds-card-alerta">{{interceptado}} se interpone en la línea de fuego.</p>{{/if}}
+  {{#if drama}}<p class="hds-card-pie hds-drama-nota">{{localize "hermanos-de-sangre.UI.DramaDramaDadoSRepetidos" drama=drama}}</p>{{/if}}
+  <details class="hds-desglose"><summary>{{localize "hermanos-de-sangre.UI.Dados"}}</summary><ul>{{#each desglose}}<li><span>{{label}}</span><b>{{d}}D</b></li>{{/each}}</ul></details>
+  {{#if interceptado}}<p class="hds-card-alerta">{{localize "hermanos-de-sangre.UI.InterceptadoSeInterponeEnLaLinea" interceptado=interceptado}}</p>{{/if}}
   <footer class="hds-aplicar">
     {{#each objetivos}}
     <button type="button" data-accion="aplicar" data-uuid="{{uuid}}" {{#if hecho}}disabled{{/if}}><i class="fa-solid {{#if hecho}}fa-check{{else}}fa-droplet{{/if}}"></i> {{nombre}}</button>
     {{/each}}
-    <button type="button" data-accion="aplicar-sel" data-tooltip="Aplicar a los tokens seleccionados"><i class="fa-solid fa-object-group"></i> Seleccionados</button>
-    {{#if interponer}}<button type="button" data-accion="interponer" class="hds-btn-interponer" data-tooltip="En la línea de fuego: 1 Drama, recibes el ataque con −1"><i class="fa-solid fa-user-shield"></i> Interponerse</button>{{/if}}
-    <button type="button" class="hds-solo-dueno hds-solo-pj hds-btn-drama" data-accion="drama" data-fila="0"><i class="fa-solid fa-masks-theater"></i> Drama <span class="n">0</span></button>
+    <button type="button" data-accion="aplicar-sel" data-tooltip="{{localize "hermanos-de-sangre.UI.AplicarALosTokensSeleccionados"}}"><i class="fa-solid fa-object-group"></i> {{localize "hermanos-de-sangre.UI.Seleccionados"}}</button>
+    {{#if interponer}}<button type="button" data-accion="interponer" class="hds-btn-interponer" data-tooltip="{{localize "hermanos-de-sangre.UI.EnLaLineaDeFuego1"}}"><i class="fa-solid fa-user-shield"></i> {{localize "hermanos-de-sangre.UI.Interponerse"}}</button>{{/if}}
+    <button type="button" class="hds-solo-dueno hds-solo-pj hds-btn-drama" data-accion="drama" data-fila="0"><i class="fa-solid fa-masks-theater"></i> {{localize "hermanos-de-sangre.UI.Drama"}} <span class="n">0</span></button>
   </footer>
 </div>

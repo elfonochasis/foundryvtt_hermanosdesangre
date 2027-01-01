@@ -3,6 +3,7 @@ import { HojaActorHdS } from "./base-actor.mjs";
 import { plantilla, aviso } from "../util.mjs";
 import { obtenerActorSync } from "../dice/motor.mjs";
 import { maniobra, accidente, atropellar, saltar, taller, pilotoDe } from "../apps/vehiculos.mjs";
+import { t } from "../i18n.mjs";
 
 export class HojaVehiculo extends HojaActorHdS {
   static DEFAULT_OPTIONS = {
@@ -18,10 +19,10 @@ export class HojaVehiculo extends HojaActorHdS {
 
   get pestanas() {
     return [
-      { id: "ficha", label: "Ficha", icono: "vehiculo" },
-      { id: "maniobras", label: "Maniobras", icono: "maniobras" },
-      { id: "armamento", label: "Armamento", icono: "combate" },
-      { id: "notas", label: "Notas", icono: "historia" }
+      { id: "ficha", label: t("hermanos-de-sangre.UI.Ficha"), icono: "vehiculo" },
+      { id: "maniobras", label: t("hermanos-de-sangre.UI.Maniobras"), icono: "maniobras" },
+      { id: "armamento", label: t("hermanos-de-sangre.UI.Armamento"), icono: "combate" },
+      { id: "notas", label: t("hermanos-de-sangre.UI.Notas"), icono: "historia" }
     ];
   }
 
@@ -32,7 +33,7 @@ export class HojaVehiculo extends HojaActorHdS {
       const extra = i - s.casillasSin;
       return { n: i, marcada: i < s.marcadas, ruta: "estructura", estado: extra >= 0 ? ESTADOS_VEHICULO[extra] : null };
     });
-    const tripulante = uuid => { const a = obtenerActorSync(uuid); return a ? { uuid, name: a.name, img: a.img } : { uuid, name: "(no encontrado)", img: "icons/svg/mystery-man.svg" }; };
+    const tripulante = uuid => { const a = obtenerActorSync(uuid); return a ? { uuid, name: a.name, img: a.img } : { uuid, name: t("hermanos-de-sangre.UI.NoEncontrado"), img: "icons/svg/mystery-man.svg" }; };
     const aereo = s.tipo === "aereo";
     Object.assign(ctx, {
       casillas: casillas.filter(c => !c.estado), casillasEstado: casillas.filter(c => c.estado),
@@ -43,7 +44,7 @@ export class HojaVehiculo extends HojaActorHdS {
       plazas: `${s.ocupantes.length + (s.piloto ? 1 : 0)} / ${s.tri + s.pas}`,
       maniobras: Object.entries(MANIOBRAS).filter(([, m]) => aereo ? !m.corta : !m.aereo).map(([k, m]) => ({ k, ...m })),
       armas: this._armas(),
-      estadoTxt: { sin: "Sin daños", leve: "Daños leves", grave: "Daños graves", inmovilizado: "Inmovilizado", destruido: "Destruido" }[s.estado],
+      estadoTxt: { sin: t("hermanos-de-sangre.UI.SinDanos"), leve: t("hermanos-de-sangre.UI.DanosLeves"), grave: t("hermanos-de-sangre.UI.DanosGraves"), inmovilizado: t("hermanos-de-sangre.UI.Inmovilizado"), destruido: t("hermanos-de-sangre.UI.Destruido") }[s.estado],
       notas: await this._enriquecer(s.notas),
       aereo
     });
@@ -59,7 +60,7 @@ export class HojaVehiculo extends HojaActorHdS {
     if (event.shiftKey) return this.actor.update({ "system.artillero": actor.uuid });
     if (!s.piloto) return this.actor.update({ "system.piloto": actor.uuid });
     if (s.piloto === actor.uuid || s.ocupantes.includes(actor.uuid)) return;
-    if (s.ocupantes.length + 1 >= s.tri + s.pas) aviso("El vehículo va por encima de su capacidad.", "warn");
+    if (s.ocupantes.length + 1 >= s.tri + s.pas) aviso(t("hermanos-de-sangre.UI.ElVehiculoVaPorEncimaDe"), "warn");
     return this.actor.update({ "system.ocupantes": [...s.ocupantes, actor.uuid] });
   }
 
@@ -79,7 +80,7 @@ export class HojaVehiculo extends HojaActorHdS {
   static #disparar(event, el) {
     const arma = this.actor.items.get(el.closest("[data-item-id]")?.dataset.itemId);
     const tirador = obtenerActorSync(this.actor.system.artillero) ?? pilotoDe(this.actor);
-    if (!arma || !tirador) return aviso("Asigna un artillero o piloto.", "warn");
+    if (!arma || !tirador) return aviso(t("hermanos-de-sangre.UI.AsignaUnArtilleroOPiloto"), "warn");
     return import("../dice/rls.mjs").then(m => m.rls(tirador, { arma, capacidad: "operar", titulo: `${arma.name} (${this.actor.name})`, rapido: event.shiftKey }));
   }
 }

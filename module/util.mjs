@@ -1,4 +1,5 @@
 import { SYS, RUTA } from "./config.mjs";
+import { t } from "./i18n.mjs";
 
 export const plantilla = p => `${RUTA}/templates/${p}`;
 
@@ -38,7 +39,7 @@ const ACCIONES = {};
 export function registrarAccionGM(nombre, fn) { ACCIONES[nombre] = fn; }
 export async function comoGM(nombre, datos) {
   if (game.user.isGM) return ACCIONES[nombre]?.(datos);
-  if (!game.users.activeGM) { aviso("Hace falta un DJ conectado para esto.", "warn"); return null; }
+  if (!game.users.activeGM) { aviso(t("hermanos-de-sangre.UI.HaceFaltaUnDjConectadoPara"), "warn"); return null; }
   game.socket.emit(`system.${SYS}`, { accion: nombre, datos, usuario: game.user.id });
   return null;
 }

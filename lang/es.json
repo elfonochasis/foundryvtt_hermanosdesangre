@@ -1,10 +1,1597 @@
 {
   "TYPES": {
-    "Actor": { "personaje": "Personaje", "pnj": "PNJ", "vehiculo": "Vehículo" },
+    "Actor": {
+      "personaje": "Personaje",
+      "pnj": "PNJ",
+      "vehiculo": "Vehículo"
+    },
     "Item": {
-      "arma": "Arma", "blindaje": "Blindaje", "equipo": "Equipo", "habilidad": "Habilidad especial",
-      "entrenamiento": "Entrenamiento avanzado", "contacto": "Contacto (KAG)", "patologia": "Patología", "patogeno": "Patógeno"
+      "arma": "Arma",
+      "blindaje": "Blindaje",
+      "equipo": "Equipo",
+      "habilidad": "Habilidad especial",
+      "entrenamiento": "Entrenamiento avanzado",
+      "contacto": "Contacto (KAG)",
+      "patologia": "Patología",
+      "patogeno": "Patógeno"
     }
   },
-  "HDS": { "Sistema": "Hermanos de Sangre" }
+  "HDS": {
+    "Sistema": "Hermanos de Sangre"
+  },
+  "hermanos-de-sangre": {
+    "UI": {
+      "PersonajeSinAlistar": "Personaje sin alistar.",
+      "Reclutamiento": "Reclutamiento",
+      "CambiarRetrato": "Cambiar retrato",
+      "Nombre": "Nombre",
+      "Alias": "Alias",
+      "RangoPuntoscapacidadPuntos": "{rango} · {puntosCapacidad} puntos",
+      "Motivacion": "Motivación",
+      "Entrenamiento": "Entrenamiento",
+      "ElNivelEsElValorDe": "El Nivel es el valor de cualquier Capacidad sin especialidad",
+      "Nivel": "Nivel",
+      "DetectarDispararLuchar": "Detectar + Disparar + Luchar",
+      "Nivel3": "Nivel ×3",
+      "ClicTirarIniciativa": ". Clic: tirar iniciativa",
+      "Reaccion": "Reacción",
+      "Blindaje": "Blindaje",
+      "PegaElBloqueDelManualO": "Pega el bloque del manual o de una aventura",
+      "ImportarBloque": "Importar bloque",
+      "Iniciativa": "Iniciativa",
+      "Categoria": "Categoría",
+      "Capacidades": "Capacidades",
+      "Especialidades": "Especialidades",
+      "VacioUsaElNivelNivelRellena": "Vacío = usa el Nivel ({nivel}). Rellena solo sus especialidades.",
+      "RlsLabelMayusSinDialogo": "RlS ({label}) · Mayús: sin diálogo",
+      "FiguranteCaeConElPrimerDano": "Figurante: cae con el primer daño que reciba.",
+      "Rasgos": "Rasgos",
+      "Virtud": "Virtud",
+      "Defecto": "Defecto",
+      "Armas": "Armas",
+      "Desarmado": "Desarmado.",
+      "BlindajeNaturalFijo": "Blindaje natural / fijo",
+      "BlindajeYEquipo": "Blindaje y equipo",
+      "HabilidadesEspeciales": "Habilidades especiales",
+      "ArrastraDeUnaATresHabilidades": "Arrastra de una a tres Habilidades.",
+      "Descripcion": "Descripción",
+      "ConfidencialParaElDj": "Confidencial para el DJ",
+      "AmbientacionDeLaHoja": "Ambientación de la hoja",
+      "AnimalK9PerroGuardian": "Animal (K9, perro guardián…)",
+      "CambiarImagen": "Cambiar imagen",
+      "Tipo": "Tipo",
+      "PuedeSerElectricoAnclajeDeArma": "Puede ser eléctrico, anclaje de arma pesada…",
+      "Velocidad05Velkmh": "Velocidad (0-5) · {velKmh}",
+      "Vel": "VEL",
+      "EfectivaVelef": "efectiva {velEf}",
+      "EstructuraPesoYTamano010": "Estructura: peso y tamaño (0-10)",
+      "Est": "EST",
+      "TripulacionNecesaria": "Tripulación necesaria",
+      "Tri": "TRI",
+      "Pasajeros": "Pasajeros",
+      "Pas": "PAS",
+      "Blindaje05": "Blindaje (0-5)",
+      "Bli": "BLI",
+      "EfectivoBlief": "efectivo {bliEf}",
+      "MonitorDelVehiculo": "Monitor del vehículo",
+      "SinDanos": "Sin daños",
+      "CasillasSinDanosEstructura4Mejoras": "Casillas sin daños = Estructura + 4. Mejoras: Blindaje {hdsFmt}, Velocidad {hdsFmt2}",
+      "Chapuza": "chapuza",
+      "AguantaHastaUnFalloCriticoO": ": aguanta hasta un fallo crítico o 3 puntos de daño",
+      "Reparar": "Reparar",
+      "Blindar12": "Blindar (12)",
+      "MasPotencia14": "Más potencia (14)",
+      "Tripulacion": "Tripulación",
+      "Piloto": "Piloto",
+      "ArrastraUnActorElPrimeroSera": "Arrastra un actor: el primero será el piloto.",
+      "Artillero": "Artillero",
+      "Ocupantes": "Ocupantes",
+      "MayusAlSoltarArtilleroDentroDe": "Mayús al soltar: artillero. Dentro de cabina cerrada: cobertura 3/4.",
+      "Ajustes": "Ajustes",
+      "VelocidadActualAccidentes": "Velocidad actual (accidentes)",
+      "ReducePenalizacionDeTerreno": "Reduce penalización de terreno",
+      "Contramedidas": "Contramedidas",
+      "Maniobras": "Maniobras",
+      "OperarDelPilotoVsOperarDel": "Operar del piloto vs. Operar del rival",
+      "MarcaComoObjetivoElVehiculoRival": "Marca como objetivo el vehículo rival: se comparan Velocidad o Estructura automáticamente.",
+      "DistanciaCorta": "· Distancia Corta",
+      "Incidentes": "Incidentes",
+      "Accidente": "Accidente",
+      "VuelcoVelocidad1ChoqueSumaDe": "Vuelco: Velocidad + 1 · Choque: suma de Velocidades",
+      "Atropellar": "Atropellar",
+      "DanoIgualALaEstructuraSin": "Daño igual a la Estructura, sin Blindaje",
+      "SaltarEnMarcha": "Saltar en marcha",
+      "Moverse12VelocidadO1dVelocidad": "Moverse 12 + Velocidad o 1D × Velocidad",
+      "ArmamentoIntegrado": "Armamento integrado",
+      "DispararConOperarDelArtilleroO": "Disparar con Operar del artillero o piloto",
+      "Dano": "Daño",
+      "Ae": "AE",
+      "Modo": "Modo",
+      "SinArmamentoArrastraArmasDeVehiculo": "Sin armamento. Arrastra armas de vehículo, misiles o bombas.",
+      "PedirUnaTirada": "Pedir una tirada",
+      "Capacidad": "Capacidad",
+      "Dificultad": "Dificultad",
+      "Motivo": "Motivo",
+      "SaltarAlTejado": "Saltar al tejado…",
+      "PublicarEnElChat": "Publicar en el chat",
+      "Equipo": "Equipo",
+      "AfectaALosSeleccionadosOSi": "afecta a los seleccionados o, si no hay, a todos los PJ",
+      "Pj": "PJ",
+      "Drama": "Drama",
+      "Kag": "KAG",
+      "Avance": "Avance",
+      "NombrefdcLePagas1DramaY": "{nombreFdc}: le pagas 1 Drama y su arma se queda sin balas",
+      "SinBalas": "Sin balas",
+      "NoHayPjConJugador": "No hay PJ con jugador.",
+      "N1Drama": "+1 Drama",
+      "N1Drama2": "−1 Drama",
+      "MisionCumplida1Avance": "Misión cumplida (+1 Avance)",
+      "NuevaSesionKag": "Nueva sesión (KAG)",
+      "SituacionEstresante": "Situación estresante",
+      "LabelDifDifEstres": "{label} · Dif. {dif} · {estres}",
+      "PedirChequeoDeEstres": "Pedir chequeo de Estrés",
+      "Persecucion": "Persecución",
+      "AbrirElSeguimientoDePersecucion": "Abrir el seguimiento de persecución",
+      "ReglasOpcionales": "reglas opcionales",
+      "APie": "A pie",
+      "Vehiculos": "Vehículos",
+      "Aire": "Aire",
+      "Asalto": "Asalto",
+      "DesdeEl5AsaltoPesaLa": "Desde el 5.º asalto pesa la diferencia de Esforzarse",
+      "Fatiga": "Fatiga",
+      "Nueva": "Nueva",
+      "Distancia": "Distancia",
+      "ElPerseguidoTieneVentajaParkour": "El perseguido tiene Ventaja (parkour).",
+      "Perseguidores": "Perseguidores",
+      "AnadirTokensSeleccionados": "Añadir tokens seleccionados",
+      "VelVel": "VEL {vel}",
+      "MovMovEsfEsf": "MOV {mov} · ESF {esf}",
+      "Perseguir": "Perseguir",
+      "ArrastraActoresOTokensAqui": "Arrastra actores o tokens aquí.",
+      "Perseguidos": "Perseguidos",
+      "Evadir": "Evadir",
+      "Parkour": "Parkour",
+      "Pasos": "Pasos",
+      "Reparte": "Reparte",
+      "N8Puntos": "8 puntos",
+      "EntreAcecharDetectarDispararEsforzarseLu": "entre Acechar, Detectar, Disparar, Esforzarse, Luchar y Moverse. Máximo 3 en una Capacidad. También puedes aprender idiomas.",
+      "Basico": "Básico",
+      "Total": "Total",
+      "IdiomasExtra": "Idiomas extra",
+      "EscogeUn": "Escoge un",
+      "EntrenamientoAvanzado": "Entrenamiento avanzado",
+      "Reparte2": ", reparte",
+      "N6Puntos": "6 puntos",
+      "EntreSusTresCapacidadesYElige": "entre sus tres Capacidades y elige su Habilidad Especial gratuita.",
+      "Avanzado": "Avanzado",
+      "HabilidadEspecialGratuita": "Habilidad Especial gratuita",
+      "N10Puntos": "10 puntos",
+      "EntreCualquierCapacidadMaximo5Puedes": "entre cualquier Capacidad (máximo 5). Puedes comprar una segunda Habilidad: 3 puntos si es de tu entrenamiento, 6 si es de otro.",
+      "VidaCivil": "Vida civil",
+      "SegundaHabilidadEspecial": "Segunda Habilidad Especial",
+      "CosteextraPuntos": "({costeExtra} puntos)",
+      "Ninguna": "— ninguna —",
+      "MotivacionVirtudYDefectoTira2d6": "Motivación, Virtud y Defecto: tira 2d6 o escribe los tuyos. Interpretarlos da puntos de Drama.",
+      "DespuesEnLaHojaTrasfondoDescripcion": "Después, en la hoja: trasfondo, descripción y la Logística que el DJ te asigne.",
+      "Alistar": "Alistar",
+      "SinBlindaje": "(sin Blindaje)",
+      "Casilla": "casilla",
+      "EstadoEstado": "Estado: {estado}",
+      "FiguranteFueraDeCombate": "· Figurante fuera de combate",
+      "Estados": "Estados:",
+      "Furia2ASuProximoAtaque": "Furia: +2 a su próximo ataque.",
+      "NoEsTanGrave": "No es tan grave…",
+      "Deshacer": "Deshacer",
+      "Deshecho": "Deshecho.",
+      "Crisis": "Crisis",
+      "Duracion": "Duración:",
+      "MinutosMinutoS": "{minutos} minuto(s)",
+      "MientrasTengaLaCasillaDeCrisis": ". Mientras tenga la casilla de Crisis, −4 a sus RlS. Un aliado puede intentar «¡Arriba, soldado!».",
+      "ArribaSoldado": "¡Arriba, soldado!",
+      "DanoND": "Daño · {n}D",
+      "Punto": "punto",
+      "RepetidosGrupoRepesBruto": "Repetidos: {grupo} ×{repes} → {bruto}",
+      "DadoMasAltoBruto": "Dado más alto: {bruto}",
+      "DesarmadoMitadRedondeandoAbajo": "· Desarmado: mitad, redondeando abajo",
+      "AreaArea": "Área: {area}",
+      "PuntoDebilIgnoraElBlindaje": "Punto débil: ignora el Blindaje",
+      "Efectos": "Efectos:",
+      "DramaDramaDadoSRepetidos": "Drama: {drama} dado(s) repetidos",
+      "Dados": "Dados",
+      "InterceptadoSeInterponeEnLaLinea": "{interceptado} se interpone en la línea de fuego.",
+      "AplicarALosTokensSeleccionados": "Aplicar a los tokens seleccionados",
+      "Seleccionados": "Seleccionados",
+      "EnLaLineaDeFuego1": "En la línea de fuego: 1 Drama, recibes el ataque con −1",
+      "Interponerse": "Interponerse",
+      "SituacionEstresanteEsforzarseDifEstresEs": "Situación estresante · Esforzarse {dif} · Estrés {estres}",
+      "Resistir": "Resistir",
+      "SiFallaRecibeElEstresLos": "Si falla, recibe el Estrés (los dados funcionan como los de Daño). Frío como el acero: 1 Drama cancela 1 punto.",
+      "ConozcoAUnTipoModalidadNivel": "Conozco a un tipo… · {modalidad} · Nivel {nivel}",
+      "EspecialidadesEspecialidades": "Especialidades: {especialidades}",
+      "ElDjPideUnaTirada": "El DJ pide una tirada",
+      "Rls": "RlS (",
+      "TiraConTuPersonajeAsignadoO": "Tira con tu personaje asignado o el token seleccionado (Mayús: sin diálogo)",
+      "Tirar": "Tirar",
+      "RlsCaplabel": "RlS · {capLabel}",
+      "Efectos2": "Efectos",
+      "PulsaLosDadosARepetir1": "Pulsa los dados a repetir; 1 Drama por dado",
+      "GastadaBalaSQuedanQuedaMax": "{gastada} bala(s) · quedan {queda}/{max}",
+      "DanoExtra": "Daño extra:",
+      "Siempre": "Siempre:",
+      "LabelPuntoVital": "{label} (Punto vital)",
+      "Desglose": "Desglose",
+      "ControlDeEpisodioNombre": "Control de episodio: {nombre}",
+      "PuntosDeEfecto": "Puntos de Efecto:",
+      "IncluidoSinCoste": "Incluido sin coste:",
+      "DanoExtraYaSumado": "Daño extra ya sumado:",
+      "Disparo": "Disparo",
+      "Alcance": "Alcance",
+      "CoberturaDelBlanco": "Cobertura del blanco",
+      "Visibilidad": "Visibilidad",
+      "Tirador": "Tirador",
+      "TamanoDelBlanco": "Tamaño del blanco",
+      "Localizacion": "Localización",
+      "ApuntarAsaltos": "Apuntar (asaltos)",
+      "BlancoALaCarreraOEn": "Blanco a la carrera o en vehículo (+1)",
+      "BalasExtraDe5En5": "Balas extra (de 5 en 5, máx. +5D en total)",
+      "BlancosEnLaZona": "Blancos en la zona",
+      "DobleMunicion10PorBlanco1d": "Doble munición (10 por blanco, +1D)",
+      "RafagasaDisparos": "{rafagaSA}: disparos",
+      "UnaSolaArma": "— una sola arma —",
+      "CuerpoACuerpo": "Cuerpo a cuerpo",
+      "LucharVsLucharDelRival": "Luchar vs. Luchar del rival:",
+      "ElBlancoNoEsConscienteDel": "El blanco no es consciente del ataque (Dificultad 10)",
+      "ImpactoLocalizado": "Impacto localizado",
+      "MulticacAtaques": "{multiCaC}: ataques",
+      "Fija": "Fija",
+      "Enfrentada12CapacidadDelRival": "Enfrentada: 12 + Capacidad del rival",
+      "Opciones": "Opciones",
+      "AtaqueSigilosoAUnEnemigoSorprendido": "Ataque sigiloso a un enemigo sorprendido (Matar en silencio)",
+      "UnAliadoCoordinaElAtaque1": "Un aliado coordina el ataque (+1 punto de Efecto si aciertas)",
+      "DisparoDesdeUnVehiculoEnMovimiento": "Disparo desde un vehículo en movimiento (+2)",
+      "ModificadoresDeLaFicha": "Modificadores de la ficha",
+      "DifHdsfmt": "Dif. {hdsFmt}",
+      "TiradaHdsfmt": "Tirada {hdsFmt}",
+      "Ayudantes1CU": "Ayudantes (−1 c/u)",
+      "Dificultad2": "Dificultad ±",
+      "Tirada": "Tirada ±",
+      "VisibilidadDeLaTirada": "Visibilidad de la tirada",
+      "Exito": "Éxito",
+      "Usar": "Usar",
+      "Exposicion": "Exposición",
+      "Exponer": "Exponer",
+      "Automatizacion": "Automatización",
+      "ReglaAutomatizada": "Regla automatizada",
+      "ModificadoresSituacionales": "Modificadores situacionales",
+      "AparecenComoCasillasEnElDialogo": "Aparecen como casillas en el diálogo de RlS de esas Capacidades (desmarcadas: el jugador decide si se cumplen).",
+      "PersuadirDetectar": "persuadir, detectar…",
+      "CapacidadesSeparadasPorComasVacioTodas": "Capacidades separadas por comas (vacío: todas)",
+      "Tirada2": "Tirada",
+      "CuandoSeAplica": "cuándo se aplica",
+      "Detonar": "Detonar",
+      "AtacarMayusSinDialogo": "Atacar (Mayús: sin diálogo)",
+      "RecargarTipo": "Recargar ({tipo})",
+      "Unidades": "Unidades",
+      "RecargaTeatral1dAlProximoDisparo": "Recarga teatral: +1D al próximo disparo",
+      "Chk": "CHK",
+      "Guardar": "Guardar",
+      "Empunar": "Empuñar",
+      "Editar": "Editar",
+      "EliminarMayusSinConfirmar": "Eliminar (Mayús: sin confirmar)",
+      "ArrastraArmasDesdeLosCompendiosDe": "Arrastra armas desde los compendios de Logística.",
+      "HastaElAsaltoHasta": "· hasta el asalto {hasta}",
+      "QuitarName": "Quitar {name}",
+      "MostrarEnElChat": "Mostrar en el chat",
+      "Virulencia": "Virulencia",
+      "Quitarselo": "Quitárselo",
+      "Ponerselo": "Ponérselo",
+      "ExposicionObjetivoOSeleccionados": "Exposición (objetivo o seleccionados)",
+      "GastarUno": "Gastar uno",
+      "AnadirUno": "Añadir uno",
+      "Eliminar": "Eliminar",
+      "DifALaDificultad": "· +{dif} a la Dificultad",
+      "PenALaTirada": "· −{pen} a la tirada",
+      "SeccionesDeLaHoja": "Secciones de la hoja",
+      "Recargar": "Recargar",
+      "ValorMaxBalas": "{valor}/{max} balas",
+      "QuedanCantidad": "Quedan {cantidad}",
+      "SinArmasEnLaManoArrastralas": "Sin armas en la mano. Arrástralas desde los compendios de Logística.",
+      "GastaPuntosDeAvanceParaMejorar": "Gasta puntos de Avance para mejorar Capacidades",
+      "Terminar": "Terminar",
+      "Mejorar": "Mejorar",
+      "DeTuEntrenamiento": ", de tu entrenamiento",
+      "ClicTirarMayusDificultad12Sin": ". Clic: tirar · Mayús: Dificultad 12 sin diálogo",
+      "N1Por": "+1 por",
+      "DeAvance": "de Avance",
+      "MejorarLabel": "Mejorar {label}",
+      "DetectarDispararLucharClicTirarIniciativ": "Detectar + Disparar + Luchar. Clic: tirar iniciativa",
+      "BlindajeQueLlevas": "Blindaje que llevas",
+      "SinBlindaje2": "Sin blindaje",
+      "RepiteDadosOCancelaDanoMax": "Repite dados o cancela daño (máx. 3)",
+      "SumarDrama": "Sumar Drama",
+      "QuitarDrama": "Quitar Drama",
+      "ContactosDisponiblesEnEstaSesion": "Contactos disponibles en esta sesión",
+      "PuntosParaMejorarCapacidadesYComprar": "Puntos para mejorar Capacidades y comprar Habilidades",
+      "Especializacion": "Especialización",
+      "SueltaAquiUnEntrenamientoAvanzado": "Suelta aquí un Entrenamiento avanzado.",
+      "Tirar2d6": "Tirar 2d6",
+      "TirarMotivacion": "Tirar motivación",
+      "TirarVirtud": "Tirar virtud",
+      "TirarDefecto": "Tirar defecto",
+      "CadaAsaltoApuntando1AlDisparo": "Cada asalto apuntando: −1 al disparo (mín. 10). Mayús: dejar de apuntar",
+      "Apuntar": "Apuntar",
+      "Tratar12CasillasTachadasDelPaciente": "Tratar 12 + casillas tachadas del paciente (objetivo, seleccionado o tú)",
+      "PrimerosAuxilios": "Primeros auxilios",
+      "TrasSufrirDano2ATu": "Tras sufrir daño: +2 a tu próximo ataque",
+      "Furia2": "Furia +2",
+      "EquipoDeCombate": "Equipo de combate",
+      "Arma": "Arma",
+      "DosProteccionesNoSeSumanCuenta": "Dos protecciones no se suman: cuenta la mayor.",
+      "NingunEfectoActivo": "Ningún efecto activo.",
+      "Hemorragia1PuntoCada5Asaltos": "Hemorragia: 1 punto cada 5 asaltos · Fuego: cada 2 · Aturdido: 1d6 asaltos.",
+      "ArrastraAquiUnEntrenamientoAvanzadoDe": "Arrastra aquí un Entrenamiento avanzado de los compendios o usa",
+      "ElegirDeMiEntrenamiento": "Elegir de mi entrenamiento",
+      "Automatizada": "Automatizada",
+      "SinHabilidadesEspeciales": "Sin Habilidades Especiales.",
+      "EnModoAvanceSoltarUnaHabilidad": "En modo Avance, soltar una Habilidad cuesta 3 puntos (de tu entrenamiento) o 6 (de otro).",
+      "ReglaActivaReglanograve": "Regla activa: {reglaNoGrave}.",
+      "Tratar1816ConDesfibriladorPara": "Tratar 18 (16 con desfibrilador) para devolver a la vida al objetivo",
+      "QuedateConmigo": "¡Quédate conmigo!",
+      "EquipoGeneral": "Equipo general",
+      "Idiomas": "Idiomas",
+      "LenguaMaternaIngles": "Lengua materna, inglés…",
+      "AprenderUnIdiomaCuesta2Puntos": "Aprender un idioma cuesta 2 puntos de Avance.",
+      "PatogenosYSustancias": "Patógenos y sustancias",
+      "NuevoContacto": "Nuevo contacto",
+      "KagEnEstaSesion": "KAG en esta sesión",
+      "VacioAutomaticoSegunElNumeroDe": "Vacío: automático según el número de PJ",
+      "BaseManual": "Base manual",
+      "Auto": "auto",
+      "LiberarUnKag": "Liberar un KAG",
+      "ModalidadNivelNivel": "{modalidad} · Nivel {nivel}",
+      "Relacion": "Relación",
+      "Cuentas": "Cuentas",
+      "QueHara": "Qué hará",
+      "Despedirse": "Despedirse",
+      "LlamarleGasta1Kag": "Llamarle (gasta 1 KAG)",
+      "SiempreConocesAUnTipoPulsa": "Siempre conoces a un tipo. Pulsa «Nuevo contacto».",
+      "MonitorDeEstres": "Monitor de estrés",
+      "CrisisCrisis": "Crisis: {crisis}",
+      "UnAliadoIntentaSacarleDeLa": "Un aliado intenta sacarle de la crisis",
+      "SumarEstres": "Sumar estrés",
+      "ChequeoDeTrauma": "Chequeo de Trauma",
+      "Tranquilizantes2": "Tranquilizantes (−2)",
+      "TuPersonajeAsignadoIntentaAnimarA": "Tu personaje (asignado) intenta animar a este: Persuadir 12 + casillas",
+      "Recuperarse": "Recuperarse",
+      "RecuperacionDelEstresEstresRelajadoEstre": "Recuperación del estrés: {estres} relajado · {estresTratado} con tratamiento.",
+      "EstresPostraumatico": "Estrés postraumático",
+      "LabelControlDifPenEnEpisodio": "{label} · control {dif} · −{pen} en episodio",
+      "EpisodioFinepisodio": "Episodio {finEpisodio}",
+      "ControlDeEpisodio": "Control de episodio",
+      "TerminarEpisodio": "Terminar episodio",
+      "IniciarEpisodio": "Iniciar episodio",
+      "SinPatologias": "Sin patologías.",
+      "MedicacionYSecuelas": "Medicación y secuelas",
+      "BajoTranquilizantes": "Bajo tranquilizantes",
+      "N1AAtencionYCoordinacion": "−1 a atención y coordinación",
+      "FarmacosParaSuPatologia": "Fármacos para su patología",
+      "N4AlControl1SocialMental": "+4 al control, −1 social/mental",
+      "AdiccionATranquilizantes": "Adicción a tranquilizantes",
+      "ConAbstinencia": "Con abstinencia",
+      "N2ATodo": "−2 a todo",
+      "CrisisEnCurso": "Crisis en curso",
+      "Jugador": "Jugador",
+      "Edad": "Edad",
+      "SexoGenero": "Sexo / género",
+      "UnidadOrganizacion": "Unidad / organización",
+      "Trasfondo": "Trasfondo",
+      "Notas": "Notas",
+      "AbrirElAsistenteDeReclutamiento": "Abrir el asistente de Reclutamiento",
+      "CuracionYRecuperacion": "Curación y recuperación",
+      "RestaALaDificultadDeTu": "Resta a la Dificultad de tu próxima tirada",
+      "ImpulsoImpulso": "Impulso −{impulso}",
+      "ApuntandoApuntar": "Apuntando {apuntar}",
+      "CuracionTotalNormalDeReposo": "Curación total: {normal} de reposo",
+      "Recuperar": "Recuperar",
+      "MonitorDeEstado": "Monitor de estado",
+      "DifALaDificultad2": ": +{dif} a la Dificultad",
+      "PenALaTirada2": ": −{pen} a la tirada",
+      "DanoDados": "Daño (dados)",
+      "AlcanceEfectivo": "Alcance efectivo",
+      "Municion": "Munición",
+      "Almacenamiento": "Almacenamiento",
+      "CCargador": "C · Cargador",
+      "IInterna": "I · Interna",
+      "LCinta": "L · Cinta",
+      "Sa": "SA",
+      "Fa": "FA",
+      "DanoExplosivo": "Daño explosivo",
+      "PorKg": "Por kg",
+      "Kg": "kg",
+      "AturdeSinGastarEfecto": "Aturde sin gastar Efecto",
+      "Empunada": "Empuñada",
+      "SeActivanConPuntosDeEfecto": "se activan con puntos de Efecto",
+      "Accesorios": "Accesorios",
+      "MiraTelescopica": "Mira telescópica",
+      "Holografica": "Holográfica",
+      "Laser": "Láser",
+      "VisionNocturna": "Visión nocturna",
+      "Silenciador": "Silenciador",
+      "AgarreBipode": "Agarre / bípode",
+      "Linterna": "Linterna",
+      "Lanzagranadas": "Lanzagranadas",
+      "Etiquetas": "Etiquetas",
+      "EspadaJaponesaCorredera": "espada-japonesa, corredera…",
+      "Puesto": "Puesto",
+      "SeRestaALosPuntosDe": "Se resta a los puntos de Daño. Si llevas dos protecciones, cuenta la mayor.",
+      "Cantidad": "Cantidad",
+      "DesfibriladorComunicaciones": "desfibrilador, comunicaciones…",
+      "Ambientacion": "Ambientación",
+      "Resumen": "Resumen",
+      "Lema": "Lema",
+      "CapacidadesDelEntrenamiento": "Capacidades del entrenamiento",
+      "N6PuntosARepartir": "6 puntos a repartir",
+      "Habilidades": "Habilidades:",
+      "Oficio": "Oficio",
+      "Competencia": "Competencia",
+      "Hackear4": "Hackear 4",
+      "Grado": "Grado",
+      "EpisodioEnCurso": "Episodio en curso",
+      "DuracionDelEpisodio": "Duración del episodio",
+      "Origen": "Origen",
+      "LeveControl121Episodio1d6": "Leve: control 12, −1, episodio 1d6 h · Moderado: 14, −2, 2d6 h · Agudo: 18, incapacitado, 1d6 días.",
+      "Transmisor": "Transmisor",
+      "ContactoRespirado": "Contacto, respirado…",
+      "ExposicionRlsEsforzarseContra12Virulenci": "Exposición: RlS (Esforzarse) contra 12 + Virulencia.",
+      "MuyFacil": "Muy fácil",
+      "Facil": "Fácil",
+      "Dificil": "Difícil",
+      "MuyDificil": "Muy difícil",
+      "PracticamenteImposible": "Prácticamente imposible",
+      "Nervioso": "Nervioso",
+      "Inquieto": "Inquieto",
+      "Tranquilo": "Tranquilo",
+      "Bocajarro2M": "Bocajarro (< 2 m)",
+      "CortoHasta20M": "Corto (hasta 20 m)",
+      "MedioHasta100M": "Medio (hasta 100 m)",
+      "LargoHasta300M": "Largo (hasta 300 m)",
+      "ExtremoHasta600M": "Extremo (hasta 600 m)",
+      "VariosKilometrosACriterioDelDj": "Varios kilómetros (a criterio del DJ)",
+      "SoloSuJugadorOElDj": "Solo su jugador o el DJ pueden tirar por este personaje.",
+      "EstresLabel": "Estrés: {label}",
+      "FinalCanceladoConDrama": " ({final} cancelado con Drama)",
+      "FinalEstresP": "+{final} Estrés{p}",
+      "FrioComoElAcero": "Frío como el acero",
+      "NameVaARecibir": "{name} va a recibir",
+      "DeEstresGastasDramaParaCancelarlo": "de Estrés. ¿Gastas Drama para cancelarlo? (1 Drama por punto)",
+      "Confirmar": "Confirmar",
+      "EstresEnPlenaCrisis": "Estrés en plena crisis",
+      "NameRecibeEstresEstandoEnCrisis": "{name} recibe Estrés estando en Crisis: nuevo chequeo de Trauma. Si ya ganó una patología por esta misma situación, sufre un episodio agudo.",
+      "SinLaPenalizacionDe4Por": "Sin la penalización de −4 por Crisis.",
+      "Agravar": "Agravar",
+      "NameHaFalladoElChequeoDe": "{name} ha fallado el chequeo de Trauma.",
+      "NuevaPatologia1d6NivelLeve": "Nueva patología (1d6, nivel Leve)",
+      "Aceptar": "Aceptar",
+      "GanaLaPatologia": "gana la patología",
+      "Leve1d6Total": "(Leve) [1d6: {total}].",
+      "ANivelLabel": "a nivel {label}.",
+      "ControlDeEpisodioName": "Control de episodio: {name}",
+      "Farmacos4AlControlAplicadoComo": "Fármacos: +4 al control (aplicado como −4 a la Dificultad).",
+      "QuedaIncapacitadoSiSeLeObliga": " Queda incapacitado; si se le obliga a actuar, −5. Cada 12 horas debe superar RlS (Esforzarse) 12 o tendrá ideas suicidas: tratadlo con cuidado y consenso en la mesa.",
+      "EpisodioName": "Episodio: {name}",
+      "Dura": "Dura",
+      "PenalizacionDePenATodasSus": ". Penalización de −{pen} a todas sus RlS mientras dure.{extra}",
+      "NecesitasTuPersonajeAsignadoOSu": "Necesitas tu personaje asignado (o su token seleccionado).",
+      "ArribaSoldadoName": "¡Arriba, soldado! → {name}",
+      "NameSaleDeLaCrisisSigue": "{name} sale de la crisis (sigue con la casilla de Crisis marcada).",
+      "TomaTranquilizantes2EstresSomnolencia1": "toma tranquilizantes: −2 Estrés. Somnolencia: −1 en tareas de atención y coordinación. El uso prolongado puede crear adicción.",
+      "HojaDePersonajeHds": "Hoja de personaje (HdS)",
+      "HojaDePnjHds": "Hoja de PNJ (HdS)",
+      "HojaDeVehiculoHds": "Hoja de vehículo (HdS)",
+      "ObjetoHds": "Objeto (HdS)",
+      "SeleccionaUnTokenOAsignaUn": "Selecciona un token o asigna un personaje.",
+      "AmbientacionDelMundo": "Ambientación del mundo:",
+      "SubCambialaEn": "({sub}). Cámbiala en",
+      "ConfiguracionDelJuegoHermanosDeSangre": "Configuración del juego → Hermanos de Sangre",
+      "La": "La",
+      "MesaDelDj": "Mesa del DJ",
+      "EstaEnLosControlesDeToken": "está en los controles de token (icono de portapapeles): pedir tiradas, Drama, KAG, Avance, Estrés y persecuciones.",
+      "CreaUnPersonajeYPulsa": "Crea un personaje y pulsa",
+      "EnSuHojaParaElAsistente": "en su hoja para el asistente de creación.",
+      "MesaDelDjHermanosDeSangre": "Mesa del DJ (Hermanos de Sangre)",
+      "RlsLabel": "RlS: {label}",
+      "HermanosDeSangreK": "Hermanos de Sangre · {k}",
+      "AmbientacionDelMundo2": "Ambientación del mundo",
+      "JuegoBaseOHackCambiaEl": "Juego base o hack. Cambia el aspecto de hojas, chat e interfaz, los entrenamientos y las reglas opcionales que se activan por defecto. Cada personaje puede forzar otra ambientación desde su hoja.",
+      "SegunLaAmbientacion": "Según la ambientación",
+      "Activada": "Activada",
+      "Desactivada": "Desactivada",
+      "KagAutomatico": "KAG automático",
+      "CalculaElKagDeCadaPj": "Calcula el KAG de cada PJ según el número de personajes jugadores del mundo (4+: 1, 2-3: 2, 1: 4).",
+      "AplicarEfectosYEstadosAutomaticamente": "Aplicar Efectos y estados automáticamente",
+      "LosEfectosDeLosAtaquesAturdir": "Los Efectos de los ataques (Aturdir, Hemorragia…) se aplican como estados al blanco, y la hemorragia y el fuego restan casillas al pasar los asaltos.",
+      "LosFigurantesCaenAlPrimerDano": "Los figurantes caen al primer daño",
+      "UnPnjFiguranteQuedaIncapacitadoCon": "Un PNJ figurante queda incapacitado con cualquier daño, como indica el manual.",
+      "OcultarLaDificultadALosJugadores": "Ocultar la Dificultad a los jugadores",
+      "LasTarjetasDeChatMuestranEl": "Las tarjetas de chat muestran el resultado pero no el número de Dificultad a los jugadores.",
+      "TematizarLaInterfaz": "Tematizar la interfaz",
+      "AplicaLaAmbientacionALaPausa": "Aplica la ambientación a la pausa, el chat, los diálogos y el registro de combate.",
+      "HaceFaltaUnDjConectadoPara": "Hace falta un DJ conectado para esto.",
+      "NameNoNecesitaPrimerosAuxilios": "{name} no necesita primeros auxilios.",
+      "PrimerosAuxiliosName": "Primeros auxilios → {name}",
+      "TardaMarcMinutoS": "Tarda {marc} minuto(s).",
+      "SanarDosNivelesDelMonitor": "Sanar dos niveles del Monitor",
+      "SanarUnNivelYUnEstado": "Sanar un nivel y un estado",
+      "SanarDosEstados": "Sanar dos estados",
+      "SanarUnNivelDelMonitor": "Sanar un nivel del Monitor",
+      "EliminarUnEstado": "Eliminar un estado",
+      "SanitarioExperto": " (Sanitario experto)",
+      "QueConsiguesConNameP": "¿Qué consigues con {name}?{p}",
+      "EstadosAEliminar": "Estados a eliminar:",
+      "Aplicar": "Aplicar",
+      "SinP": "sin {p}",
+      "AtiendeA": "atiende a",
+      "NameNoEstaMuertoMarcaComo": "{name} no está muerto. Marca como objetivo al caído.",
+      "QuedateConmigoName": "¡Quédate conmigo! → {name}",
+      "RequiereElPermisoDelDjY": "Requiere el permiso del DJ y que la muerte sea reversible en la ficción.",
+      "VuelveARespirarPasaA": "vuelve a respirar: pasa a",
+      "Incapacitado": "Incapacitado",
+      "NombreOAlias": "Nombre o alias",
+      "ElTurcoMamaLinKenji": "El Turco, Mama Lin, Kenji…",
+      "AQueSeDedica": "¿A qué se dedica?",
+      "FalsificadorPilotoPrestamista": "Falsificador, piloto, prestamista…",
+      "CapacidadesDestacadasConcentrado3Especia": "Capacidades destacadas (concentrado: 3 · especialista: 1)",
+      "TirarEnLasTablasDeRelacion": "Tirar en las tablas de relación (1d6 cada una)",
+      "ConozcoAUnTipo": "Conozco a un tipo…",
+      "Llamar": "Llamar",
+      "UnContactoConcentradoNecesitaExactamente": "Un contacto concentrado necesita exactamente tres Capacidades.",
+      "UnContactoEspecialistaNecesitaUnaSola": "Un contacto especialista necesita una sola Capacidad.",
+      "ContactoSinNombre": "Contacto sin nombre",
+      "NuevaSesionContactosKagDisponiblesDe": "Nueva sesión: contactos (KAG) disponibles de nuevo.",
+      "MisionCompletada1PuntoDeAvance": "Misión completada: +1 punto de Avance.",
+      "NoHayPjALosQue": "No hay PJ a los que aplicar la situación.",
+      "DramaAlMaximo2ASu": "Drama al máximo: +2 a su próxima RlS.",
+      "Gana1PuntoDeDrama": "Gana 1 punto de Drama.",
+      "ClicClicElArmaDe": ": ¡clic, clic! El arma de",
+      "SeQuedaSinBalasP": "se queda sin balas. {p}",
+      "NameDejaAtrasASusPerseguidores": "{name} deja atrás a sus perseguidores.",
+      "DesaparecePersecucionTerminada": "desaparece: persecución terminada.",
+      "GanaDistanciaLabel": "gana distancia → {label}.",
+      "RecortaDistanciaLabelP": "recorta distancia → {label}{p}.",
+      "CasiElDjPuedeOfrecerUn": " (casi: el DJ puede ofrecer un precio)",
+      "NoConsiguePP2": "no consigue {p}{p2}.",
+      "EnPersecucionesConVehiculosAnadeLos": "En persecuciones con vehículos, añade los vehículos (con su piloto asignado).",
+      "N12MoverseRivalP": "12 + Moverse rival ({p})",
+      "FatigaEsforzarsePDiff": "Fatiga: Esforzarse {p}{diff}",
+      "ExpertoEnEvasion2": "Experto en evasión −2",
+      "ParkourExtremo1": "Parkour extremo −1",
+      "SeleccionaTokensOArrastraActoresA": "Selecciona tokens o arrastra actores a cada bando.",
+      "RutaDeParkour": "Ruta de parkour",
+      "NameTomaUnaRutaLlenaDe": "{name} toma una ruta llena de obstáculos. ¿Qué Dificultad tiene?",
+      "Salta": "¡Salta!",
+      "ParkourPerseguido": "Parkour (perseguido)",
+      "CaeYNoPuedeSeguir": "cae y no puede seguir.",
+      "SuperaLosObstaculosYGanaVentaja": "supera los obstáculos y gana Ventaja.",
+      "SeAtascaEnLaRutaSin": "se atasca en la ruta: sin Ventaja.",
+      "ParkourPerseguidor": "Parkour (perseguidor)",
+      "CaeYAbandonaLaPersecucion": "cae y abandona la persecución.",
+      "SigueLaRutaSeMantieneLa": "sigue la ruta: se mantiene la Distancia.",
+      "PierdeTerrenoLabel": "pierde terreno → {label}.",
+      "RecortaLabel": "recorta → {label}.",
+      "MantieneLaDistancia": "mantiene la Distancia.",
+      "ReclutamientoName": "Reclutamiento · {name}",
+      "LabelHasGastadoFDePuntos": "{label}: has gastado {f} de {puntos}.",
+      "LabelSuperaElMaximoDe5": "{label} supera el máximo de 5.",
+      "EligeUnEntrenamientoAvanzado": "Elige un Entrenamiento avanzado.",
+      "EligeLaHabilidadEspecialGratuita": "Elige la Habilidad Especial gratuita.",
+      "LenguaMaternaIdiomasIdiomaPPor": "Lengua materna + {idiomas} idioma{p} por definir",
+      "NameSeHaAlistadoReaccionLuchar": "{name} se ha alistado. Reacción {luchar}.",
+      "AsignaUnPilotoAlVehiculoArrastra": "Asigna un piloto al vehículo (arrastra su actor a la hoja).",
+      "SoloADistanciaCorta": " Solo a Distancia Corta.",
+      "TerrenoModTerreno": "Terreno {MOD_TERRENO}",
+      "TraficoModTrafico": "Tráfico {MOD_TRAFICO}",
+      "VehiculoRival": "Vehículo rival",
+      "OperarDelPilotoRival": "Operar del piloto rival",
+      "VisibilidadModVisibilidadV": "Visibilidad {MOD_VISIBILIDAD_V}",
+      "CondicionesModClima": "Condiciones {MOD_CLIMA}",
+      "Continuar": "Continuar",
+      "N12OperarRivalP": "12 + Operar rival {p}",
+      "Contramedidas2": "Contramedidas +2",
+      "Trafico": "Tráfico",
+      "TerrenoTerr": "Terreno +{terr}",
+      "AccidenteName": "Accidente · {name}",
+      "VuelcoOSalidaDeLaVia": "Vuelco o salida de la vía: Velocidad + 1",
+      "ColisionConOtroVehiculoSumaDe": "Colisión con otro vehículo: suma de Velocidades",
+      "VelocidadEnElMomentoDelAccidente": "Velocidad en el momento del accidente",
+      "TipoP": "Tipo {p}",
+      "VelocidadDelOtroVehiculoColision": "Velocidad del otro vehículo (colisión)",
+      "CalcularDano": "Calcular daño",
+      "Ocupante": "Ocupante",
+      "AccidenteName2": "Accidente: {name}",
+      "ContencionElPilotoYSusPasajeros": "Contención: el piloto y sus pasajeros reciben la mitad.",
+      "LosOcupantesNoSeBeneficianDel": "Los ocupantes no se benefician del Blindaje del vehículo.",
+      "AtropelloName": "Atropello: {name}",
+      "ElBlindajeNoReduceElDano": "El Blindaje no reduce el daño de un atropello.",
+      "AsignaTuPersonajeOSeleccionaSu": "Asigna tu personaje o selecciona su token.",
+      "SaltarDeName": "Saltar de {name}",
+      "SiFallaVelDAguaO": "Si falla: {vel}D (agua o terreno blando: la mitad; desde un aparato en vuelo, además, daño por caída).",
+      "SaltoDeName": "Salto de {name}",
+      "NameNoTieneDanos": "{name} no tiene daños.",
+      "UnVehiculoDestruidoNoSePuede": "Un vehículo destruido no se puede reparar.",
+      "RepararName": "Reparar {name}",
+      "MecanicoExperto": " Mecánico experto.",
+      "HorasHorasYRepuestosAdecuadosP": "{horas} horas y repuestos adecuados.{p}",
+      "BlindarName": "Blindar {name}",
+      "BlindarElVehiculo": "Blindar el vehículo",
+      "N2Blindaje": "+2 Blindaje",
+      "N3BlindajeY1Velocidad": "+3 Blindaje y −1 Velocidad",
+      "MasPotenciaName": "Más potencia: {name}",
+      "TirarDano": "Tirar daño",
+      "EfectosNombre": "Efectos · {nombre}",
+      "DanoCriticoDanocritico": "Daño crítico ×{danoCritico}",
+      "PuntoVitalVitalP": "Punto vital ×{vital}{p}",
+      "PuntosDeEfecto2": "Puntos de Efecto",
+      "ImpulsoDeMoralImp": "Impulso de moral ×{imp}",
+      "RefuerzoDramaticoRef": "Refuerzo dramático ×{ref}",
+      "SoloLosPjTienenPuntosDe": "Solo los PJ tienen puntos de Drama.",
+      "SeleccionaPrimeroLosDadosQueQuieres": "Selecciona primero los dados que quieres repetir.",
+      "NoTienesDramaSuficienteValueCoste": "No tienes Drama suficiente ({value}/{coste}).",
+      "ElDanoYaSeHaAplicado": "El daño ya se ha aplicado.",
+      "SeleccionaUnoOMasTokens": "Selecciona uno o más tokens.",
+      "TuPersonajeNecesitaLaHabilidadEn": "Tu personaje necesita la Habilidad «En la línea de fuego».",
+      "Necesitas1PuntoDeDrama": "Necesitas 1 punto de Drama.",
+      "NombreSeInterpone": "{nombre} (se interpone)",
+      "NoTeQuedaDrama": "No te queda Drama.",
+      "PSolo1PuntoDeDano": "{p}: solo 1 punto de daño, imposible de absorber.",
+      "NoEsTanGraveComoParece": "No es tan grave como parece…",
+      "CuantosPuntosDeDanoCancelas1": "¿Cuántos puntos de Daño cancelas? (1 Drama por punto)",
+      "CancelarDano": "Cancelar daño",
+      "NoEsTanGraveComoParece2": "No es tan grave como parece: −{n} punto{p} de Daño ({n2} Drama).",
+      "AlcanceLabel": "Alcance {label}",
+      "MiraHolografica": "Mira holográfica",
+      "PunteroLaser": "Puntero láser",
+      "MiraTelescopicaMira": "Mira telescópica ×{mira}",
+      "AprovecharLaCoberturaBlanco": "Aprovechar la cobertura (blanco)",
+      "ObjetivoEnMovimiento": "Objetivo en movimiento",
+      "DisparoLocalizadoLabel": "Disparo localizado: {label}",
+      "ApuntarApuntarAsaltoSP": "Apuntar {apuntar} asalto(s){p}",
+      "RafagaDeTres": "Ráfaga de tres",
+      "Rociada": "Rociada",
+      "RociadaPBalas": "Rociada ({p} balas)",
+      "ZonaMortalDoble": "Zona mortal doble",
+      "DesdeVehiculoEnMovimiento": "Desde vehículo en movimiento",
+      "BlancoDesprevenido": "Blanco desprevenido",
+      "N12LucharDelRivalRv": "12 + Luchar del rival ({rv})",
+      "ImpactoLocalizadoLabel": "Impacto localizado: {label}",
+      "Enfrentada12Rv": "Enfrentada: 12 + {rv}",
+      "MatarEnSilencio": "Matar en silencio",
+      "TiradorLetal": "Tirador letal",
+      "Pistolero": "Pistolero",
+      "ElCaminoDeLaEspada": "El camino de la espada",
+      "CooperarAyudantes": "Cooperar ({ayudantes})",
+      "OtrosDificultad": "Otros (Dificultad)",
+      "OtrosTirada": "Otros (tirada)",
+      "DificultadMenorQue3ExitoAutomatico": "Dificultad menor que 3: éxito automático según el manual.",
+      "DificultadMayorQue23FracasoAutomatico": "Dificultad mayor que 23: fracaso automático según el manual.",
+      "MunicionInsuficienteValorMax": "Munición insuficiente ({valor}/{max}).",
+      "Semiautomatico": "Semiautomático",
+      "RafagaDeTres1d3Balas": "Ráfaga de tres (+1D, 3 balas)",
+      "FuegoAutomaticoRociada11d": "Fuego automático: rociada (−1, +1D)",
+      "FuegoAutomaticoZonaMortal": "Fuego automático: zona mortal",
+      "ResolverLaSituacionTitulo": "Resolver la Situación · {titulo}",
+      "Resolver": "Resolver",
+      "Cancelar": "Cancelar",
+      "NameSinMunicionRecargaPrimero": "{name}: sin munición. Recarga primero.",
+      "NameMunicionInsuficienteValor": "{name}: munición insuficiente ({valor}).",
+      "EfectosPuntoPDeEfecto": "{efectos} punto{p} de Efecto",
+      "SeRecuperaDelAturdimiento": "se recupera del aturdimiento.",
+      "Area": "Área",
+      "UnaAccionCargador": "una acción (cargador)",
+      "UnaAccionCadaTresBalas": "una acción cada tres balas",
+      "UnaAccion": "una acción",
+      "RecargadaMaxTiempoTiempo": "recargada ({max}). Tiempo: {tiempo}.",
+      "ChkChak": "¡CHK-CHAK!",
+      "P1dAlProximoDisparoDe": "{p}: +1D al próximo disparo de",
+      "SeleccionaOMarcaComoObjetivoA": "Selecciona o marca como objetivo a quien se expone.",
+      "ExposicionName": "Exposición: {name}",
+      "VirulenciaVirulenciaSiFallaSufreLos": "Virulencia {virulencia}. Si falla, sufre los efectos.",
+      "AsignaUnPersonajeATuUsuario": "Asigna un personaje a tu usuario o selecciona su token.",
+      "Ficha": "Ficha",
+      "SegunElMundoLabel": "Según el mundo ({label})",
+      "EstaHojaNoAdmiteObjetosDe": "Esta hoja no admite objetos de tipo «{p}».",
+      "Eliminar2": "¿Eliminar",
+      "DeName": "de {name}?",
+      "NuevoP": "Nuevo: {p}",
+      "NoHayNingunCombateActivo": "No hay ningún combate activo.",
+      "ColocaElTokenEnLaEscena": "Coloca el token en la escena para entrar en combate.",
+      "Datos": "Datos",
+      "SegunElTipo": "Según el tipo",
+      "Combate": "Combate",
+      "Habilidades2": "Habilidades",
+      "Logistica": "Logística",
+      "Contactos": "Contactos",
+      "Psique": "Psique",
+      "Historia": "Historia",
+      "PDSinReposo": "{p} d sin reposo",
+      "PDConAtencionMedica": "{p} d con atención médica",
+      "NecesitasCostePuntosDeAvanceTienes": "Necesitas {coste} puntos de Avance (tienes {value}).",
+      "NuevaHabilidadEspecial": "Nueva Habilidad Especial",
+      "Comprar": "¿Comprar",
+      "PorCostePuntosDeAvance": "por {coste} puntos de Avance?",
+      "Sustituir": "¿Sustituir",
+      "NecesitasCostePuntoSDeAvance": "Necesitas {coste} punto(s) de Avance.",
+      "NoTeQuedanKagDisponiblesEn": "No te quedan KAG disponibles en esta sesión.",
+      "SumarEstres2": "Sumar Estrés",
+      "PuntosDeEstres": "Puntos de Estrés",
+      "Sumar": "Sumar",
+      "CasillasDeEstresQueSeRecuperan": "Casillas de Estrés que se recuperan",
+      "LasCasillasSeRecuperanDeLa": "Las casillas se recuperan de la peor a la mejor. Sano: 1 día cada una · Herido: 2 días · Herido grave: 4 días · Incapacitado: 8 días. Sin reposo completo, el doble; con médico u hospital, la mitad.",
+      "CasillasDeDanoQueSeCuran": "Casillas de Daño que se curan",
+      "PrimeroArrastraUnEntrenamientoAvanzadoA": "Primero arrastra un Entrenamiento avanzado a la hoja.",
+      "NoEncuentroElCompendioDeHabilidades": "No encuentro el compendio de Habilidades Especiales.",
+      "EsteEntrenamientoNoTieneHabilidadesEn": "Este entrenamiento no tiene habilidades en el compendio.",
+      "EligeLaHabilidadEspecialGratuitaDe": "Elige la Habilidad Especial gratuita de",
+      "HabilidadEspecial": "Habilidad Especial",
+      "Elegir": "Elegir",
+      "Arsenal": "Arsenal",
+      "Figurante": "Figurante",
+      "Nivel01CaeConCualquier": "Nivel 0–1, cae con cualquier daño",
+      "Secundario": "Secundario",
+      "NivelMotivacionYEspecialidades": "Nivel, Motivación y especialidades",
+      "Principal": "Principal",
+      "CapacidadesCompletas1530Puntos": "Capacidades completas (15–30 puntos)",
+      "Elite": "Élite",
+      "EnConstruccion": "En construcción",
+      "ImportarBloqueDePnj": "Importar bloque de PNJ",
+      "PegaElBloqueDelPnjSe": "Pega el bloque del PNJ. Se reconocen Nivel, Motivación, Capacidades con su valor, Blindaje y los nombres de armas de los compendios.",
+      "SoldadoNivel2MotivacionPatriotismoEspeci": "Soldado. Nivel 2. Motivación: patriotismo. Especialidades: Disparar 3, Esforzarse 3, Luchar 3. Fusil de asalto (5,56), Cuchillo de combate.",
+      "Importar": "Importar",
+      "Armamento": "Armamento",
+      "NoEncontrado": "(no encontrado)",
+      "DanosLeves": "Daños leves",
+      "DanosGraves": "Daños graves",
+      "Inmovilizado": "Inmovilizado",
+      "Destruido": "Destruido",
+      "ElVehiculoVaPorEncimaDe": "El vehículo va por encima de su capacidad.",
+      "AsignaUnArtilleroOPiloto": "Asigna un artillero o piloto."
+    },
+    "Datos": {
+      "AMBIENTACIONES": {
+        "base": {
+          "label": "Hermanos de Sangre",
+          "sub": "Operaciones especiales",
+          "textos": {
+            "pausa": "Operación en pausa",
+            "hoja": "Hoja de servicio",
+            "pnj": "Ficha de inteligencia",
+            "vehiculo": "Parque móvil",
+            "exito": "Éxito",
+            "fallo": "Fallo",
+            "parcial": "Éxito parcial",
+            "critico": "Fallo crítico",
+            "monitor": "Monitor de estado",
+            "entrenamiento": "Entrenamiento avanzado",
+            "contactos": "Conozco a un tipo…"
+          }
+        },
+        "hardboiled": {
+          "label": "Hard Boiled",
+          "sub": "Cine de acción de Hong Kong",
+          "textos": {
+            "pausa": "Corten · 停",
+            "hoja": "Reparto",
+            "pnj": "Matones y jefes",
+            "vehiculo": "Persecución",
+            "exito": "¡Acción!",
+            "fallo": "Corten",
+            "parcial": "Con precio",
+            "critico": "Toma fallida",
+            "monitor": "Monitor de estado",
+            "entrenamiento": "Papel",
+            "contactos": "Conozco a un tipo…"
+          }
+        },
+        "yakuza": {
+          "label": "Blood of the Yakuza",
+          "sub": "Cine de yakuzas",
+          "textos": {
+            "hoja": "Registro del clan",
+            "pnj": "Expediente marubō",
+            "vehiculo": "Vehículo",
+            "monitor": "Monitor de estado",
+            "entrenamiento": "Rango",
+            "contactos": "Conozco a un tipo…"
+          }
+        }
+      },
+      "REGLAS": {
+        "rafagaSA": {
+          "base": "Regla de John Woo",
+          "hardboiled": "Regla de John Woo",
+          "yakuza": "Regla de John Woo",
+          "desc": "Tantos disparos semiautomáticos como tu Disparar; cada disparo tras el primero +1 a la Dificultad."
+        },
+        "multiCaC": {
+          "base": "Regla de Jackie Chan",
+          "hardboiled": "Regla de Jackie Chan",
+          "yakuza": "Regla de Jackie Chan",
+          "desc": "Tantos ataques cuerpo a cuerpo como la mitad de tu Luchar (redondeando arriba); +1 a la Dificultad tras el primero."
+        },
+        "dosArmas": {
+          "base": "Regla de Chow Yun Fat",
+          "hardboiled": "Regla de Chow Yun Fat",
+          "yakuza": "Regla de Chow Yun Fat",
+          "desc": "Dos armas cortas a la vez: una sola tirada y +2D al daño del arma que más cause."
+        },
+        "recargaTeatral": {
+          "base": "Regla de Johnny Wong",
+          "hardboiled": "Regla de Johnny Wong",
+          "yakuza": "Regla de Johnny Wong",
+          "desc": "Imita el ruido de la escopeta de corredera mientras finges recargar: +1D al siguiente disparo."
+        },
+        "noEsTanGrave": {
+          "base": "Regla de Tsui Hark",
+          "hardboiled": "Regla de Tsui Hark",
+          "yakuza": "Regla de «Beat» Takeshi",
+          "desc": "Sustituye «No es tan grave como parece»: 1 Drama cancela todo el daño menos 1, que el Blindaje no absorbe."
+        },
+        "fueraDeCamara": {
+          "base": "Regla de Ringo Lam",
+          "hardboiled": "Regla de Ringo Lam",
+          "yakuza": "Regla de Takashi Miike",
+          "desc": "Se recarga fuera de cámara: no se cuenta la munición. El DJ puede pagar 1 Drama para dejar un arma sin balas."
+        },
+        "estres": {
+          "base": "A la deriva: estrés y trauma",
+          "hardboiled": "A la deriva: estrés y trauma",
+          "yakuza": "A la deriva: estrés y trauma",
+          "desc": "Monitor de Estrés, crisis, chequeos de Trauma y patologías de estrés postraumático."
+        }
+      },
+      "CAPACIDADES": {
+        "acechar": {
+          "label": "Acechar"
+        },
+        "conocer": {
+          "label": "Conocer"
+        },
+        "construir": {
+          "label": "Construir"
+        },
+        "detectar": {
+          "label": "Detectar"
+        },
+        "disparar": {
+          "label": "Disparar"
+        },
+        "esforzarse": {
+          "label": "Esforzarse"
+        },
+        "hackear": {
+          "label": "Hackear"
+        },
+        "luchar": {
+          "label": "Luchar"
+        },
+        "moverse": {
+          "label": "Moverse"
+        },
+        "operar": {
+          "label": "Operar"
+        },
+        "persuadir": {
+          "label": "Persuadir"
+        },
+        "tratar": {
+          "label": "Tratar"
+        }
+      },
+      "ESTIMACION": {
+        "0": "Incompetente",
+        "1": "Novato",
+        "2": "Profesional",
+        "3": "Experto",
+        "4": "Maestro",
+        "5": "Gran Maestro"
+      },
+      "DIFICULTADES": {
+        "0": {
+          "label": "Muy fácil"
+        },
+        "1": {
+          "label": "Fácil"
+        },
+        "2": {
+          "label": "Normal"
+        },
+        "3": {
+          "label": "Difícil"
+        },
+        "4": {
+          "label": "Muy difícil"
+        },
+        "5": {
+          "label": "Prácticamente imposible"
+        }
+      },
+      "ALCANCES": {
+        "bocajarro": {
+          "label": "Bocajarro"
+        },
+        "corto": {
+          "label": "Corto"
+        },
+        "medio": {
+          "label": "Medio"
+        },
+        "largo": {
+          "label": "Largo"
+        },
+        "extremo": {
+          "label": "Extremo"
+        }
+      },
+      "TIPOS_ARMA": {
+        "desarmado": {
+          "label": "Desarmado"
+        },
+        "cac": {
+          "label": "Cuerpo a cuerpo"
+        },
+        "arrojadiza": {
+          "label": "Arrojadiza"
+        },
+        "tiro": {
+          "label": "Arco / ballesta"
+        },
+        "corta": {
+          "label": "Pistola / revólver"
+        },
+        "subfusil": {
+          "label": "Subfusil"
+        },
+        "escopeta": {
+          "label": "Escopeta"
+        },
+        "fusil": {
+          "label": "Fusil"
+        },
+        "francotirador": {
+          "label": "Fusil de francotirador"
+        },
+        "ametralladora": {
+          "label": "Ametralladora"
+        },
+        "lanzagranadas": {
+          "label": "Lanzagranadas"
+        },
+        "pesada": {
+          "label": "Arma pesada"
+        },
+        "granada": {
+          "label": "Granada"
+        },
+        "explosivo": {
+          "label": "Explosivo / mina"
+        },
+        "vehiculo": {
+          "label": "Arma de vehículo"
+        }
+      },
+      "EFECTOS": {
+        "impulsoMoral": {
+          "label": "Impulso de moral",
+          "desc": "−1 a la Dificultad de tu próxima RlS en esta escena."
+        },
+        "danoCritico": {
+          "label": "Daño crítico",
+          "desc": "+1D de daño."
+        },
+        "refuerzoDramatico": {
+          "label": "Refuerzo dramático",
+          "desc": "Ganas 1 punto de Drama."
+        },
+        "agarrar": {
+          "label": "Agarrar",
+          "desc": "No puede alejarse de quien lo sujeta ni usar objetos a dos manos."
+        },
+        "aturdir": {
+          "label": "Aturdir",
+          "desc": "Aturdido 1d6 asaltos: +2 a la Dificultad de todo."
+        },
+        "cegar": {
+          "label": "Cegar",
+          "desc": "+2 a la Dificultad de lo que necesite la vista."
+        },
+        "derribar": {
+          "label": "Derribar",
+          "desc": "Al suelo o empujado hasta dos metros."
+        },
+        "desarmar": {
+          "label": "Desarmar",
+          "desc": "Le quitas el arma; con un segundo punto te la quedas."
+        },
+        "destrozar": {
+          "label": "Destrozar",
+          "desc": "Elimina 1 punto de Blindaje o cobertura del blanco."
+        },
+        "desjarretar": {
+          "label": "Desjarretar",
+          "desc": "+2 a la Dificultad de Moverse (o −1 Velocidad a un vehículo)."
+        },
+        "hemorragia": {
+          "label": "Hemorragia",
+          "desc": "1 punto de daño sin Blindaje cada cinco asaltos."
+        },
+        "incendiar": {
+          "label": "Incendiar",
+          "desc": "1 punto de daño sin Blindaje cada dos asaltos."
+        },
+        "luxar": {
+          "label": "Luxar",
+          "desc": "Agarra y además causa el daño desarmado habitual."
+        },
+        "puntoDebil": {
+          "label": "Punto débil",
+          "desc": "El ataque ignora el Blindaje."
+        },
+        "puntoVital": {
+          "label": "Punto vital",
+          "desc": "+4D de daño."
+        },
+        "tullir": {
+          "label": "Tullir",
+          "desc": "Un brazo inutilizado: +2 a lo que requiera ambos brazos."
+        }
+      },
+      "LOCALIZACIONES": {
+        "_": {
+          "label": "Sin localizar"
+        },
+        "cabeza": {
+          "label": "Cabeza"
+        },
+        "brazo": {
+          "label": "Brazo"
+        },
+        "pierna": {
+          "label": "Pierna"
+        },
+        "torso": {
+          "label": "Torso"
+        },
+        "puntoDebil": {
+          "label": "Punto débil"
+        }
+      },
+      "COBERTURAS": {
+        "0": "Sin cobertura",
+        "1": "1/4 de cuerpo (+1)",
+        "3": "3/4 de cuerpo (+3)"
+      },
+      "VISIBILIDAD": {
+        "0": "Diurna / bien iluminado",
+        "1": "Penumbra, humo, niebla (+1)",
+        "2": "Oscuridad, humo denso (+2)"
+      },
+      "MOV_TIRADOR": {
+        "0": "Tirador quieto",
+        "2": "Caminando o en vehículo (+2)",
+        "3": "A la carrera (+3)"
+      },
+      "TAMANOS": {
+        "0": "Humano o mayor",
+        "1": "Menor de 1 m (+1)",
+        "2": "Menor de 50 cm (+2)",
+        "3": "Menor de 10 cm (+3)",
+        "4": "Menor de 2 cm (+4)"
+      },
+      "MONITOR": {
+        "0": {
+          "label": "Sano",
+          "corto": "Sano"
+        },
+        "1": {
+          "label": "Sano"
+        },
+        "2": {
+          "label": "Sano"
+        },
+        "3": {
+          "label": "Sano"
+        },
+        "4": {
+          "label": "Herido",
+          "corto": "Herido"
+        },
+        "5": {
+          "label": "Herido grave",
+          "corto": "Grave"
+        },
+        "6": {
+          "label": "Incapacitado"
+        },
+        "7": {
+          "label": "Muerto",
+          "corto": "Muerto"
+        }
+      },
+      "MONITOR_ESTRES": {
+        "0": {
+          "label": "Tranquilo",
+          "corto": "Tranquilo"
+        },
+        "1": {
+          "label": "Tranquilo"
+        },
+        "2": {
+          "label": "Tranquilo"
+        },
+        "3": {
+          "label": "Tranquilo"
+        },
+        "4": {
+          "label": "Inquieto",
+          "corto": "Inquieto"
+        },
+        "5": {
+          "label": "Inquieto"
+        },
+        "6": {
+          "label": "Nervioso",
+          "corto": "Nerv."
+        },
+        "7": {
+          "label": "Crisis",
+          "corto": "Crisis"
+        }
+      },
+      "ESTADOS_SALUD": {
+        "0": {
+          "label": "Sano"
+        },
+        "5": {
+          "label": "Herido"
+        },
+        "6": {
+          "label": "Herido grave"
+        },
+        "7": {
+          "label": "Incapacitado"
+        },
+        "8": {
+          "label": "Muerto"
+        }
+      },
+      "CURACION": {
+        "sano": "1 día",
+        "herido": "2 días",
+        "grave": "4 días",
+        "incapacitado": "8 días"
+      },
+      "RECUPERA_ESTRES": {
+        "nervioso": "1 día"
+      },
+      "TIPOS_VEHICULO": {
+        "terrestre": "Terrestre",
+        "acuatico": "Acuático",
+        "aereo": "Aéreo"
+      },
+      "ESTADOS_VEHICULO": {
+        "0": {
+          "corto": "Leve",
+          "label": "Daños leves",
+          "desc": "−1 Velocidad y Blindaje"
+        },
+        "1": {
+          "corto": "Grave",
+          "label": "Daños graves",
+          "desc": "−2 Velocidad y Blindaje"
+        },
+        "2": {
+          "corto": "Inmóvil",
+          "label": "Inmovilizado",
+          "desc": "Se detiene y no arranca"
+        },
+        "3": {
+          "corto": "Destr.",
+          "label": "Destruido",
+          "desc": "Irreparable"
+        }
+      },
+      "MOD_TERRENO": {
+        "0": "Carretera, llano",
+        "1": "Pista forestal (+1)",
+        "2": "Terreno agreste (+2)",
+        "3": "Campo a través (+3)"
+      },
+      "MOD_TRAFICO": {
+        "0": "Sin tráfico",
+        "1": "Moderado (+1)",
+        "2": "Denso (+2)",
+        "3": "Muy denso (+3)"
+      },
+      "MOD_VISIBILIDAD_V": {
+        "0": "Buena",
+        "1": "Mala (+1)",
+        "2": "Muy mala (+2)",
+        "3": "Sin visibilidad (+3)"
+      },
+      "MOD_CLIMA": {
+        "0": "Despejado",
+        "1": "Tormenta (+1)",
+        "2": "Tormenta tropical (+2)",
+        "3": "Huracán (+3)"
+      },
+      "MANIOBRAS": {
+        "perseguir": {
+          "label": "Perseguir",
+          "desc": "Reduce la Distancia un escalón."
+        },
+        "evadir": {
+          "label": "Evadir",
+          "desc": "Aumenta la Distancia un escalón."
+        },
+        "adelantar": {
+          "label": "Adelantar",
+          "desc": "Ponerse en paralelo o rebasar."
+        },
+        "empujar": {
+          "label": "Empujar",
+          "desc": "Sacar al rival de la vía; ambos sufren 1D/2."
+        },
+        "cerrar": {
+          "label": "Cerrar el paso",
+          "desc": "Obliga a detenerse o accidentarse."
+        },
+        "cola": {
+          "label": "Ponerse a la cola",
+          "desc": "Posición de tiro ventajosa."
+        },
+        "zafarse": {
+          "label": "Zafarse",
+          "desc": "Quitarse a quien está a tu cola."
+        },
+        "fijar": {
+          "label": "Fijar blanco",
+          "desc": "+2 si el blanco tiene contramedidas."
+        }
+      },
+      "DISTANCIAS": {
+        "0": {
+          "label": "Corta"
+        },
+        "1": {
+          "label": "Media",
+          "desc": "unas decenas de metros"
+        },
+        "2": {
+          "label": "Larga",
+          "desc": "un centenar de metros"
+        },
+        "3": {
+          "label": "Extrema",
+          "desc": "varios cientos de metros"
+        }
+      },
+      "TABLA_MOTIVACIONES": {
+        "base": {
+          "1": {
+            "2": "Sentido del deber"
+          },
+          "2": {
+            "2": "Ansia de emociones"
+          },
+          "3": {
+            "2": "Sentido de la justicia"
+          },
+          "6": {
+            "2": "Ansia de violencia"
+          }
+        },
+        "cine": {
+          "0": {
+            "2": "Lealtad (a una persona o grupo)"
+          },
+          "2": {
+            "2": "Ansia de emociones"
+          },
+          "3": {
+            "2": "Sentido de la justicia"
+          },
+          "6": {
+            "2": "Ansia de violencia"
+          }
+        }
+      },
+      "KAG_MODALIDAD": {
+        "generalista": {
+          "label": "Generalista",
+          "desc": "Nivel 2"
+        },
+        "concentrado": {
+          "label": "Concentrado",
+          "desc": "Nivel 1 con tres Capacidades a 3"
+        },
+        "especialista": {
+          "label": "Especialista",
+          "desc": "Nivel 1 con una Capacidad a 4"
+        }
+      },
+      "KAG_TABLAS": {
+        "deQue": {
+          "label": "¿De qué lo conoces?",
+          "filas": {
+            "0": "Os criasteis juntos.",
+            "1": "Estudiasteis juntos.",
+            "2": "Habéis trabajado juntos.",
+            "3": "Tuvisteis una relación personal (amistad o romance).",
+            "4": "Es amigo de un amigo.",
+            "5": "Sale con una de tus exparejas."
+          }
+        },
+        "relacion": {
+          "label": "¿Cómo es vuestra relación?",
+          "filas": {
+            "0": "Muy mala: acabaréis a golpes.",
+            "1": "Mala: no podéis compartir sala sin discutir.",
+            "2": "Regular: os toleráis entre pullas.",
+            "3": "Buena: os caéis bien.",
+            "4": "Muy buena: amistad o algo más íntimo.",
+            "5": "Uña y carne."
+          }
+        },
+        "ultimaVez": {
+          "label": "¿Cómo acabó la última vez?",
+          "filas": {
+            "0": "Muy mal: acabó en muy malos términos.",
+            "1": "Mal: la cosa no fue bien.",
+            "2": "Normal: ni más ni menos.",
+            "3": "Bien: os despedisteis en sintonía.",
+            "4": "Muy bien: algo para recordar.",
+            "5": "Especialmente bien: conectasteis de verdad."
+          }
+        },
+        "obligado": {
+          "label": "¿Quién está obligado?",
+          "filas": {
+            "0": "Le debes una muy gorda: sacrificó algo por ti.",
+            "1": "Le debes una.",
+            "2": "Estáis en paz.",
+            "3": "Te debe una.",
+            "4": "Te debe una muy gorda: sacrificaste algo por él.",
+            "5": "¿Quién lleva la cuenta?"
+          }
+        },
+        "quePuede": {
+          "label": "¿Qué puede hacer por ti?",
+          "filas": {
+            "0": "Lo hará, pero pedirá algo muy importante o peligroso a cambio.",
+            "1": "Lo hará, pero necesita garantías, compensación, información o tiempo.",
+            "2": "Puede, pero no quiere: tendrás que convencerle.",
+            "3": "No está seguro de poder, pero lo intentará.",
+            "4": "Lo hará. Sin preguntas.",
+            "5": "Lo hará, pero te pedirá algo personal o complicado."
+          }
+        }
+      },
+      "SITUACIONES_ESTRES": {
+        "0": {
+          "label": "Actuar contra la propia moralidad"
+        },
+        "1": {
+          "label": "El plan se ha ido al garete"
+        },
+        "2": {
+          "label": "Matar a sangre fría"
+        },
+        "3": {
+          "label": "Participar en una masacre"
+        },
+        "4": {
+          "label": "Ser humillado"
+        },
+        "5": {
+          "label": "Ser herido en combate"
+        },
+        "6": {
+          "label": "Ser torturado"
+        },
+        "7": {
+          "label": "Situación de vida o muerte"
+        },
+        "8": {
+          "label": "Situación anormal, sobrenatural o alienígena"
+        },
+        "9": {
+          "label": "Contemplar un horror cósmico"
+        },
+        "10": {
+          "label": "Ver morir a un compañero en combate"
+        },
+        "11": {
+          "label": "Ver a un compañero herido de gravedad"
+        },
+        "12": {
+          "label": "Ver morir a un ser querido"
+        }
+      },
+      "TABLA_CRISIS": {
+        "0": {
+          "label": "Catatonia",
+          "desc": "Rígido y paralizado por el terror durante 1d6 minutos."
+        },
+        "1": {
+          "label": "Desmayo",
+          "desc": "Pierde el sentido 1d6 minutos. Si al despertar la causa sigue ahí, nueva crisis."
+        },
+        "2": {
+          "label": "Histeria",
+          "desc": "Grita, llora o ríe sin control durante 1d6 minutos; no puede hacer otra cosa."
+        },
+        "3": {
+          "label": "Huida",
+          "desc": "Escapa por la vía más directa, sin medir el peligro, durante 1d6 minutos. Acorralado: repite la tabla."
+        },
+        "4": {
+          "label": "Furia",
+          "desc": "Ataca salvajemente la causa hasta que desaparezca o pasen 1d6 minutos."
+        },
+        "5": {
+          "label": "Delirio",
+          "desc": "Durante 1d6 minutos actúa como si la causa no existiera, con peligro evidente."
+        }
+      },
+      "PATOLOGIAS": {
+        "0": {
+          "label": "Ansiedad libre flotante"
+        },
+        "1": {
+          "label": "Depresión"
+        },
+        "2": {
+          "label": "Paranoia"
+        },
+        "3": {
+          "label": "Amnesia / Delirios"
+        },
+        "4": {
+          "label": "Fobia"
+        },
+        "5": {
+          "label": "Fatiga crónica"
+        }
+      },
+      "GRADOS": {
+        "leve": {
+          "label": "Leve"
+        },
+        "moderado": {
+          "label": "Moderado"
+        },
+        "agudo": {
+          "label": "Agudo",
+          "duracion": "1d6 días",
+          "unidad": "días"
+        }
+      },
+      "ESTADOS": {
+        "0": {
+          "name": "Aturdido"
+        },
+        "1": {
+          "name": "Agarrado"
+        },
+        "2": {
+          "name": "Cegado"
+        },
+        "3": {
+          "name": "Derribado"
+        },
+        "4": {
+          "name": "Desjarretado"
+        },
+        "5": {
+          "name": "Tullido"
+        },
+        "6": {
+          "name": "Hemorragia"
+        },
+        "7": {
+          "name": "Incendiado"
+        },
+        "8": {
+          "name": "Apuntando"
+        },
+        "10": {
+          "name": "Incapacitado"
+        },
+        "11": {
+          "name": "Muerto"
+        },
+        "12": {
+          "name": "Crisis"
+        }
+      },
+      "_": {
+        "HermanosDeSangre": "Hermanos de Sangre"
+      },
+      "FASES": {
+        "basico": {
+          "label": "Entrenamiento básico"
+        },
+        "avanzado": {
+          "label": "Entrenamiento avanzado"
+        },
+        "civil": {
+          "label": "Vida civil"
+        }
+      },
+      "CLAVES": {
+        "1": {
+          "label": "Duro: Blindaje 1 si no llevas"
+        },
+        "2": {
+          "label": "Protección: +1 al Blindaje que lleves"
+        },
+        "3": {
+          "label": "Artes marciales / Puños de acero: desarmado sin dividir"
+        },
+        "4": {
+          "label": "Tirador letal: Punto vital con armas de fuego"
+        },
+        "5": {
+          "label": "Pistolero: +1 RlS y +1D con pistolas y revólveres"
+        },
+        "6": {
+          "label": "El camino de la espada: +1 RlS y +1D con espadas japonesas"
+        },
+        "7": {
+          "label": "Matar en silencio: Punto vital en ataques sigilosos"
+        },
+        "8": {
+          "label": "Paciencia: apuntar hasta 5 asaltos"
+        },
+        "9": {
+          "label": "Amigos en todas partes / Contactos en el infierno: KAG +2"
+        },
+        "10": {
+          "label": "De cabeza sin pensar: Reacción +3"
+        },
+        "11": {
+          "label": "Furia: +2 a tu siguiente ataque tras sufrir daño"
+        },
+        "12": {
+          "label": "Aprovechar la cobertura: +2 a quien te ataque a cubierto"
+        },
+        "13": {
+          "label": "Conductor experto / Sacar el máximo: +1 Velocidad"
+        },
+        "14": {
+          "label": "Conducción de combate: +1 Estructura"
+        },
+        "15": {
+          "label": "Experto en evasión: −2 al huir a pie (persecuciones)"
+        },
+        "16": {
+          "label": "Parkour extremo: −1 en persecuciones a pie"
+        },
+        "17": {
+          "label": "Contención: mitad de daño en accidentes"
+        },
+        "18": {
+          "label": "Mecánico experto: −2 y mitad de tiempo al reparar"
+        },
+        "19": {
+          "label": "Sanitario experto: primeros auxilios mejorados"
+        },
+        "20": {
+          "label": "Quédate conmigo: resucitar a un caído"
+        },
+        "21": {
+          "label": "En la línea de fuego: interponerse por 1 Drama"
+        }
+      }
+    }
+  }
 }

@@ -1,14 +1,14 @@
 {{!-- Ficha del juego base: puesto de mando. Imagen de cámara en el centro, datos a los lados y armas abajo. --}}
 <div class="hds-drop hds-marco hds-mando">
   {{#if sinCrear}}
-  <aside class="hds-aviso-crear"><p>Personaje sin alistar.</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> Reclutamiento</button></aside>
+  <aside class="hds-aviso-crear"><p>{{localize "hermanos-de-sangre.UI.PersonajeSinAlistar"}}</p><button type="button" data-action="reclutar"><i class="fa-solid fa-user-plus"></i> {{localize "hermanos-de-sangre.UI.Reclutamiento"}}</button></aside>
   {{/if}}
   <div class="hds-cuerpo">
     <div class="pj-barra">{{> hds-nav}}<span class="pj-marca">{{amb.label}}</span></div>
     <div class="hds-paneles">
       <section class="hds-tab pj-ficha {{tab.ficha}}" data-group="primary" data-tab="ficha">
         <div class="pj-alto">
-          <figure class="pj-camara {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="Cambiar retrato"><img src="{{retrato}}" alt="{{actor.name}}"><span class="pj-visor" aria-hidden="true"></span></figure>
+          <figure class="pj-camara {{#if retratoIcono}}icono{{/if}}" data-action="imagen" data-tooltip="{{localize "hermanos-de-sangre.UI.CambiarRetrato"}}"><img src="{{retrato}}" alt="{{actor.name}}"><span class="pj-visor" aria-hidden="true"></span></figure>
 
           <div class="pj-izquierda">
             {{> hds-pj-capacidades}}

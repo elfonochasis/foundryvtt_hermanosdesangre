@@ -3,6 +3,7 @@ import { reglaActiva, nombreRegla } from "../ambientaciones.mjs";
 import { lanzar, valorDano, caraDado, resolver, hablante, obtenerActor, obtenerActorSync, flags, fmt } from "./motor.mjs";
 import { tarjetaRlS } from "./rls.mjs";
 import { renderizar, DialogV2, datosForm, raizDialogo, aviso, comoGM, registrarAccionGM, html } from "../util.mjs";
+import { t as tr } from "../i18n.mjs";
 
 /* -------------------------------------------------------------------------- */
 /*  Actualizar tarjetas (el autor, o el DJ por socket)                         */
@@ -36,7 +37,7 @@ async function dialogoEfectos(datos, fila, titulo) {
     classes: ["hds", "hds-dialogo", `tema-${datos.tema}`],
     position: { width: 440 },
     content, rejectClose: false,
-    buttons: [{ action: "ok", label: datos.ataque ? "Tirar daño" : "Aplicar", icon: "fa-solid fa-check", default: true, callback: (ev, btn) => datosForm(btn.form) }],
+    buttons: [{ action: "ok", label: datos.ataque ? tr("hermanos-de-sangre.UI.TirarDano") : tr("hermanos-de-sangre.UI.Aplicar"), icon: "fa-solid fa-check", default: true, callback: (ev, btn) => datosForm(btn.form) }],
     render: (event, arg2) => {
       const root = raizDialogo(event, arg2);
       const form = root?.querySelector("form");
@@ -64,7 +65,7 @@ export async function tirarDanoDesde(message, i) {
   const actor = await obtenerActor(datos.actor);
   let elegidos = {};
   if (fila.efectos > 0) {
-    const f = await dialogoEfectos(datos, fila, `Efectos · ${datos.ataque.nombre}`);
+    const f = await dialogoEfectos(datos, fila, tr("hermanos-de-sangre.UI.EfectosNombre", { nombre: datos.ataque.nombre }));
     if (!f || f === "ok") return;
     elegidos = Object.fromEntries(Object.entries(f).filter(([k, v]) => k.startsWith("ef-") && Number(v) > 0).map(([k, v]) => [k.slice(3), Number(v)]));
   }
@@ -72,9 +73,9 @@ export async function tirarDanoDesde(message, i) {
   const desglose = [{ label: at.nombre, d: at.dano }];
   let n = at.dano;
   for (const e of at.extras) { n += e.d; desglose.push(e); }
-  if (elegidos.danoCritico) { n += elegidos.danoCritico; desglose.push({ label: `Daño crítico ×${elegidos.danoCritico}`, d: elegidos.danoCritico }); }
+  if (elegidos.danoCritico) { n += elegidos.danoCritico; desglose.push({ label: tr("hermanos-de-sangre.UI.DanoCriticoDanocritico", { danoCritico: elegidos.danoCritico }), d: elegidos.danoCritico }); }
   const vital = (elegidos.puntoVital ?? 0) + at.gratis.filter(g => g.id === "puntoVital").length;
-  if (vital) { n += vital * 4; desglose.push({ label: `Punto vital ×${vital}${at.gratis.length ? " (" + at.gratis.map(g => g.label).join(", ") + ")" : ""}`, d: vital * 4 }); }
+  if (vital) { n += vital * 4; desglose.push({ label: tr("hermanos-de-sangre.UI.PuntoVitalVitalP", { vital, p: at.gratis.length ? " (" + at.gratis.map(g => g.label).join(", ") + ")" : "" }), d: vital * 4 }); }
   const estados = Object.keys(elegidos).filter(k => EFECTOS[k]?.estado).map(k => k);
   if (at.aturdeAuto && !estados.includes("aturdir")) estados.push("aturdir");
   const ignorarBlindaje = !!elegidos.puntoDebil;
@@ -129,7 +130,7 @@ export async function usarEfectosDesde(message, i) {
   const fila = datos.filas[i];
   const actor = await obtenerActor(datos.actor);
   if (!actor || !fila?.efectos) return;
-  const f = await dialogoEfectos(datos, fila, "Puntos de Efecto");
+  const f = await dialogoEfectos(datos, fila, tr("hermanos-de-sangre.UI.PuntosDeEfecto2"));
   if (!f || f === "ok") return;
   const imp = Number(f["ef-impulsoMoral"]) || 0, ref = Number(f["ef-refuerzoDramatico"]) || 0;
   const upd = {};
@@ -137,7 +138,7 @@ export async function usarEfectosDesde(message, i) {
   if (ref && actor.type === "personaje") upd["system.drama.value"] = Math.min(3, actor.system.drama.value + ref);
   if (Object.keys(upd).length) await actor.update(upd);
   datos.filas[i].efectosUsados = true;
-  datos.filas[i].efectosNota = [imp ? `Impulso de moral ×${imp}` : "", ref ? `Refuerzo dramático ×${ref}` : ""].filter(Boolean).join(" · ");
+  datos.filas[i].efectosNota = [imp ? tr("hermanos-de-sangre.UI.ImpulsoDeMoralImp", { imp }) : "", ref ? tr("hermanos-de-sangre.UI.RefuerzoDramaticoRef", { ref }) : ""].filter(Boolean).join(" · ");
   await actualizarTarjeta(message, datos);
 }
 
@@ -148,10 +149,10 @@ export async function usarEfectosDesde(message, i) {
 export async function repetirConDrama(message, fila, indices) {
   const datos = foundry.utils.deepClone(flags(message));
   const actor = await obtenerActor(datos.actor);
-  if (!actor || actor.type !== "personaje") return aviso("Solo los PJ tienen puntos de Drama.", "warn");
-  if (!indices.length) return aviso("Selecciona primero los dados que quieres repetir.", "info");
+  if (!actor || actor.type !== "personaje") return aviso(tr("hermanos-de-sangre.UI.SoloLosPjTienenPuntosDe"), "warn");
+  if (!indices.length) return aviso(tr("hermanos-de-sangre.UI.SeleccionaPrimeroLosDadosQueQuieres"), "info");
   const coste = indices.length;
-  if (actor.system.drama.value < coste) return aviso(`No tienes Drama suficiente (${actor.system.drama.value}/${coste}).`, "warn");
+  if (actor.system.drama.value < coste) return aviso(tr("hermanos-de-sangre.UI.NoTienesDramaSuficienteValueCoste", { value: actor.system.drama.value, coste }), "warn");
   const { dados: nuevos } = await lanzar(coste, { mostrar: true });
   if (datos.tipo === "rls") {
     const f = datos.filas[fila];
@@ -162,7 +163,7 @@ export async function repetirConDrama(message, fila, indices) {
     const apoyo = f.efectos > f.seises && f.exito;
     Object.assign(f, res, { efectos: res.seises + (res.exito && apoyo ? 1 : 0), drama: (f.drama ?? 0) + coste, antes });
   } else if (datos.tipo === "dano") {
-    if (Object.keys(datos.aplicados ?? {}).length) return aviso("El daño ya se ha aplicado.", "warn");
+    if (Object.keys(datos.aplicados ?? {}).length) return aviso(tr("hermanos-de-sangre.UI.ElDanoYaSeHaAplicado"), "warn");
     indices.forEach((idx, k) => { datos.dados[idx] = nuevos[k]; });
     calcularValor(datos);
     datos.drama = (datos.drama ?? 0) + coste;
@@ -200,7 +201,7 @@ export async function aplicarDanoDesde(message, uuid) {
 
 export async function aplicarDanoSeleccionados(message) {
   const tokens = canvas.tokens?.controlled ?? [];
-  if (!tokens.length) return aviso("Selecciona uno o más tokens.", "info");
+  if (!tokens.length) return aviso(tr("hermanos-de-sangre.UI.SeleccionaUnoOMasTokens"), "info");
   for (const t of tokens) await aplicarDanoDesde(message, t.document.uuid);
 }
 
@@ -208,10 +209,10 @@ export async function aplicarDanoSeleccionados(message) {
 export async function interponerse(message) {
   const d = foundry.utils.deepClone(flags(message));
   const yo = game.user.character ?? canvas.tokens?.controlled[0]?.actor;
-  if (!yo || !yo.system.claves?.has("enLaLineaDeFuego")) return aviso("Tu personaje necesita la Habilidad «En la línea de fuego».", "warn");
-  if (yo.system.drama.value < 1) return aviso("Necesitas 1 punto de Drama.", "warn");
+  if (!yo || !yo.system.claves?.has("enLaLineaDeFuego")) return aviso(tr("hermanos-de-sangre.UI.TuPersonajeNecesitaLaHabilidadEn"), "warn");
+  if (yo.system.drama.value < 1) return aviso(tr("hermanos-de-sangre.UI.Necesitas1PuntoDeDrama"), "warn");
   await yo.update({ "system.drama.value": yo.system.drama.value - 1 });
-  await yo.recibirDano(Math.max(0, d.valor - 1), { ignorarBlindaje: d.ignorarBlindaje, estados: d.estados, fuente: `${d.nombre} (se interpone)` });
+  await yo.recibirDano(Math.max(0, d.valor - 1), { ignorarBlindaje: d.ignorarBlindaje, estados: d.estados, fuente: tr("hermanos-de-sangre.UI.NombreSeInterpone", { nombre: d.nombre }) });
   d.interceptado = yo.name;
   for (const o of d.objetivos ?? []) d.aplicados[o.uuid] = true;
   await actualizarTarjeta(message, d);
@@ -240,7 +241,7 @@ export async function noEsTanGrave(message) {
   const actor = await obtenerActor(d.actor);
   if (!actor || actor.type !== "personaje") return;
   const drama = actor.system.drama.value;
-  if (drama < 1) return aviso("No te queda Drama.", "warn");
+  if (drama < 1) return aviso(tr("hermanos-de-sangre.UI.NoTeQuedaDrama"), "warn");
   const sufrido = d.antes - d.despues;
   if (sufrido <= 0) return;
   let cancelar, gasto;
@@ -252,20 +253,20 @@ export async function noEsTanGrave(message) {
     const nuevo = Math.clamp(d.antes - restante, 0, 8);
     await actor.update({ "system.salud.value": nuevo, "system.drama.value": drama - gasto });
     d.despues = nuevo;
-    d.nota = `${nombreRegla("noEsTanGrave")}: solo 1 punto de daño, imposible de absorber.`;
+    d.nota = tr("hermanos-de-sangre.UI.PSolo1PuntoDeDano", { p: nombreRegla("noEsTanGrave") });
   } else {
     const max = Math.min(drama, sufrido);
     const n = max === 1 ? 1 : await DialogV2().wait({
-      window: { title: "No es tan grave como parece…" }, classes: ["hds", "hds-dialogo"], rejectClose: false,
-      content: `<p>¿Cuántos puntos de Daño cancelas? (1 Drama por punto)</p><input type="number" name="n" value="${max}" min="1" max="${max}">`,
-      buttons: [{ action: "ok", label: "Cancelar daño", default: true, callback: (e, b) => Math.clamp(Number(b.form.elements.n.value) || 1, 1, max) }]
+      window: { title: tr("hermanos-de-sangre.UI.NoEsTanGraveComoParece") }, classes: ["hds", "hds-dialogo"], rejectClose: false,
+      content: `<p>${tr("hermanos-de-sangre.UI.CuantosPuntosDeDanoCancelas1")}</p><input type="number" name="n" value="${max}" min="1" max="${max}">`,
+      buttons: [{ action: "ok", label: tr("hermanos-de-sangre.UI.CancelarDano"), default: true, callback: (e, b) => Math.clamp(Number(b.form.elements.n.value) || 1, 1, max) }]
     });
     if (!Number.isFinite(n)) return;
     gasto = n; cancelar = n;
     const nuevo = Math.min(8, d.despues + n);
     await actor.update({ "system.salud.value": nuevo, "system.drama.value": drama - n });
     d.despues = nuevo;
-    d.nota = `No es tan grave como parece: −${n} punto${n > 1 ? "s" : ""} de Daño (${n} Drama).`;
+    d.nota = tr("hermanos-de-sangre.UI.NoEsTanGraveComoParece2", { n, p: n > 1 ? "s" : "", n2: n });
   }
   d.drama = true;
   await actualizarTarjeta(message, d);

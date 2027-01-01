@@ -26,8 +26,9 @@ import { pedirEstres, sumarEstres } from "./estres.mjs";
 import { generarContacto } from "./apps/kag.mjs";
 import { Reclutamiento } from "./apps/reclutamiento.mjs";
 import { registrarSoporte } from "./soporte.mjs";
+import { t as tr, D } from "./i18n.mjs";
 
-registrarSoporte({ id: "hermanos-de-sangre", tipo: "system", titulo: "Hermanos de Sangre", repo: "https://github.com/elfonochasis/foundryvtt_hermanosdesangre" });
+registrarSoporte({ id: "hermanos-de-sangre", tipo: "system", titulo: D("hermanos-de-sangre.Datos._.HermanosDeSangre", "Hermanos de Sangre"), repo: "https://github.com/elfonochasis/foundryvtt_hermanosdesangre" });
 
 Hooks.once("init", () => {
   console.log(`${SYS} | Iniciando Hermanos de Sangre`);
@@ -54,10 +55,10 @@ Hooks.once("init", () => {
   const DSC = foundry.applications?.apps?.DocumentSheetConfig ?? globalThis.DocumentSheetConfig;
   try { DSC.unregisterSheet(Actor, "core", foundry.appv1?.sheets?.ActorSheet ?? globalThis.ActorSheet); } catch { /* sin hoja core */ }
   try { DSC.unregisterSheet(Item, "core", foundry.appv1?.sheets?.ItemSheet ?? globalThis.ItemSheet); } catch { /* sin hoja core */ }
-  DSC.registerSheet(Actor, SYS, HojaPersonaje, { types: ["personaje"], makeDefault: true, label: "Hoja de personaje (HdS)" });
-  DSC.registerSheet(Actor, SYS, HojaPnj, { types: ["pnj"], makeDefault: true, label: "Hoja de PNJ (HdS)" });
-  DSC.registerSheet(Actor, SYS, HojaVehiculo, { types: ["vehiculo"], makeDefault: true, label: "Hoja de vehículo (HdS)" });
-  DSC.registerSheet(Item, SYS, HojaItem, { makeDefault: true, label: "Objeto (HdS)" });
+  DSC.registerSheet(Actor, SYS, HojaPersonaje, { types: ["personaje"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDePersonajeHds") });
+  DSC.registerSheet(Actor, SYS, HojaPnj, { types: ["pnj"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDePnjHds") });
+  DSC.registerSheet(Actor, SYS, HojaVehiculo, { types: ["vehiculo"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDeVehiculoHds") });
+  DSC.registerSheet(Item, SYS, HojaItem, { makeDefault: true, label: tr("hermanos-de-sangre.UI.ObjetoHds") });
 
   registrarHelpers();
   const cargar = foundry.applications?.handlebars?.loadTemplates ?? globalThis.loadTemplates;
@@ -73,7 +74,7 @@ Hooks.once("init", () => {
     /** RlS de una Capacidad desde una macro (actor del token seleccionado o asignado). */
     tirar: (cap, opts = {}) => {
       const actor = canvas.tokens?.controlled[0]?.actor ?? game.user.character;
-      if (!actor) return aviso("Selecciona un token o asigna un personaje.", "warn");
+      if (!actor) return aviso(tr("hermanos-de-sangre.UI.SeleccionaUnTokenOAsignaUn"), "warn");
       return rls(actor, { capacidad: cap, ...opts });
     }
   };
@@ -97,11 +98,11 @@ Hooks.once("ready", () => {
     game.settings.set(SYS, "version-mundo", game.system.version);
     const a = amb(ambientacionMundo());
     ChatMessage.create({
-      whisper: [game.user.id], speaker: { alias: "Hermanos de Sangre" },
+      whisper: [game.user.id], speaker: { alias: tr("hermanos-de-sangre.Datos._.HermanosDeSangre") },
       content: `<div class="hds-card hds-bienvenida tema-${a.tema}"><header><h3>${a.label}</h3></header>
-        <p>Ambientación del mundo: <b>${a.label}</b> (${a.sub}). Cámbiala en <i>Configuración del juego → Hermanos de Sangre</i>.</p>
-        <p>La <b>Mesa del DJ</b> está en los controles de token (icono de portapapeles): pedir tiradas, Drama, KAG, Avance, Estrés y persecuciones.</p>
-        <p>Crea un personaje y pulsa <b>Reclutamiento</b> en su hoja para el asistente de creación.</p></div>`
+        <p>${tr("hermanos-de-sangre.UI.AmbientacionDelMundo")} <b>${a.label}</b> ${tr("hermanos-de-sangre.UI.SubCambialaEn", { sub: a.sub })} <i>${tr("hermanos-de-sangre.UI.ConfiguracionDelJuegoHermanosDeSangre")}</i>.</p>
+        <p>${tr("hermanos-de-sangre.UI.La")} <b>${tr("hermanos-de-sangre.UI.MesaDelDj")}</b> ${tr("hermanos-de-sangre.UI.EstaEnLosControlesDeToken")}</p>
+        <p>${tr("hermanos-de-sangre.UI.CreaUnPersonajeYPulsa")} <b>${tr("hermanos-de-sangre.UI.Reclutamiento")}</b> ${tr("hermanos-de-sangre.UI.EnSuHojaParaElAsistente")}</p></div>`
     });
   }
 });
@@ -109,8 +110,8 @@ Hooks.once("ready", () => {
 /* Controles de escena: Mesa del DJ y Persecución */
 Hooks.on("getSceneControlButtons", controls => {
   const tools = [
-    { name: "hdsMesa", title: "Mesa del DJ (Hermanos de Sangre)", icon: "fa-solid fa-clipboard-list", button: true, visible: game.user.isGM, order: 90, fn: () => MesaDJ.abrir() },
-    { name: "hdsPersecucion", title: "Persecución", icon: "fa-solid fa-person-running", button: true, visible: game.user.isGM, order: 91, fn: () => Persecucion.abrir() }
+    { name: "hdsMesa", title: tr("hermanos-de-sangre.UI.MesaDelDjHermanosDeSangre"), icon: "fa-solid fa-clipboard-list", button: true, visible: game.user.isGM, order: 90, fn: () => MesaDJ.abrir() },
+    { name: "hdsPersecucion", title: tr("hermanos-de-sangre.UI.Persecucion"), icon: "fa-solid fa-person-running", button: true, visible: game.user.isGM, order: 91, fn: () => Persecucion.abrir() }
   ];
   if (Array.isArray(controls)) {
     const tok = controls.find(c => c.name === "token");
@@ -143,7 +144,7 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
   }
   if (data.type === "hds-capacidad") {
     const c = CAPACIDADES[data.cap];
-    crearMacro(`RlS: ${c.label}`, `${RUTA}/icons/ui/dado.svg`, `game.hds.tirar("${data.cap}", { rapido: event?.shiftKey });`, slot);
+    crearMacro(tr("hermanos-de-sangre.UI.RlsLabel", { label: c.label }), `${RUTA}/icons/ui/dado.svg`, `game.hds.tirar("${data.cap}", { rapido: event?.shiftKey });`, slot);
     return false;
   }
 });
@@ -163,6 +164,6 @@ Hooks.once("diceSoNiceReady", dice3d => {
   };
   const actual = amb(ambientacionMundo()).tema;
   for (const [k, c] of Object.entries(sets)) {
-    dice3d.addColorset({ name: `hds-${k}`, description: `Hermanos de Sangre · ${k}`, category: "Hermanos de Sangre", texture: "none", material: "plastic", ...c }, k === actual ? "default" : "no");
+    dice3d.addColorset({ name: `hds-${k}`, description: tr("hermanos-de-sangre.UI.HermanosDeSangreK", { k }), category: tr("hermanos-de-sangre.Datos._.HermanosDeSangre"), texture: "none", material: "plastic", ...c }, k === actual ? "default" : "no");
   }
 });

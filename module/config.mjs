@@ -1,3 +1,4 @@
+import { t, registraDatos } from "./i18n.mjs";
 // Constantes de reglas de Hermanos de Sangre y sus hacks.
 export const SYS = "hermanos-de-sangre";
 export const RUTA = `systems/${SYS}`;
@@ -30,7 +31,7 @@ export const DIFICULTADES = [
   { valor: 8, label: "Muy fácil" }, { valor: 10, label: "Fácil" }, { valor: 12, label: "Normal" },
   { valor: 14, label: "Difícil" }, { valor: 16, label: "Muy difícil" }, { valor: 18, label: "Prácticamente imposible" }
 ];
-export const etiquetaDificultad = d => d <= 9 ? "Muy fácil" : d <= 11 ? "Fácil" : d <= 13 ? "Normal" : d <= 15 ? "Difícil" : d <= 17 ? "Muy difícil" : "Prácticamente imposible";
+export const etiquetaDificultad = d => d <= 9 ? t("hermanos-de-sangre.UI.MuyFacil") : d <= 11 ? t("hermanos-de-sangre.UI.Facil") : d <= 13 ? "Normal" : d <= 15 ? t("hermanos-de-sangre.UI.Dificil") : d <= 17 ? t("hermanos-de-sangre.UI.MuyDificil") : t("hermanos-de-sangre.UI.PracticamenteImposible");
 
 export const ALCANCES = {
   bocajarro: { label: "Bocajarro", dif: 10, dist: "< 2 m", orden: 0 },
@@ -121,10 +122,10 @@ export function estadoSalud(marcadas) {
   return ESTADOS_SALUD[0];
 }
 export function estadoEstres(marcadas) {
-  if (marcadas >= 8) return { id: "crisis", label: "Crisis", pen: 4 };
-  if (marcadas >= 7) return { id: "nervioso", label: "Nervioso", pen: 2 };
-  if (marcadas >= 5) return { id: "inquieto", label: "Inquieto", pen: 1 };
-  return { id: "tranquilo", label: "Tranquilo", pen: 0 };
+  if (marcadas >= 8) return { id: "crisis", label: t("hermanos-de-sangre.UI.Crisis"), pen: 4 };
+  if (marcadas >= 7) return { id: "nervioso", label: t("hermanos-de-sangre.UI.Nervioso"), pen: 2 };
+  if (marcadas >= 5) return { id: "inquieto", label: t("hermanos-de-sangre.UI.Inquieto"), pen: 1 };
+  return { id: "tranquilo", label: t("hermanos-de-sangre.UI.Tranquilo"), pen: 0 };
 }
 
 /** Recuperación (tiempos por casilla). */
@@ -166,12 +167,12 @@ export const DISTANCIAS = [
 
 /** Explosiones: área según dados. */
 export function areaExplosion(d) {
-  if (d <= 5) return "Bocajarro (< 2 m)";
-  if (d <= 10) return "Corto (hasta 20 m)";
-  if (d <= 20) return "Medio (hasta 100 m)";
-  if (d <= 30) return "Largo (hasta 300 m)";
-  if (d <= 40) return "Extremo (hasta 600 m)";
-  return "Varios kilómetros (a criterio del DJ)";
+  if (d <= 5) return t("hermanos-de-sangre.UI.Bocajarro2M");
+  if (d <= 10) return t("hermanos-de-sangre.UI.CortoHasta20M");
+  if (d <= 20) return t("hermanos-de-sangre.UI.MedioHasta100M");
+  if (d <= 30) return t("hermanos-de-sangre.UI.LargoHasta300M");
+  if (d <= 40) return t("hermanos-de-sangre.UI.ExtremoHasta600M");
+  return t("hermanos-de-sangre.UI.VariosKilometrosACriterioDelDj");
 }
 
 /** Tablas de rasgos (2d6). */
@@ -252,3 +253,5 @@ export const ESTADOS = [
   { id: "muerto", name: "Muerto", img: `${RUTA}/icons/estados/muerto.svg` },
   { id: "crisis", name: "Crisis", img: `${RUTA}/icons/estados/crisis.svg` }
 ];
+
+registraDatos({ CAPACIDADES, ESTIMACION, DIFICULTADES, ALCANCES, TIPOS_ARMA, EFECTOS, LOCALIZACIONES, COBERTURAS, VISIBILIDAD, MOV_TIRADOR, TAMANOS, MONITOR, MONITOR_ESTRES, ESTADOS_SALUD, CURACION, RECUPERA_ESTRES, TIPOS_VEHICULO, ESTADOS_VEHICULO, MOD_TERRENO, MOD_TRAFICO, MOD_VISIBILIDAD_V, MOD_CLIMA, MANIOBRAS, DISTANCIAS, TABLA_MOTIVACIONES, KAG_MODALIDAD, KAG_TABLAS, SITUACIONES_ESTRES, TABLA_CRISIS, PATOLOGIAS, GRADOS, ESTADOS });

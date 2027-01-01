@@ -2,6 +2,7 @@ import { SYS, CAPACIDADES, ESTIMACION, MONITOR, MONITOR_ESTRES, EFECTOS, ALCANCE
 import { amb, ambientacionDe, AMBIENTACIONES, reglaActiva, nombreRegla } from "../ambientaciones.mjs";
 import { enriquecer, confirmar, aviso, DialogV2, html } from "../util.mjs";
 import { rls } from "../dice/rls.mjs";
+import { t as tr } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -44,7 +45,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
   tabGroups = { primary: "ficha" };
 
   /** Pestañas: [{id, label, icono}]. Las subclases la definen. */
-  get pestanas() { return [{ id: "ficha", label: "Ficha", icono: "ficha" }]; }
+  get pestanas() { return [{ id: "ficha", label: tr("hermanos-de-sangre.UI.Ficha"), icono: "ficha" }]; }
 
   get tema() { return amb(ambientacionDe(this.actor)).tema; }
 
@@ -61,7 +62,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     Object.assign(ctx, {
       actor, system: actor.system, source: actor._source.system, editable: this.isEditable, gm: game.user.isGM,
       amb: a, ambId, tema: a.tema, textos: a.textos,
-      ambientaciones: [{ k: "", label: `Según el mundo (${amb(game.settings.get(SYS, "ambientacion")).label})` }, ...Object.values(AMBIENTACIONES).map(x => ({ k: x.id, label: x.label }))],
+      ambientaciones: [{ k: "", label: tr("hermanos-de-sangre.UI.SegunElMundoLabel", { label: amb(game.settings.get(SYS, "ambientacion")).label }) }, ...Object.values(AMBIENTACIONES).map(x => ({ k: x.id, label: x.label }))],
       pestanas: pest.map(p => ({ ...p, activa: p.id === this.tabGroups.primary, icono: `systems/${SYS}/icons/ui/${p.icono}.svg` })),
       tab: Object.fromEntries(pest.map(p => [p.id, p.id === this.tabGroups.primary ? "active" : ""])),
       estres: reglaActiva("estres"),
@@ -186,7 +187,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
   /** Por defecto: crear la copia (o reordenar si es del mismo actor). */
   async _soltarItem(item, event) {
     if (item.parent === this.actor) return this._ordenar(item, event);
-    if (!this._admite(item)) return aviso(`Esta hoja no admite objetos de tipo «${game.i18n.localize(`TYPES.Item.${item.type}`)}».`, "warn");
+    if (!this._admite(item)) return aviso(tr("hermanos-de-sangre.UI.EstaHojaNoAdmiteObjetosDe", { p: game.i18n.localize(`TYPES.Item.${item.type}`) }), "warn");
     const data = item.toObject();
     delete data._id;
     return this.actor.createEmbeddedDocuments("Item", [data]);
@@ -233,12 +234,12 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     const id = el.closest("[data-item-id]")?.dataset.itemId;
     const it = this.actor.items.get(id);
     if (!it) return;
-    if (event.shiftKey || await confirmar("Eliminar", `¿Eliminar <b>${html(it.name)}</b> de ${html(this.actor.name)}?`)) await it.delete();
+    if (event.shiftKey || await confirmar("Eliminar", `${tr("hermanos-de-sangre.UI.Eliminar2")} <b>${html(it.name)}</b> ${tr("hermanos-de-sangre.UI.DeName", { name: html(this.actor.name) })}`)) await it.delete();
   }
   static async #crear(event, el) {
     const type = el.dataset.type;
     const extra = el.dataset.subtipo ? { system: { tipo: el.dataset.subtipo } } : {};
-    const [it] = await this.actor.createEmbeddedDocuments("Item", [{ name: el.dataset.nombre ?? `Nuevo: ${game.i18n.localize(`TYPES.Item.${type}`)}`, type, ...extra }]);
+    const [it] = await this.actor.createEmbeddedDocuments("Item", [{ name: el.dataset.nombre ?? tr("hermanos-de-sangre.UI.NuevoP", { p: game.i18n.localize(`TYPES.Item.${type}`) }), type, ...extra }]);
     it?.sheet.render({ force: true });
   }
   static async #equipar(event, el) {
@@ -294,11 +295,11 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
   static #plegar(event, el) { el.closest("[data-plegable]")?.classList.toggle("plegado"); }
   static async #iniciativa() {
     const combate = game.combat;
-    if (!combate) return aviso("No hay ningún combate activo.", "info");
+    if (!combate) return aviso(tr("hermanos-de-sangre.UI.NoHayNingunCombateActivo"), "info");
     let c = combate.combatants.find(x => x.actor === this.actor || x.actorId === this.actor.id);
     if (!c) {
       const tok = this.actor.getActiveTokens()[0];
-      if (!tok) return aviso("Coloca el token en la escena para entrar en combate.", "info");
+      if (!tok) return aviso(tr("hermanos-de-sangre.UI.ColocaElTokenEnLaEscena"), "info");
       await tok.document.toggleCombatant();
       c = combate.combatants.find(x => x.tokenId === tok.id);
     }

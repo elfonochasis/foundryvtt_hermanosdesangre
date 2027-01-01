@@ -2,6 +2,7 @@ import { SYS, TIPOS_ARMA, EFECTOS, ALCANCES, CAPACIDADES, GRADOS, KAG_MODALIDAD,
 import { amb, ambientacionDe, AMBIENTACIONES } from "../ambientaciones.mjs";
 import { plantilla, enriquecer } from "../util.mjs";
 import { TEMAS, cambiarPestana } from "./base-actor.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
@@ -24,8 +25,8 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
   get tema() { return amb(ambientacionDe(this.item.actor)).tema; }
 
   get pestanas() {
-    const p = [{ id: "datos", label: "Datos", icono: "ficha" }, { id: "descripcion", label: "Descripción", icono: "historia" }];
-    if (this.item.type === "habilidad") p.splice(1, 0, { id: "auto", label: "Automatización", icono: "especial" });
+    const p = [{ id: "datos", label: tr("hermanos-de-sangre.UI.Datos"), icono: "ficha" }, { id: "descripcion", label: tr("hermanos-de-sangre.UI.Descripcion"), icono: "historia" }];
+    if (this.item.type === "habilidad") p.splice(1, 0, { id: "auto", label: tr("hermanos-de-sangre.UI.Automatizacion"), icono: "especial" });
     return p;
   }
 
@@ -41,7 +42,7 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
       tab: Object.fromEntries(pest.map(p => [p.id, p.id === this.tabGroups.primary ? "active" : ""])),
       [`es_${it.type}`]: true,
       tiposArma: Object.entries(TIPOS_ARMA).map(([k, v]) => ({ k, label: v.label })),
-      alcances: [{ k: "", label: "Según el tipo" }, ...Object.entries(ALCANCES).map(([k, v]) => ({ k, label: `${v.label} (${v.dist})` }))],
+      alcances: [{ k: "", label: tr("hermanos-de-sangre.UI.SegunElTipo") }, ...Object.entries(ALCANCES).map(([k, v]) => ({ k, label: `${v.label} (${v.dist})` }))],
       efectos: Object.entries(EFECTOS).filter(([, e]) => !e.basico).map(([k, e]) => ({ k, label: e.label, on: s.efectos?.includes(k), desc: e.desc })),
       capacidades: Object.entries(CAPACIDADES).map(([k, c]) => ({ k, label: c.label, on: s.capacidades?.includes?.(k) })),
       grados: Object.entries(GRADOS).map(([k, g]) => ({ k, label: g.label })),
@@ -123,3 +124,5 @@ export const CLAVES = [
   { k: "quedateConmigo", label: "Quédate conmigo: resucitar a un caído" },
   { k: "enLaLineaDeFuego", label: "En la línea de fuego: interponerse por 1 Drama" }
 ];
+
+registraDatos({ CLAVES });
