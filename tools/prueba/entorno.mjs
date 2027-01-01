@@ -171,7 +171,7 @@ export const ajustes = new Map([["ambientacion", "base"], ["kagAuto", true], ["e
 
 globalThis.Handlebars = Handlebars;
 globalThis.foundry = {
-  utils: { deepClone, getProperty, setProperty, expandObject, mergeObject, escapeHTML, performIntegerSort: () => [] },
+  utils: { deepClone, getRoute: r => `/${r}`, getProperty, setProperty, expandObject, mergeObject, escapeHTML, performIntegerSort: () => [] },
   data: { fields: { SchemaField, NumberField, StringField, BooleanField, HTMLField, ArrayField, ObjectField } },
   abstract: { TypeDataModel },
   applications: {

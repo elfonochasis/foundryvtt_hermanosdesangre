@@ -90,7 +90,7 @@ export class HojaPersonaje extends HojaActorHdS {
       // En el cartel el nombre ocupa varias líneas: manda la palabra más larga y no más de tres líneas
       letrasCartel: Math.max(6, Math.ceil(a.name.length / 2.6), ...a.name.split(/\s+/).map(p => p.length)),
       kagTxt: `${s.kag.libres}/${s.kag.max}`,
-      kagPips: Array.from({ length: s.kag.max }, (_, i) => ({ n: i, usado: i < s.kag.usados })),
+      kagPips: Array.from({ length: Math.min(200, s.kag.max) }, (_, i) => ({ n: i, usado: i < s.kag.usados })),
       reglaNoGrave: reglaActiva("noEsTanGrave") ? nombreRegla("noEsTanGrave") : null,
       bio: {
         descripcion: await this._enriquecer(s.bio.descripcion),

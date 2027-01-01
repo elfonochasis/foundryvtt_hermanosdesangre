@@ -29,7 +29,7 @@ export class HojaVehiculo extends HojaActorHdS {
   async _prepareContext(options) {
     const ctx = await super._prepareContext(options);
     const s = this.actor.system;
-    const casillas = Array.from({ length: s.estructura.max }, (_, i) => {
+    const casillas = Array.from({ length: Math.min(200, s.estructura.max) }, (_, i) => {
       const extra = i - s.casillasSin;
       return { n: i, marcada: i < s.marcadas, ruta: "estructura", estado: extra >= 0 ? ESTADOS_VEHICULO[extra] : null };
     });

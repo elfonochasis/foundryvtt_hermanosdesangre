@@ -32,7 +32,7 @@ export function registrarHelpers() {
   H.registerHelper("hdsAnd", (...a) => a.slice(0, -1).every(Boolean));
   H.registerHelper("hdsNot", v => !v);
   H.registerHelper("hdsAdd", (a, b) => Number(a) + Number(b));
-  H.registerHelper("hdsTimes", (n, opts) => Array.from({ length: Number(n) || 0 }, (_, i) => opts.fn(i)).join(""));
+  H.registerHelper("hdsTimes", (n, opts) => Array.from({ length: Math.min(200, Number(n) || 0) }, (_, i) => opts.fn(i)).join(""));
   H.registerHelper("hdsVal", v => (v === null || v === undefined ? "" : v));
   H.registerHelper("hdsIncludes", (arr, v) => Array.isArray(arr) && arr.includes(v));
 }
