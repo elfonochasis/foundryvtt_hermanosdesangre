@@ -52,16 +52,15 @@ Hooks.once("init", () => {
   configurarEstados(ESTADOS);
   CONFIG.specialStatusEffects.DEFEATED = "muerto";
 
-  const DSC = foundry.applications?.apps?.DocumentSheetConfig ?? globalThis.DocumentSheetConfig;
-  try { DSC.unregisterSheet(Actor, "core", foundry.appv1?.sheets?.ActorSheet ?? globalThis.ActorSheet); } catch { /* sin hoja core */ }
-  try { DSC.unregisterSheet(Item, "core", foundry.appv1?.sheets?.ItemSheet ?? globalThis.ItemSheet); } catch { /* sin hoja core */ }
+  const DSC = foundry.applications.apps.DocumentSheetConfig;
+  if (game.release.generation < 14) { const { ActorSheet, ItemSheet } = foundry.appv1.sheets; DSC.unregisterSheet(Actor, "core", ActorSheet); DSC.unregisterSheet(Item, "core", ItemSheet); } // v13: solo ella registra hojas propias del núcleo
   DSC.registerSheet(Actor, SYS, HojaPersonaje, { types: ["personaje"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDePersonajeHds") });
   DSC.registerSheet(Actor, SYS, HojaPnj, { types: ["pnj"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDePnjHds") });
   DSC.registerSheet(Actor, SYS, HojaVehiculo, { types: ["vehiculo"], makeDefault: true, label: tr("hermanos-de-sangre.UI.HojaDeVehiculoHds") });
   DSC.registerSheet(Item, SYS, HojaItem, { makeDefault: true, label: tr("hermanos-de-sangre.UI.ObjetoHds") });
 
   registrarHelpers();
-  const cargar = foundry.applications?.handlebars?.loadTemplates ?? globalThis.loadTemplates;
+  const cargar = foundry.applications.handlebars.loadTemplates;
   cargar(Object.fromEntries(Object.entries(PARCIALES).map(([k, p]) => [k, `${RUTA}/templates/${p}`])));
 
   registrarChat();

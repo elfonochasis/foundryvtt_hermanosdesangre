@@ -73,7 +73,7 @@ export class HojaItem extends HandlebarsApplicationMixin(ItemSheetV2) {
   static #pestana(event, el) { cambiarPestana(this, el.dataset.tab); }
 
   static async #imagen() {
-    const FP = foundry.applications?.apps?.FilePicker?.implementation ?? globalThis.FilePicker;
+    const FP = foundry.applications.apps.FilePicker.implementation;
     return new FP({ type: "image", current: this.item.img, callback: path => this.item.update({ img: path }) }).browse();
   }
   static #efecto(event, el) {

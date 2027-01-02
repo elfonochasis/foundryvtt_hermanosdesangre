@@ -206,7 +206,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
     const target = this.actor.items.get(destino.dataset.itemId);
     if (!target || target.type !== item.type) return;
     const hermanos = this.actor.items.filter(i => i.type === item.type && i.id !== item.id);
-    const ordenar = foundry.utils.performIntegerSort ?? globalThis.SortingHelpers?.performIntegerSort;
+    const ordenar = foundry.utils.performIntegerSort;
     const updates = ordenar(item, { target, siblings: hermanos }).map(u => ({ _id: u.target.id, sort: u.update.sort }));
     return this.actor.updateEmbeddedDocuments("Item", updates);
   }
@@ -290,7 +290,7 @@ export class HojaActorHdS extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
   static async #imagen() {
     if (!this.isEditable) return;
-    const FP = foundry.applications?.apps?.FilePicker?.implementation ?? globalThis.FilePicker;
+    const FP = foundry.applications.apps.FilePicker.implementation;
     const fp = new FP({ type: "image", current: this.actor.img, callback: path => this.actor.update({ img: path }) });
     return fp.browse();
   }

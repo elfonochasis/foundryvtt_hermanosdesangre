@@ -4,17 +4,17 @@ import { t } from "./i18n.mjs";
 export const plantilla = p => `${RUTA}/templates/${p}`;
 
 export async function renderizar(ruta, ctx) {
-  const fn = foundry.applications?.handlebars?.renderTemplate ?? globalThis.renderTemplate;
+  const fn = foundry.applications.handlebars.renderTemplate;
   return fn(plantilla(ruta), ctx);
 }
 
 export async function enriquecer(htmlText, opts = {}) {
-  const TE = foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
+  const TE = foundry.applications.ux.TextEditor.implementation;
   return TE.enrichHTML(htmlText ?? "", { secrets: opts.secrets ?? false, relativeTo: opts.relativeTo });
 }
 
 export function datosForm(form) {
-  const FDE = foundry.applications?.ux?.FormDataExtended ?? globalThis.FormDataExtended;
+  const FDE = foundry.applications.ux.FormDataExtended;
   return new FDE(form).object;
 }
 
